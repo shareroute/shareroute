@@ -1,0 +1,27 @@
+python3:1: command not found: _load_pyenv
+0 AAPLc (0, false, false, false, true) (7800, 10550 [1.055e4], 1000) price 35832871417 [3.583e10] src 0x787f13dEa48Db0897CbCDD985de77809D837F988 "Coinbase AAPL"
+1 AMZNc (0, false, false, false, true) (7300, 10550 [1.055e4], 1000) price 25445400000 [2.544e10] src 0x06A8E4b3aBB3B7543d8396FB2B763d22820cB295 "Coinbase AMZN"
+2 GOOGLc (0, false, false, false, true) (7600, 10550 [1.055e4], 1000) price 27602905646 [2.76e10] src 0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2 "Coinbase GOOGL"
+3 METAc (0, false, false, false, true) (6500, 10550 [1.055e4], 1000) price 62881725610 [6.288e10] src 0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D "Coinbase META"
+4 MSFTc (0, false, false, false, true) (7900, 10550 [1.055e4], 1000) price 49490000000 [4.949e10] src 0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c "Coinbase MSFT"
+5 NVDAc (0, false, false, false, true) (7000, 10550 [1.055e4], 1000) price 14961143864 [1.496e10] src 0x04689a41629776563E6822F76f2e57D148d28513 "Coinbase NVDA"
+6 TSLAc (0, false, false, false, true) (6500, 10550 [1.055e4], 1000) price 39877700000 [3.987e10] src 0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4 "Coinbase TSLA"
+7 USDC (0, false, false, true, true) (0, 10000 [1e4], 0) price 99982964 [9.998e7] src 0xC7d0f8dCC1F860ca752054c59Ea82Ba2A5AaB50c "Capped USDC/USD"
+8 SPCXc (1000, false, false, false, true) (5500, 10650 [1.065e4], 1000) price 13230700000 [1.323e10] src 0x6A634B235903C4ad6376892180d6fF8612e3Fa68 "Coinbase SPCX"
+logs 544 at block 51910829
+logs 1010 at block 52027829
+logs 1553 at block 52144829
+logs 2003 at block 52216829
+logs 2534 at block 52261829
+logs 3057 at block 52306829
+logs 3512 at block 52342829
+logs 4136 at block 52378829
+logs 4517 at block 52405829
+logs 5114 at block 52513829
+logs 5654 at block 52540829
+logs 6092 at block 52567829
+logs 6516 at block 52603829
+logs 7068 at block 52657829
+logs 7560 at block 52693829
+logs 8085 at block 52819829
+logs 8626 at block 52891829

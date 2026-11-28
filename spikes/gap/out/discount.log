@@ -1,0 +1,7 @@
+python3:1: command not found: _load_pyenv
+NVDAc   pool=0xF668e219 candles=895 silences_with_dex=7 buy-the-low mean=3.12% positive=7/7 worst_dex_low=-6.231%
+GOOGLc  pool=0x16c70F04 candles=895 silences_with_dex=11 buy-the-low mean=2.11% positive=11/11 worst_dex_low=-4.325%
+METAc   pool=0xd072410f candles=895 silences_with_dex=6 buy-the-low mean=2.597% positive=6/6 worst_dex_low=-3.983%
+SPCXc   pool=0x880dB7Dd candles=895 silences_with_dex=6 buy-the-low mean=3.355% positive=6/6 worst_dex_low=-3.843%
+TSLAc   pool=0x7A330003 candles=895 silences_with_dex=6 buy-the-low mean=2.839% positive=6/6 worst_dex_low=-4.474%
+AAPLc   pool=0xF5FCB9CD candles=0 silences_with_dex=0 buy-the-low mean=None% positive=0/0 worst_dex_low=None%

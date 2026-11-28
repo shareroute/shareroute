@@ -1,3 +1,11 @@
 python3:1: command not found: _load_pyenv
 NVDAc   rounds= 2093 days= 116.1 gaps= 35 weekend= 16 worst=  2.62% (2026-11-06T21:39:16Z -> 2026-11-09T01:00:33Z) longest= 77.94h maxLLTV= 92.38% p50=931s frozen12h=0.4113
 GOOGLc  rounds= 1120 days= 116.1 gaps= 50 weekend= 16 worst=  0.78% (2026-08-25T14:22:43Z -> 2026-08-26T13:30:41Z) longest= 81.60h maxLLTV= 94.22% p50=2132s frozen12h=0.5262
+METAc   rounds= 1713 days= 116.1 gaps= 34 weekend= 16 worst=  1.02% (2026-09-11T16:37:09Z -> 2026-09-14T00:00:33Z) longest= 76.85h maxLLTV= 93.98% p50=1082s frozen12h=0.4071
+SPCXc   rounds= 3844 days= 116.1 gaps= 28 weekend= 17 worst=  0.97% (2026-09-11T23:39:25Z -> 2026-09-14T00:00:53Z) longest= 76.12h maxLLTV= 94.03% p50=450s frozen12h=0.3663
+TSLAc   rounds= 1864 days= 116.1 gaps= 32 weekend= 17 worst=  1.01% (2026-09-11T15:47:27Z -> 2026-09-14T00:00:53Z) longest= 75.97h maxLLTV= 93.99% p50=990s frozen12h=0.3931
+AAPLc   rounds=  720 days= 116.0 gaps= 76 weekend= 18 worst=  0.85% (2026-10-19T18:31:41Z -> 2026-10-20T08:01:09Z) longest= 76.04h maxLLTV= 94.15% p50=2612s frozen12h=0.6583
+AMZNc   rounds= 1111 days= 116.0 gaps= 48 weekend= 16 worst=  1.39% (2026-09-11T19:02:29Z -> 2026-09-14T00:00:31Z) longest= 75.88h maxLLTV= 93.61% p50=1832s frozen12h=0.502
+MSFTc   rounds=  985 days= 116.2 gaps= 55 weekend= 16 worst=  0.75% (2026-09-11T15:27:43Z -> 2026-09-14T00:00:57Z) longest= 80.37h maxLLTV= 94.25% p50=2042s frozen12h=0.5437
+0xb200000000000000000000c85a31389D71F3ecfb rounds= 3906 days= 116.1 gaps= 18 weekend= 16 worst=  1.75% (2026-11-13T23:07:06Z -> 2026-11-16T01:00:35Z) longest= 75.99h maxLLTV= 93.25% p50=660s frozen12h=0.3146
+ANTc    rounds=  947 days=   8.6 gaps=  2 weekend=  1 worst=  0.78% (2026-11-26T00:53:35Z -> 2026-11-27T01:00:50Z) longest= 48.07h maxLLTV= 94.22% p50=210s frozen12h=0.3489

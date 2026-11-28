@@ -85,4 +85,85 @@ def main():
         print(r["marketId"], r["collateral"], r["loan"], r["lltv"], r["oracle"], r["oraclePrice"], r["priceRevert"] and r["priceRevert"][-60:], r["apiCollateralUsd"], r["borrowUsd"], r["feedAgeSeconds"])
     print("block", block, "markets", len(res))
 
-if __name__ == "__main__": main()
+# ---- other venues -------------------------------------------------------------------------------------------
+import re
+ADDR = re.compile(r"0x[0-9a-fA-F]{40}")
+WORD = re.compile(r"0x[0-9a-fA-F]{64}")
+MULTICALL3 = "0xcA11bde05977b3631167028862bE2a173976CA11"  # canonical deployment, https://www.multicall3.com/deployments (Base)
+AAVE_V3_POOL = "0xA238Dd80C259a72e81d7e4664a9801593F98d1c5"  # api.v3.aave.com markets(chainIds:[8453]) AaveV3Base
+MOONWELL_UNITROLLER = "0xfBb21d0380beE3312B33c4353c8936a0F13EF26C"  # moonwell-fi/moonwell-contracts-v2 chains/8453.json UNITROLLER
+EULER_FACTORY = "0x7F321498A801A191a93C840750ed637149dDf8D0"  # euler-xyz/euler-interfaces addresses/8453/CoreAddresses.json eVaultFactory
+# Aave v4 "Coinbase Stocks" hub and spoke: DefiLlama yield-server aave-v4 adapter, spoke from api.aave.com reserves(hubId)
+AAVE_V4_HUB = "0xa4d5947Eb727A052bae69C593FfC84247EC9864E"
+AAVE_V4_SPOKE = "0x17905Db0e4A3514467539956c084180616AE7B8D"
+AAVE_V4_API_HUBID = "8453::" + AAVE_V4_HUB
+
+def addrs_in(text): return [a.lower() for a in ADDR.findall(text)]
+
+def aave_v3(stock, block):
+    lst = addrs_in(cast("call", AAVE_V3_POOL, "getReservesList()(address[])", "--block", str(block)))
+    return dict(pool=AAVE_V3_POOL, reserves=len(lst), stockReserves=[a for a in lst if a in stock])
+
+def moonwell(stock, block):
+    mk = addrs_in(cast("call", MOONWELL_UNITROLLER, "getAllMarkets()(address[])", "--block", str(block)))
+    hits, n_under = [], 0
+    for m in mk:
+        try: u = call(m, "underlying()(address)", block=block)[0].lower(); n_under += 1
+        except RuntimeError: continue  # native-asset market has no underlying()
+        if u in stock: hits.append(dict(mToken=m, underlying=u))
+    return dict(comptroller=MOONWELL_UNITROLLER, markets=len(mk), withUnderlying=n_under, stockMarkets=hits)
+
+def euler(stock, block):
+    n = int(call(EULER_FACTORY, "getProxyListLength()(uint256)", block=block)[0])
+    vaults = addrs_in(cast("call", EULER_FACTORY, "getProxyListSlice(uint256,uint256)(address[])", "0", str(n), "--block", str(block)))
+    assert len(vaults) == n
+    calls = "[" + ",".join("(%s,true,0x38d52e0f)" % v for v in vaults) + "]"  # asset()
+    out = cast("call", MULTICALL3, "aggregate3((address,bool,bytes)[])((bool,bytes)[])", calls, "--block", str(block))
+    assets = [("0x" + w[-40:]).lower() for w in WORD.findall(out)]
+    assert len(assets) == n, (len(assets), n)
+    return dict(factory=EULER_FACTORY, vaults=n, stockVaults=[dict(vault=v, asset=a) for v, a in zip(vaults, assets) if a in stock])
+
+def fluid(stock):
+    raw = urllib.request.urlopen(urllib.request.Request("https://api.fluid.instadapp.io/v2/8453/vaults", headers={"user-agent": "spike/1"}), timeout=60).read().decode()
+    vs = json.loads(raw)
+    return dict(source="GET https://api.fluid.instadapp.io/v2/8453/vaults (API only, no on-chain read)", vaults=len(vs),
+                stockVaults=sorted(set(addrs_in(raw)) & stock))
+
+def aave_v4(block, stock):
+    sp = AAVE_V4_SPOKE
+    oracle = call(sp, "ORACLE()(address)", block=block)[0]
+    n = int(call(sp, "getReserveCount()(uint256)", block=block)[0])
+    block_ts = int(cast("block", str(block), "-f", "timestamp"))
+    out = []
+    for rid in range(n):
+        under, hub, asset_id, dec, risk, flags, key = [x.strip() for x in cast("call", sp, "getReserve(uint256)((address,address,uint16,uint8,uint24,uint8,uint32))", str(rid), "--block", str(block)).strip("()").split(",")]
+        assert hub.lower() == AAVE_V4_HUB.lower()
+        cf, bonus, fee = [int(x.split()[0]) for x in cast("call", sp, "getDynamicReserveConfig(uint256,uint32)((uint16,uint32,uint16))", str(rid), key.split()[0], "--block", str(block)).strip("()").split(",")]
+        supplied = int(call(sp, "getReserveSuppliedAssets(uint256)(uint256)", str(rid), block=block)[0])
+        debt = int(call(sp, "getReserveTotalDebt(uint256)(uint256)", str(rid), block=block)[0])
+        hub_added = int(call(AAVE_V4_HUB, "getAddedAssets(uint256)(uint256)", asset_id, block=block)[0])
+        price = int(re.findall(r"\d+", cast("call", oracle, "getReservesPrices(uint256[])(uint256[])", "[%d]" % rid, "--block", str(block)))[0])
+        feed = call(oracle, "getReserveSource(uint256)(address)", str(rid), block=block)[0]
+        try: age = block_ts - int(call(feed, "latestRoundData()(uint80,int256,uint256,uint256,uint80)", block=block)[3])
+        except RuntimeError: age = None  # source is not a Chainlink aggregator (e.g. a fixed-price stable feed)
+        d = int(dec)
+        out.append(dict(reserveId=rid, token=under, isStock=under.lower() in stock, decimals=d, collateralFactor=cf / 1e4, maxLiquidationBonus=bonus / 1e4 - 1,
+            liquidationFee=fee / 1e4, suppliedRaw=supplied, hubAddedRaw=hub_added, totalDebtRaw=debt, price8=price, priceFeed=feed, feedAgeSeconds=age,
+            suppliedUsd=supplied / 10 ** d * price / 1e8, debtUsd=debt / 10 ** d * price / 1e8))
+    return dict(hub=AAVE_V4_HUB, spoke=sp, oracle=oracle, reserves=out,
+                stockCollateralUsd=sum(r["suppliedUsd"] for r in out if r["isStock"]), debtUsd=sum(r["debtUsd"] for r in out if not r["isStock"]))
+
+def venues():
+    stock = {t["contract_address"].lower() for t in tokens()}
+    block = int(cast("block-number"))
+    res = dict(block=block, aaveV3Base=aave_v3(stock, block), moonwell=moonwell(stock, block), euler=euler(stock, block), fluid=fluid(stock),
+               aaveV4Base=aave_v4(block, stock))
+    d = json.loads(OUT.read_text()); d["otherVenues"] = res
+    OUT.write_text(json.dumps(d, indent=1))
+    print(json.dumps({k: v for k, v in res.items() if k != "aaveV4Base"}, indent=1))
+    for r in res["aaveV4Base"]["reserves"]: print(r["reserveId"], r["token"], r["collateralFactor"], round(r["suppliedUsd"]), round(r["debtUsd"]), r["feedAgeSeconds"])
+    print("aave v4 stock collateral USD", res["aaveV4Base"]["stockCollateralUsd"], "debt USD", res["aaveV4Base"]["debtUsd"], "block", block)
+
+if __name__ == "__main__":
+    import sys
+    venues() if sys.argv[1:] == ["venues"] else main()

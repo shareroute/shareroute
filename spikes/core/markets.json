@@ -1,7 +1,65 @@
 {
- "block": 63314446,
+ "block": 63317499,
  "morpho": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
  "tokenCount": 435,
+ "collateralByToken": {
+  "AMZNc": {
+   "addr": "0xb200000000000000000000d9192b6B456483C2E8",
+   "morphoBalance": 76090129,
+   "apiSumAcrossMarkets": 76090129,
+   "matches": true,
+   "usdAtOracle": 193.61437684566
+  },
+  "GOOGLc": {
+   "addr": "0xb2000000000000000000002D0BA3164cc74f58B7",
+   "morphoBalance": 4066834456,
+   "apiSumAcrossMarkets": 4066834456,
+   "matches": true,
+   "usdAtOracle": 11225.644776686973
+  },
+  "AAPLc": {
+   "addr": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+   "morphoBalance": 3659775174,
+   "apiSumAcrossMarkets": 3659775174,
+   "matches": true,
+   "usdAtOracle": 13114.025322507081
+  },
+  "METAc": {
+   "addr": "0xb2000000000000000000008bC8786B856E61707C",
+   "morphoBalance": 159664432,
+   "apiSumAcrossMarkets": 159664432,
+   "matches": true,
+   "usdAtOracle": 1003.9975002700504
+  },
+  "MSFTc": {
+   "addr": "0xB200000000000000000000Ab99cFa739E253872B",
+   "morphoBalance": 13972026,
+   "apiSumAcrossMarkets": 13972026,
+   "matches": true,
+   "usdAtOracle": 69.147556674
+  },
+  "NVDAc": {
+   "addr": "0xb20000000000000000000078ee7ce2fE4908108C",
+   "morphoBalance": 1545889719,
+   "apiSumAcrossMarkets": 1545889719,
+   "matches": true,
+   "usdAtOracle": 2312.8278483837535
+  },
+  "SPCXc": {
+   "addr": "0xb2000000000000000000007b9fcbd005511aCBd5",
+   "morphoBalance": 9665616678,
+   "apiSumAcrossMarkets": 9665616678,
+   "matches": true,
+   "usdAtOracle": 12788.28745816146
+  },
+  "TSLAc": {
+   "addr": "0xb2000000000000000000001e800a7f5189430cD0",
+   "morphoBalance": 109748,
+   "apiSumAcrossMarkets": 109748,
+   "matches": true,
+   "usdAtOracle": 0.43764978196000004
+  }
+ },
  "markets": [
   {
    "marketId": "0xfef5641f70e19a87e369304daa9ba823754f3db1e6481d757fcae0442cffe479",
@@ -15,13 +73,16 @@
    "oracle": "0x1E2b20B4703F97710c2600eA73179c6CD1E00b02",
    "oraclePrice": null,
    "oraclePriceLoanPerCollateral": null,
+   "priceRevert": "Error: server returned an error response: error code 3: execution reverted, data: \"0x39615a19000000000000000000000000000000000000000000000264a3f316697774000000000000000000000000000000000000000000000000054b40b1f852bda00000\"",
+   "baseFeed": null,
+   "feedAgeSeconds": null,
    "totalSupplyAssets": 500000,
    "totalBorrowAssets": 150000,
    "apiCollateralAssets": 172031,
-   "apiCollateralUsd": 0.2553749596098184,
-   "apiBorrowUsd": 0.15014278194526484,
-   "apiSupplyUsd": 0.5000700242165149,
-   "morphoBalanceOfCollateral": 1545889719
+   "apiCollateralUsd": 0.2551064363989074,
+   "apiBorrowUsd": 0.150143114314116,
+   "apiSupplyUsd": 0.500071131214116,
+   "borrowUsd": 0.15
   },
   {
    "marketId": "0xf98eea904e9e1ac9b6dccfb0d64c190f738bf97eec84ecf6aa80e9e2304c65bf",
@@ -35,15 +96,16 @@
    "oracle": "0x0c3BFaA49D04a28265780D086a2B6D4380A57Fd7",
    "oraclePrice": 4949000000000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 494.9,
+   "priceRevert": null,
+   "baseFeed": "0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c",
+   "feedAgeSeconds": 46215,
    "totalSupplyAssets": 0,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
    "apiSupplyUsd": 0,
-   "morphoBalanceOfCollateral": 13972026,
-   "collateralUsdOnchain": 69.147556674,
-   "borrowUsdOnchain": 0.0
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0xd62e941889f385ac51cc825c72a2ea04e7c8e02ceb68c141d0b0a7d17fbf01c9",
@@ -57,15 +119,16 @@
    "oracle": "0xe8aD8d1Bbbd8e3A0BBb5c1Bc600318ffb4AD073D",
    "oraclePrice": 3987770000000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 398.777,
+   "priceRevert": null,
+   "baseFeed": null,
+   "feedAgeSeconds": null,
    "totalSupplyAssets": 0,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
    "apiSupplyUsd": 0,
-   "morphoBalanceOfCollateral": 109748,
-   "collateralUsdOnchain": 0.43764978196000004,
-   "borrowUsdOnchain": 0.0
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0xcf7cced126f93840c1b98706cbeb91d7a90f00799d813995683b5c144782ac77",
@@ -79,15 +142,16 @@
    "oracle": "0xd2f719512DD4B7390EA01de7A20e0a8aE32354c3",
    "oraclePrice": 1323070000000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 132.307,
+   "priceRevert": null,
+   "baseFeed": "0x6A634B235903C4ad6376892180d6fF8612e3Fa68",
+   "feedAgeSeconds": 48015,
    "totalSupplyAssets": 1000000,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
-   "apiSupplyUsd": 0.999792120775,
-   "morphoBalanceOfCollateral": 9665616678,
-   "collateralUsdOnchain": 12788.28745816146,
-   "borrowUsdOnchain": 0.0
+   "apiSupplyUsd": 0.999794334,
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0xce983b9ee6344e16ebbcc66812f23caafc63ae83fcc14fa29b66c7e69e9cecf6",
@@ -101,15 +165,16 @@
    "oracle": "0x9079857a2b5FFfC3d87052b11b866a185B4A6483",
    "oraclePrice": 1323070000000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 132.307,
+   "priceRevert": null,
+   "baseFeed": "0x6A634B235903C4ad6376892180d6fF8612e3Fa68",
+   "feedAgeSeconds": 48015,
    "totalSupplyAssets": 6175866838,
    "totalBorrowAssets": 5262566684,
    "apiCollateralAssets": 9665616678,
    "apiCollateralUsd": 12757.677369664041,
-   "apiBorrowUsd": 5261.502617496888,
-   "apiSupplyUsd": 6174.6129153686825,
-   "morphoBalanceOfCollateral": 9665616678,
-   "collateralUsdOnchain": 12788.28745816146,
-   "borrowUsdOnchain": 5262.566684
+   "apiBorrowUsd": 5261.514264807252,
+   "apiSupplyUsd": 6174.62658401778,
+   "borrowUsd": 5262.566684
   },
   {
    "marketId": "0xcce338a21d208d72f416a967daa5b040a6710c560ccb98854f2f9ebaa8d87376",
@@ -123,15 +188,16 @@
    "oracle": "0xb25491504F627637E77CA4701FA46C2F16B65d6B",
    "oraclePrice": 6288172561000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 628.8172561,
+   "priceRevert": null,
+   "baseFeed": "0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D",
+   "feedAgeSeconds": 54883,
    "totalSupplyAssets": 1000000,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
-   "apiSupplyUsd": 0.999792120775,
-   "morphoBalanceOfCollateral": 159664432,
-   "collateralUsdOnchain": 1003.9975002700504,
-   "borrowUsdOnchain": 0.0
+   "apiSupplyUsd": 0.999794334,
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0xc819df1685193012fc1d189e4ae22f6658442805f121303aebb04c81bd6d55d5",
@@ -145,15 +211,16 @@
    "oracle": "0xFDD26bC94502a281f333e9593501d9A3C5a9905c",
    "oraclePrice": 3987770000000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 398.777,
+   "priceRevert": null,
+   "baseFeed": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
+   "feedAgeSeconds": 49007,
    "totalSupplyAssets": 10001105,
    "totalBorrowAssets": 992,
    "apiCollateralAssets": 109748,
    "apiCollateralUsd": 0.43781907722401103,
-   "apiBorrowUsd": 0.0009917937838088001,
-   "apiSupplyUsd": 9.999025978043457,
-   "morphoBalanceOfCollateral": 109748,
-   "collateralUsdOnchain": 0.43764978196000004,
-   "borrowUsdOnchain": 0.000992
+   "apiBorrowUsd": 0.000991795979328,
+   "apiSupplyUsd": 9.99904811273907,
+   "borrowUsd": 0.000992
   },
   {
    "marketId": "0xc22d1bc9f71832e1f83eedbecdb45980381176f8889f7b697c2bf6de6223c242",
@@ -167,15 +234,16 @@
    "oracle": "0xb96F27C67e626C9931c58fa01bF8F8ED08acE28a",
    "oraclePrice": 1323070000000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 132.307,
+   "priceRevert": null,
+   "baseFeed": null,
+   "feedAgeSeconds": null,
    "totalSupplyAssets": 0,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
    "apiSupplyUsd": 0,
-   "morphoBalanceOfCollateral": 9665616678,
-   "collateralUsdOnchain": 12788.28745816146,
-   "borrowUsdOnchain": 0.0
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0xba887b01160863891d76a273f5dbab6efc6dbe3df5a732ee112313da5aba7ff7",
@@ -189,15 +257,16 @@
    "oracle": "0x04Cb51598F7b7B78dd46BF26766256Fe1f8EeA88",
    "oraclePrice": 4949000000000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 494.9,
+   "priceRevert": null,
+   "baseFeed": null,
+   "feedAgeSeconds": null,
    "totalSupplyAssets": 0,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
    "apiSupplyUsd": 0,
-   "morphoBalanceOfCollateral": 13972026,
-   "collateralUsdOnchain": 69.147556674,
-   "borrowUsdOnchain": 0.0
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0xb50ecaba0652b5a51bde9a747e9b7a2075c7ab68fd3c6ef7c05eabf6bb0f1d28",
@@ -211,13 +280,16 @@
    "oracle": "0xf94C3C8aEb3E79376868a23f42a31Cb3B6a3F132",
    "oraclePrice": null,
    "oraclePriceLoanPerCollateral": null,
+   "priceRevert": "Error: server returned an error response: error code 3: execution reverted, data: \"0x3e363de90000000000000000000000000000000000000000000000000000000000000005\"",
+   "baseFeed": null,
+   "feedAgeSeconds": null,
    "totalSupplyAssets": 0,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
    "apiSupplyUsd": 0,
-   "morphoBalanceOfCollateral": 3659775174
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0xb4b42dd66cef25614b94510a910d54b2c148e7621d22b4271566724beda63d13",
@@ -231,15 +303,16 @@
    "oracle": "0x4F698C04d01d9CebCDd9494c189aBdD6C5453f84",
    "oraclePrice": 1496114386400000000000000000000000000,
    "oraclePriceLoanPerCollateral": 149.61143864,
+   "priceRevert": null,
+   "baseFeed": "0x04689a41629776563E6822F76f2e57D148d28513",
+   "feedAgeSeconds": 49359,
    "totalSupplyAssets": 882854382,
    "totalBorrowAssets": 800072720,
    "apiCollateralAssets": 1545603775,
-   "apiCollateralUsd": 2294.4033436613618,
-   "apiBorrowUsd": 799.9106766141313,
-   "apiSupplyUsd": 882.6751300263904,
-   "morphoBalanceOfCollateral": 1545889719,
-   "collateralUsdOnchain": 2312.8278483837535,
-   "borrowUsdOnchain": 800.07272
+   "apiCollateralUsd": 2291.9908105222235,
+   "apiBorrowUsd": 799.9124473645406,
+   "apiSupplyUsd": 882.6770839912438,
+   "borrowUsd": 800.07272
   },
   {
    "marketId": "0xae1a30486234bf7e7ac166c7c03d9bc5f2cd8a39be2c48e73c665ac7148c3c28",
@@ -253,15 +326,16 @@
    "oracle": "0xEcC5c9bf18CB2CfC94C2f7EFf8BDd5837A60AB0e",
    "oraclePrice": 3583287141700000000000000000000000000,
    "oraclePriceLoanPerCollateral": 358.32871417,
+   "priceRevert": null,
+   "baseFeed": "0x787f13dEa48Db0897CbCDD985de77809D837F988",
+   "feedAgeSeconds": 61206,
    "totalSupplyAssets": 3620026146,
    "totalBorrowAssets": 3148174350,
    "apiCollateralAssets": 3659775174,
    "apiCollateralUsd": 13121.701191611966,
-   "apiBorrowUsd": 3147.538369117883,
-   "apiSupplyUsd": 3619.292076932216,
-   "morphoBalanceOfCollateral": 3659775174,
-   "collateralUsdOnchain": 13114.025322507081,
-   "borrowUsdOnchain": 3148.17435
+   "apiBorrowUsd": 3147.5453367769214,
+   "apiSupplyUsd": 3619.300088905445,
+   "borrowUsd": 3148.17435
   },
   {
    "marketId": "0xaba747cd9c548324d7baab447bae58f1b23d8a96597415e7cdd58b9471060026",
@@ -275,15 +349,16 @@
    "oracle": "0x67b878530ba7FbE5A1CD1020E8fFE20fcb30943C",
    "oraclePrice": 1496114386400000000000000000000000000,
    "oraclePriceLoanPerCollateral": 149.61143864,
+   "priceRevert": null,
+   "baseFeed": "0x04689a41629776563E6822F76f2e57D148d28513",
+   "feedAgeSeconds": 49359,
    "totalSupplyAssets": 1000000,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
-   "apiSupplyUsd": 0.999792120775,
-   "morphoBalanceOfCollateral": 1545889719,
-   "collateralUsdOnchain": 2312.8278483837535,
-   "borrowUsdOnchain": 0.0
+   "apiSupplyUsd": 0.999794334,
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0xa8835b567d1808f1fc9970d635b374d0f376b9f74e4b5840b2c74c5597cac88a",
@@ -297,15 +372,16 @@
    "oracle": "0x4490497FB4f49061FB99F3E4De0bC4D182377cAA",
    "oraclePrice": 5411300000000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 541.13,
+   "priceRevert": null,
+   "baseFeed": null,
+   "feedAgeSeconds": null,
    "totalSupplyAssets": 3000000,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 3329,
    "apiCollateralUsd": 0.02085930167275269,
    "apiBorrowUsd": 0,
-   "apiSupplyUsd": 2.999376362325,
-   "morphoBalanceOfCollateral": 159664432,
-   "collateralUsdOnchain": 863.9921408816,
-   "borrowUsdOnchain": 0.0
+   "apiSupplyUsd": 2.999383002,
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0xa3913d896b7e9c0e0a84f1be27d376cf2065616101cb7c44674af8a154e684cc",
@@ -319,15 +395,16 @@
    "oracle": "0x24DC11055aa5b2C5692E4B77d7285c4f0fd9Cf99",
    "oraclePrice": 2760290564600000000000000000000000000,
    "oraclePriceLoanPerCollateral": 276.02905646,
+   "priceRevert": null,
+   "baseFeed": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
+   "feedAgeSeconds": 51300,
    "totalSupplyAssets": 5710372471,
    "totalBorrowAssets": 4869098914,
    "apiCollateralAssets": 4066720195,
-   "apiCollateralUsd": 11183.587976389237,
-   "apiBorrowUsd": 4868.114296759456,
-   "apiSupplyUsd": 5709.212970464413,
-   "morphoBalanceOfCollateral": 4066834456,
-   "collateralUsdOnchain": 11225.644776686973,
-   "borrowUsdOnchain": 4869.098914
+   "apiCollateralUsd": 11182.730321785873,
+   "apiBorrowUsd": 4868.125073231925,
+   "apiSupplyUsd": 5709.225608864551,
+   "borrowUsd": 4869.098914
   },
   {
    "marketId": "0x91360eea2686ef7ce4966b4e82cf6ff712af02baf0f7211459780d9f5af1612a",
@@ -341,15 +418,16 @@
    "oracle": "0xE0AE3137a30393410B595E1C1d572a1449A969ea",
    "oraclePrice": 1496369307875289634342106521266963039,
    "oraclePriceLoanPerCollateral": 149.63693078752897,
+   "priceRevert": null,
+   "baseFeed": null,
+   "feedAgeSeconds": null,
    "totalSupplyAssets": 98000233,
    "totalBorrowAssets": 10659,
    "apiCollateralAssets": 113913,
-   "apiCollateralUsd": 0.16910049801508586,
-   "apiBorrowUsd": 0.010656784215340725,
-   "apiSupplyUsd": 97.97986078751414,
-   "morphoBalanceOfCollateral": 1545889719,
-   "collateralUsdOnchain": 2313.221928871556,
-   "borrowUsdOnchain": 0.010659
+   "apiCollateralUsd": 0.1689226911981488,
+   "apiBorrowUsd": 0.010656807806105999,
+   "apiSupplyUsd": 97.98007768407982,
+   "borrowUsd": 0.010659
   },
   {
    "marketId": "0x7934723c6cc42d5f2bd3c58af4fc14bf0b5ae38245638adabf2052032967b398",
@@ -363,15 +441,16 @@
    "oracle": "0xDF21F507676cF34F78080a7eAAeD967E741fDD00",
    "oraclePrice": 3583287141700000000000000000000000000,
    "oraclePriceLoanPerCollateral": 358.32871417,
+   "priceRevert": null,
+   "baseFeed": null,
+   "feedAgeSeconds": null,
    "totalSupplyAssets": 0,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
    "apiSupplyUsd": 0,
-   "morphoBalanceOfCollateral": 3659775174,
-   "collateralUsdOnchain": 13114.025322507081,
-   "borrowUsdOnchain": 0.0
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0x6cf665db25bb5a59615cceffed97e527cfe0183f08176c568fc9c939f91b6647",
@@ -385,15 +464,16 @@
    "oracle": "0x7DB3B3de66Dd60D26ca9aEDc4378cE2Fa2D837BD",
    "oraclePrice": 6288172561000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 628.8172561,
+   "priceRevert": null,
+   "baseFeed": null,
+   "feedAgeSeconds": null,
    "totalSupplyAssets": 0,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
    "apiSupplyUsd": 0,
-   "morphoBalanceOfCollateral": 159664432,
-   "collateralUsdOnchain": 1003.9975002700504,
-   "borrowUsdOnchain": 0.0
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0x5c800e8607e95fb96196570e229aef9a8a66595d4233a58fc406373bfac675db",
@@ -407,13 +487,16 @@
    "oracle": "0x39712F36c013C09Cf4D62D0F695DD74eBe67FD19",
    "oraclePrice": null,
    "oraclePriceLoanPerCollateral": null,
+   "priceRevert": "Error: server returned an error response: error code 3: execution reverted, data: \"0x2def1a76\"",
+   "baseFeed": null,
+   "feedAgeSeconds": null,
    "totalSupplyAssets": 0,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
    "apiSupplyUsd": 0,
-   "morphoBalanceOfCollateral": 1545889719
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0x560a19b8432903078816b6ed89ee2c2bdb9bf140b3a0cdd17ba6c2b3e214608a",
@@ -427,15 +510,16 @@
    "oracle": "0xE6Ef8C3e2372cfBB5a01F5F9e6A111cef6309C4C",
    "oraclePrice": 10000000000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 1.0,
+   "priceRevert": null,
+   "baseFeed": "0x0000000000000000000000000000000000000000",
+   "feedAgeSeconds": null,
    "totalSupplyAssets": 1000,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
-   "apiSupplyUsd": 0.000999792120775,
-   "morphoBalanceOfCollateral": 3659775174,
-   "collateralUsdOnchain": 36.59775174,
-   "borrowUsdOnchain": 0.0
+   "apiSupplyUsd": 0.000999794334,
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0x4f9329a87a70e722cdab07b3647ef705671b25079d4f3bae559be5cfe12a7318",
@@ -449,15 +533,16 @@
    "oracle": "0x5a4CEB3240d50A16a8BBBBc0F72C53018B8E38be",
    "oraclePrice": 4949000000000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 494.9,
+   "priceRevert": null,
+   "baseFeed": "0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c",
+   "feedAgeSeconds": 46215,
    "totalSupplyAssets": 35751284,
    "totalBorrowAssets": 25124657,
    "apiCollateralAssets": 13972026,
    "apiCollateralUsd": 69.1806678506602,
-   "apiBorrowUsd": 25.132899306057045,
-   "apiSupplyUsd": 35.757317251071925,
-   "morphoBalanceOfCollateral": 13972026,
-   "collateralUsdOnchain": 69.147556674,
-   "borrowUsdOnchain": 25.124657
+   "apiBorrowUsd": 25.132954942383748,
+   "apiSupplyUsd": 35.75739640651517,
+   "borrowUsd": 25.124657
   },
   {
    "marketId": "0x4e8fcfab7ec82d20d1b179b274de9739d684aba8c7b09314948a1ed8fd786d97",
@@ -471,15 +556,16 @@
    "oracle": "0x3475e8D809dB0AE01c17758404778516039Ae7d2",
    "oraclePrice": 2760290564600000000000000000000000000,
    "oraclePriceLoanPerCollateral": 276.02905646,
+   "priceRevert": null,
+   "baseFeed": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
+   "feedAgeSeconds": 51300,
    "totalSupplyAssets": 1000000,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
-   "apiSupplyUsd": 0.999792120775,
-   "morphoBalanceOfCollateral": 4066834456,
-   "collateralUsdOnchain": 11225.644776686973,
-   "borrowUsdOnchain": 0.0
+   "apiSupplyUsd": 0.999794334,
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0x45059d2328299056d05545d0368c8b0d34397047820a0d46b7775275375c76b2",
@@ -493,15 +579,16 @@
    "oracle": "0x112e34bFD7B39e3790B435Afb825a980E0512355",
    "oraclePrice": 2760290564600000000000000000000000000,
    "oraclePriceLoanPerCollateral": 276.02905646,
+   "priceRevert": null,
+   "baseFeed": null,
+   "feedAgeSeconds": null,
    "totalSupplyAssets": 0,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
    "apiSupplyUsd": 0,
-   "morphoBalanceOfCollateral": 4066834456,
-   "collateralUsdOnchain": 11225.644776686973,
-   "borrowUsdOnchain": 0.0
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0x44b343b5087c0bd34207cb5c199f12030777bf6b8c0a128438246f1212f37ca5",
@@ -515,15 +602,16 @@
    "oracle": "0x4752B27dFc1931eb9a5DFEFC7FBC9d0af9020dC7",
    "oraclePrice": 6288172561000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 628.8172561,
+   "priceRevert": null,
+   "baseFeed": "0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D",
+   "feedAgeSeconds": 54883,
    "totalSupplyAssets": 402503065,
    "totalBorrowAssets": 363366048,
    "apiCollateralAssets": 159661103,
    "apiCollateralUsd": 1000.4262880388824,
-   "apiBorrowUsd": 363.292445345512,
-   "apiSupplyUsd": 402.42132657274925,
-   "morphoBalanceOfCollateral": 159664432,
-   "collateralUsdOnchain": 1003.9975002700504,
-   "borrowUsdOnchain": 363.366048
+   "apiBorrowUsd": 363.29324956061396,
+   "apiSupplyUsd": 402.42221740687563,
+   "borrowUsd": 363.366048
   },
   {
    "marketId": "0x34b62b714803c0121c14ce767b8de3a1d87460f41c662b927dd2bc1527316876",
@@ -537,15 +625,16 @@
    "oracle": "0xf256b7b9Ef29eF2A279052209F686f66BA952987",
    "oraclePrice": 1496114386400000000000000000000000000,
    "oraclePriceLoanPerCollateral": 149.61143864,
+   "priceRevert": null,
+   "baseFeed": null,
+   "feedAgeSeconds": null,
    "totalSupplyAssets": 0,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
    "apiSupplyUsd": 0,
-   "morphoBalanceOfCollateral": 1545889719,
-   "collateralUsdOnchain": 2312.8278483837535,
-   "borrowUsdOnchain": 0.0
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0x26d61964fa3ab7dbaf904661c1c20de82a96ade9c4702a3f7346f15d0b55edf2",
@@ -559,15 +648,16 @@
    "oracle": "0x66B97bad8053BA427316a4a3CDbB7Fe7A852ABA0",
    "oraclePrice": 3583287141700000000000000000000000000,
    "oraclePriceLoanPerCollateral": 358.32871417,
+   "priceRevert": null,
+   "baseFeed": "0x787f13dEa48Db0897CbCDD985de77809D837F988",
+   "feedAgeSeconds": 61206,
    "totalSupplyAssets": 2000066,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
-   "apiSupplyUsd": 1.999650227829971,
-   "morphoBalanceOfCollateral": 3659775174,
-   "collateralUsdOnchain": 13114.025322507081,
-   "borrowUsdOnchain": 0.0
+   "apiSupplyUsd": 1.9996546544260438,
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0x0df7e779500c8574b699fbc4a9575c7e9bb769deaa82f7b77e52e18fe2d4f46d",
@@ -581,15 +671,16 @@
    "oracle": "0x582EDa06e93303A1De26C74d2B61DD093c40104e",
    "oraclePrice": 3987770000000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 398.777,
+   "priceRevert": null,
+   "baseFeed": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
+   "feedAgeSeconds": 49007,
    "totalSupplyAssets": 0,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
    "apiSupplyUsd": 0,
-   "morphoBalanceOfCollateral": 109748,
-   "collateralUsdOnchain": 0.43764978196000004,
-   "borrowUsdOnchain": 0.0
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0x0cc78b1f4993015116e90626a18a1ba0e1ca73d0b75781b231d02fa5536e62a5",
@@ -603,15 +694,16 @@
    "oracle": "0x24DC11055aa5b2C5692E4B77d7285c4f0fd9Cf99",
    "oraclePrice": 2760290564600000000000000000000000000,
    "oraclePriceLoanPerCollateral": 276.02905646,
+   "priceRevert": null,
+   "baseFeed": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
+   "feedAgeSeconds": 51300,
    "totalSupplyAssets": 1105,
    "totalBorrowAssets": 993,
    "apiCollateralAssets": 114261,
-   "apiCollateralUsd": 0.31422076870233523,
-   "apiBorrowUsd": 0.000992793575929575,
-   "apiSupplyUsd": 0.001104770293456375,
-   "morphoBalanceOfCollateral": 4066834456,
-   "collateralUsdOnchain": 11225.644776686973,
-   "borrowUsdOnchain": 0.000993
+   "apiCollateralUsd": 0.31419667152624836,
+   "apiBorrowUsd": 0.000992795773662,
+   "apiSupplyUsd": 0.00110477273907,
+   "borrowUsd": 0.000993
   },
   {
    "marketId": "0xcca091ada0a486dd74743ab5f1b1b972adefaad357e2634fd7362a0d798dcd42",
@@ -625,15 +717,16 @@
    "oracle": "0x52cE337EC871EC8f3490285b70A42aAb07814769",
    "oraclePrice": 2544540000000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 254.454,
+   "priceRevert": null,
+   "baseFeed": "0x06A8E4b3aBB3B7543d8396FB2B763d22820cB295",
+   "feedAgeSeconds": 58424,
    "totalSupplyAssets": 28442379,
    "totalBorrowAssets": 25145280,
    "apiCollateralAssets": 76090129,
    "apiCollateralUsd": 193.79999658471388,
-   "apiBorrowUsd": 25.167677074978208,
-   "apiSupplyUsd": 28.46409067659334,
-   "morphoBalanceOfCollateral": 76090129,
-   "collateralUsdOnchain": 193.61437684566,
-   "borrowUsdOnchain": 25.14528
+   "apiBorrowUsd": 25.16773278829194,
+   "apiSupplyUsd": 28.464153687129006,
+   "borrowUsd": 25.14528
   },
   {
    "marketId": "0x6389d18d39260340670465786c9ffd0e9b49a82f02d2220063e1a10042c9f517",
@@ -647,15 +740,16 @@
    "oracle": "0x1e16279c2864B18F402d752fAbd86DccD4Fa3859",
    "oraclePrice": 2544540000000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 254.454,
+   "priceRevert": null,
+   "baseFeed": "0x06A8E4b3aBB3B7543d8396FB2B763d22820cB295",
+   "feedAgeSeconds": 58424,
    "totalSupplyAssets": 0,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
    "apiSupplyUsd": 0,
-   "morphoBalanceOfCollateral": 76090129,
-   "collateralUsdOnchain": 193.61437684566,
-   "borrowUsdOnchain": 0.0
+   "borrowUsd": 0.0
   },
   {
    "marketId": "0x23c5324881859a2163ff984d67449fa0f1c0e12f3c52a4dbbbfb4b3313c3f38c",
@@ -669,15 +763,299 @@
    "oracle": "0x6964d40b507c6da717334eAe7B775C9F365d576D",
    "oraclePrice": 2544540000000000000000000000000000000,
    "oraclePriceLoanPerCollateral": 254.454,
+   "priceRevert": null,
+   "baseFeed": null,
+   "feedAgeSeconds": null,
    "totalSupplyAssets": 0,
    "totalBorrowAssets": 0,
    "apiCollateralAssets": 0,
    "apiCollateralUsd": 0,
    "apiBorrowUsd": 0,
    "apiSupplyUsd": 0,
-   "morphoBalanceOfCollateral": 76090129,
-   "collateralUsdOnchain": 193.61437684566,
-   "borrowUsdOnchain": 0.0
+   "borrowUsd": 0.0
   }
- ]
+ ],
+ "otherVenues": {
+  "block": 63320756,
+  "aaveV3Base": {
+   "pool": "0xA238Dd80C259a72e81d7e4664a9801593F98d1c5",
+   "reserves": 15,
+   "stockReserves": []
+  },
+  "moonwell": {
+   "comptroller": "0xfBb21d0380beE3312B33c4353c8936a0F13EF26C",
+   "markets": 21,
+   "withUnderlying": 21,
+   "stockMarkets": []
+  },
+  "euler": {
+   "factory": "0x7F321498A801A191a93C840750ed637149dDf8D0",
+   "vaults": 460,
+   "stockVaults": [
+    {
+     "vault": "0x7624414c25038ecb268a098b9dccb2cde2901f76",
+     "asset": "0xb20000000000000000000078ee7ce2fe4908108c"
+    },
+    {
+     "vault": "0x37abbc17ba8d2470365534fb43f2ace21aa749d6",
+     "asset": "0xb2000000000000000000008bc8786b856e61707c"
+    },
+    {
+     "vault": "0x49c62c27b0049fba1124240ac69db94d198c61fe",
+     "asset": "0xb200000000000000000000c2e324d24d7eecd1fb"
+    },
+    {
+     "vault": "0xaa0f1191c9c2d0b5098088ca3c0630121b8ce9b9",
+     "asset": "0xb2000000000000000000002d0ba3164cc74f58b7"
+    },
+    {
+     "vault": "0x3b39f2a43fe11c67450f0ebf79992a1b14ef1afc",
+     "asset": "0xb20000000000000000000078ee7ce2fe4908108c"
+    },
+    {
+     "vault": "0x40c5788f416e231848cc109b96ff5f7f9a515c27",
+     "asset": "0xb2000000000000000000008bc8786b856e61707c"
+    },
+    {
+     "vault": "0x988c4966baa8536875aa937b02196610ea13e2bf",
+     "asset": "0xb200000000000000000000c2e324d24d7eecd1fb"
+    },
+    {
+     "vault": "0x4f74918c5ede7a06a3128f09b540ff7881b76f60",
+     "asset": "0xb2000000000000000000002d0ba3164cc74f58b7"
+    },
+    {
+     "vault": "0x5de68f7128f3c9abe12e1fc3f272059da64c49f0",
+     "asset": "0xb200000000000000000000d9192b6b456483c2e8"
+    },
+    {
+     "vault": "0x2d194e4b3bf650ac667e217cf195d9d7650c5080",
+     "asset": "0xb200000000000000000000ab99cfa739e253872b"
+    },
+    {
+     "vault": "0xb8831df27dfaa28fc7359b0f46320e7452d1e1ac",
+     "asset": "0xb2000000000000000000004884b426556b92883d"
+    },
+    {
+     "vault": "0xc8b330b7c368817d4c4f66a9a278b2e3e7c38b94",
+     "asset": "0xb200000000000000000000397293cb8cda9a10c5"
+    },
+    {
+     "vault": "0x593a04a8132e1b8d03466e455a14af5076c4e392",
+     "asset": "0xb2000000000000000000007b9fcbd005511acbd5"
+    },
+    {
+     "vault": "0x76bc5ccaebdafb556027930bd2413a9635275539",
+     "asset": "0xb2000000000000000000001e800a7f5189430cd0"
+    },
+    {
+     "vault": "0x9f51302fe510995863469ee3ee6395669ccebe6c",
+     "asset": "0xb200000000000000000000d9192b6b456483c2e8"
+    },
+    {
+     "vault": "0x18b854c4077248f3daa6f039db148813deab7163",
+     "asset": "0xb200000000000000000000ab99cfa739e253872b"
+    },
+    {
+     "vault": "0x48449a36d44ff016b047816ed3b72d86865e9da5",
+     "asset": "0xb2000000000000000000004884b426556b92883d"
+    },
+    {
+     "vault": "0xd8748eea9806249c89ec30112e2b871bad63e325",
+     "asset": "0xb200000000000000000000397293cb8cda9a10c5"
+    },
+    {
+     "vault": "0xe881b1b5b52c48ef87115da3f2d2c80b06bcf6a2",
+     "asset": "0xb2000000000000000000007b9fcbd005511acbd5"
+    },
+    {
+     "vault": "0x52d6f343f42e0ffb48505876cf9a012179e7569d",
+     "asset": "0xb2000000000000000000001e800a7f5189430cd0"
+    },
+    {
+     "vault": "0xfe885b1cfd237e8ed2d839335143752ee15856ba",
+     "asset": "0xb20000000000000000000078ee7ce2fe4908108c"
+    },
+    {
+     "vault": "0x89161da2d55002100cfe066e6165e5d6d5837b79",
+     "asset": "0xb20000000000000000000078ee7ce2fe4908108c"
+    },
+    {
+     "vault": "0xb9c1d2343d44efcda56f6c33bb99836bfde7bc4f",
+     "asset": "0xb20000000000000000000016e38fd364d271ba28"
+    },
+    {
+     "vault": "0x6d603973b100ca8ace4321773d1b8f94af63b2d0",
+     "asset": "0xb20000000000000000000016e38fd364d271ba28"
+    }
+   ]
+  },
+  "fluid": {
+   "source": "GET https://api.fluid.instadapp.io/v2/8453/vaults (API only, no on-chain read)",
+   "vaults": 31,
+   "stockVaults": []
+  },
+  "aaveV4Base": {
+   "hub": "0xa4d5947Eb727A052bae69C593FfC84247EC9864E",
+   "spoke": "0x17905Db0e4A3514467539956c084180616AE7B8D",
+   "oracle": "0xaBaf048fD7675Ea34a84332371ffd5D55E322A47",
+   "reserves": [
+    {
+     "reserveId": 0,
+     "token": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+     "isStock": true,
+     "decimals": 8,
+     "collateralFactor": 0.78,
+     "maxLiquidationBonus": 0.05499999999999994,
+     "liquidationFee": 0.1,
+     "suppliedRaw": 239899834857,
+     "hubAddedRaw": 239902743052,
+     "totalDebtRaw": 0,
+     "price8": 35832871417,
+     "priceFeed": "0x787f13dEa48Db0897CbCDD985de77809D837F988",
+     "feedAgeSeconds": 61857,
+     "suppliedUsd": 859629.9935390416,
+     "debtUsd": 0.0
+    },
+    {
+     "reserveId": 1,
+     "token": "0xb200000000000000000000d9192b6B456483C2E8",
+     "isStock": true,
+     "decimals": 8,
+     "collateralFactor": 0.73,
+     "maxLiquidationBonus": 0.05499999999999994,
+     "liquidationFee": 0.1,
+     "suppliedRaw": 218148427079,
+     "hubAddedRaw": 218149542711,
+     "totalDebtRaw": 0,
+     "price8": 25445400000,
+     "priceFeed": "0x06A8E4b3aBB3B7543d8396FB2B763d22820cB295",
+     "feedAgeSeconds": 59075,
+     "suppliedUsd": 555087.3986395987,
+     "debtUsd": 0.0
+    },
+    {
+     "reserveId": 2,
+     "token": "0xb2000000000000000000002D0BA3164cc74f58B7",
+     "isStock": true,
+     "decimals": 8,
+     "collateralFactor": 0.76,
+     "maxLiquidationBonus": 0.05499999999999994,
+     "liquidationFee": 0.1,
+     "suppliedRaw": 2255855106274,
+     "hubAddedRaw": 2255855498008,
+     "totalDebtRaw": 0,
+     "price8": 27602905646,
+     "priceFeed": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
+     "feedAgeSeconds": 51951,
+     "suppliedUsd": 6226815.564952852,
+     "debtUsd": 0.0
+    },
+    {
+     "reserveId": 3,
+     "token": "0xb2000000000000000000008bC8786B856E61707C",
+     "isStock": true,
+     "decimals": 8,
+     "collateralFactor": 0.65,
+     "maxLiquidationBonus": 0.05499999999999994,
+     "liquidationFee": 0.1,
+     "suppliedRaw": 617317186285,
+     "hubAddedRaw": 617317186285,
+     "totalDebtRaw": 0,
+     "price8": 62881725610,
+     "priceFeed": "0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D",
+     "feedAgeSeconds": 55534,
+     "suppliedUsd": 3881796.9922310626,
+     "debtUsd": 0.0
+    },
+    {
+     "reserveId": 4,
+     "token": "0xB200000000000000000000Ab99cFa739E253872B",
+     "isStock": true,
+     "decimals": 8,
+     "collateralFactor": 0.79,
+     "maxLiquidationBonus": 0.05499999999999994,
+     "liquidationFee": 0.1,
+     "suppliedRaw": 74346901270,
+     "hubAddedRaw": 74348971891,
+     "totalDebtRaw": 0,
+     "price8": 49490000000,
+     "priceFeed": "0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c",
+     "feedAgeSeconds": 46866,
+     "suppliedUsd": 367942.81438523,
+     "debtUsd": 0.0
+    },
+    {
+     "reserveId": 5,
+     "token": "0xb20000000000000000000078ee7ce2fE4908108C",
+     "isStock": true,
+     "decimals": 8,
+     "collateralFactor": 0.7,
+     "maxLiquidationBonus": 0.05499999999999994,
+     "liquidationFee": 0.1,
+     "suppliedRaw": 3387962740043,
+     "hubAddedRaw": 3387987649387,
+     "totalDebtRaw": 0,
+     "price8": 14961143864,
+     "priceFeed": "0x04689a41629776563E6822F76f2e57D148d28513",
+     "feedAgeSeconds": 50010,
+     "suppliedUsd": 5068779.7959654955,
+     "debtUsd": 0.0
+    },
+    {
+     "reserveId": 6,
+     "token": "0xb2000000000000000000001e800a7f5189430cD0",
+     "isStock": true,
+     "decimals": 8,
+     "collateralFactor": 0.65,
+     "maxLiquidationBonus": 0.05499999999999994,
+     "liquidationFee": 0.1,
+     "suppliedRaw": 281617704533,
+     "hubAddedRaw": 281618233840,
+     "totalDebtRaw": 0,
+     "price8": 39877700000,
+     "priceFeed": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
+     "feedAgeSeconds": 49658,
+     "suppliedUsd": 1123026.6336055615,
+     "debtUsd": 0.0
+    },
+    {
+     "reserveId": 7,
+     "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+     "isStock": false,
+     "decimals": 6,
+     "collateralFactor": 0.0,
+     "maxLiquidationBonus": 0.0,
+     "liquidationFee": 0.0,
+     "suppliedRaw": 11547851621645,
+     "hubAddedRaw": 11720961103482,
+     "totalDebtRaw": 8416758684989,
+     "price8": 99982964,
+     "priceFeed": "0xC7d0f8dCC1F860ca752054c59Ea82Ba2A5AaB50c",
+     "feedAgeSeconds": null,
+     "suppliedUsd": 11545884.329642737,
+     "debtUsd": 8415324.805979425
+    },
+    {
+     "reserveId": 8,
+     "token": "0xb2000000000000000000007b9fcbd005511aCBd5",
+     "isStock": true,
+     "decimals": 8,
+     "collateralFactor": 0.55,
+     "maxLiquidationBonus": 0.06499999999999995,
+     "liquidationFee": 0.1,
+     "suppliedRaw": 1094438080292,
+     "hubAddedRaw": 1094438108429,
+     "totalDebtRaw": 0,
+     "price8": 13230700000,
+     "priceFeed": "0x6A634B235903C4ad6376892180d6fF8612e3Fa68",
+     "feedAgeSeconds": 48666,
+     "suppliedUsd": 1448018.1908919367,
+     "debtUsd": 0.0
+    }
+   ],
+   "stockCollateralUsd": 19531097.38421078,
+   "debtUsd": 8415324.805979425
+  }
+ }
 }
