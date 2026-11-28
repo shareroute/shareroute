@@ -1,0 +1,8 @@
+.progress/
+uptick/
+research/signals/raw/
+node_modules/
+.env
+.env.*
+__pycache__/
+*.pyc

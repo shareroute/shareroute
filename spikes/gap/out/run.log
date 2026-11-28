@@ -1,0 +1,3 @@
+python3:1: command not found: _load_pyenv
+NVDAc   rounds= 2093 days= 116.1 gaps= 35 weekend= 16 worst=  2.62% (2026-11-06T21:39:16Z -> 2026-11-09T01:00:33Z) longest= 77.94h maxLLTV= 92.38% p50=931s frozen12h=0.4113
+GOOGLc  rounds= 1120 days= 116.1 gaps= 50 weekend= 16 worst=  0.78% (2026-08-25T14:22:43Z -> 2026-08-26T13:30:41Z) longest= 81.60h maxLLTV= 94.22% p50=2132s frozen12h=0.5262
