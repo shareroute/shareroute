@@ -1,0 +1,145 @@
+[
+ {
+  "stock": "0xb20000000000000000000016e38FD364d271Ba28",
+  "symbol": "ANTc",
+  "feed": "0xeEDc7412E991a3F2BD693eb2aC7fB0F27d4660dA",
+  "pool": "0x599c4225fe90214795a0be228d20d7680f8ced15",
+  "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "token1": "0xb20000000000000000000016e38fd364d271ba28",
+  "fee": 500,
+  "tickSpacing": 10,
+  "decimals": 8
+ },
+ {
+  "stock": "0xB20000000000000000000019f6E7C675b73C2e4D",
+  "symbol": "CRCLc",
+  "feed": "0x0231cF2635D1E17bB5c2462cc7504Ba1fBd61f33",
+  "pool": "0x294666ad6a415e8c33af801225c04079bb4f1133",
+  "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "token1": "0xb20000000000000000000019f6e7c675b73c2e4d",
+  "fee": 525,
+  "tickSpacing": 10,
+  "decimals": 8
+ },
+ {
+  "stock": "0xb2000000000000000000001e800a7f5189430cD0",
+  "symbol": "TSLAc",
+  "feed": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
+  "pool": "0x7a33000372f3f028f074182ccb9d16cbeefbf920",
+  "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "token1": "0xb2000000000000000000001e800a7f5189430cd0",
+  "fee": 188,
+  "tickSpacing": 10,
+  "decimals": 8
+ },
+ {
+  "stock": "0xb2000000000000000000002D0BA3164cc74f58B7",
+  "symbol": "GOOGLc",
+  "feed": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
+  "pool": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
+  "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "token1": "0xb2000000000000000000002d0ba3164cc74f58b7",
+  "fee": 158,
+  "tickSpacing": 10,
+  "decimals": 8
+ },
+ {
+  "stock": "0xb200000000000000000000397293Cb8cda9a10c5",
+  "symbol": "SNDKc",
+  "feed": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
+  "pool": "0x2836e062a3fe75943a7f4a552e2365b98e414e75",
+  "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "token1": "0xb200000000000000000000397293cb8cda9a10c5",
+  "fee": 221,
+  "tickSpacing": 10,
+  "decimals": 8
+ },
+ {
+  "stock": "0xb2000000000000000000004884b426556b92883d",
+  "symbol": "MSTRc",
+  "feed": "0xB3cE282CD188b35DA0E38D8Bc7d58e33173D202a",
+  "pool": "0x66dcd42e6314b287110922ae36cb2a8bdeecc153",
+  "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "token1": "0xb2000000000000000000004884b426556b92883d",
+  "fee": 175,
+  "tickSpacing": 10,
+  "decimals": 8
+ },
+ {
+  "stock": "0xB2000000000000000000004AFF16039bA04bdFBc",
+  "symbol": "INTCc",
+  "feed": "0xAB657C39bac0D5886250D70849e2E3E008F2EECB",
+  "pool": "0x3d384288fa79b51de882b06b617ab7989ccad4f3",
+  "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "token1": "0xb2000000000000000000004aff16039ba04bdfbc",
+  "fee": 525,
+  "tickSpacing": 10,
+  "decimals": 8
+ },
+ {
+  "stock": "0xb20000000000000000000078ee7ce2fE4908108C",
+  "symbol": "NVDAc",
+  "feed": "0x04689a41629776563E6822F76f2e57D148d28513",
+  "pool": "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
+  "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+  "fee": 278,
+  "tickSpacing": 10,
+  "decimals": 8
+ },
+ {
+  "stock": "0xb2000000000000000000007b9fcbd005511aCBd5",
+  "symbol": "SPCXc",
+  "feed": "0x6A634B235903C4ad6376892180d6fF8612e3Fa68",
+  "pool": "0x880db7dda4407d99508574e680d067d1164b3cfe",
+  "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "token1": "0xb2000000000000000000007b9fcbd005511acbd5",
+  "fee": 158,
+  "tickSpacing": 10,
+  "decimals": 8
+ },
+ {
+  "stock": "0xb2000000000000000000008bC8786B856E61707C",
+  "symbol": "METAc",
+  "feed": "0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D",
+  "pool": "0xd072410fa13d242e1d53721bcf7af02e3455dc96",
+  "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "token1": "0xb2000000000000000000008bc8786b856e61707c",
+  "fee": 185,
+  "tickSpacing": 10,
+  "decimals": 8
+ },
+ {
+  "stock": "0xB200000000000000000000Ab99cFa739E253872B",
+  "symbol": "MSFTc",
+  "feed": "0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c",
+  "pool": "0x2740c0faab738f6e346e545fde02aef9b1a01ee7",
+  "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "token1": "0xb200000000000000000000ab99cfa739e253872b",
+  "fee": 158,
+  "tickSpacing": 10,
+  "decimals": 8
+ },
+ {
+  "stock": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+  "symbol": "AAPLc",
+  "feed": "0x787f13dEa48Db0897CbCDD985de77809D837F988",
+  "pool": "0xf5fcb9cdafce67d50afef298f88e709d2b946ba6",
+  "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "token1": "0xb200000000000000000000c2e324d24d7eecd1fb",
+  "fee": 158,
+  "tickSpacing": 10,
+  "decimals": 8
+ },
+ {
+  "stock": "0xb200000000000000000000d9192b6B456483C2E8",
+  "symbol": "AMZNc",
+  "feed": "0x06A8E4b3aBB3B7543d8396FB2B763d22820cB295",
+  "pool": "0x532e0f46d1e528507fc9454d5847c231f23bddf6",
+  "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "token1": "0xb200000000000000000000d9192b6b456483c2e8",
+  "fee": 158,
+  "tickSpacing": 10,
+  "decimals": 8
+ }
+]

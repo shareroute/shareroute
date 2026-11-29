@@ -121,7 +121,9 @@ def euler(stock, block):
     out = cast("call", MULTICALL3, "aggregate3((address,bool,bytes)[])((bool,bytes)[])", calls, "--block", str(block))
     assets = [("0x" + w[-40:]).lower() for w in WORD.findall(out)]
     assert len(assets) == n, (len(assets), n)
-    return dict(factory=EULER_FACTORY, vaults=n, stockVaults=[dict(vault=v, asset=a) for v, a in zip(vaults, assets) if a in stock])
+    hits = [dict(vault=v, asset=a, totalAssetsRaw=int(call(v, "totalAssets()(uint256)", block=block)[0]),
+                 totalBorrowsRaw=int(call(v, "totalBorrows()(uint256)", block=block)[0])) for v, a in zip(vaults, assets) if a in stock]
+    return dict(factory=EULER_FACTORY, vaults=n, stockVaults=hits)
 
 def fluid(stock):
     raw = urllib.request.urlopen(urllib.request.Request("https://api.fluid.instadapp.io/v2/8453/vaults", headers={"user-agent": "spike/1"}), timeout=60).read().decode()
@@ -158,6 +160,11 @@ def venues():
     block = int(cast("block-number"))
     res = dict(block=block, aaveV3Base=aave_v3(stock, block), moonwell=moonwell(stock, block), euler=euler(stock, block), fluid=fluid(stock),
                aaveV4Base=aave_v4(block, stock))
+    px = {r["token"].lower(): r["price8"] / 1e8 for r in res["aaveV4Base"]["reserves"] if r["isStock"]}  # stock USD price per token, Aave v4 oracle
+    for v in res["euler"]["stockVaults"]:
+        v["totalAssetsUsdAtAaveV4Price"] = v["totalAssetsRaw"] / 1e8 * px[v["asset"]] if v["asset"] in px else None  # all B20 stock tokens use 8 decimals
+    res["euler"]["totalAssetsUsd"] = sum(v["totalAssetsUsdAtAaveV4Price"] or 0 for v in res["euler"]["stockVaults"])
+    res["euler"]["totalBorrowsRawSum"] = sum(v["totalBorrowsRaw"] for v in res["euler"]["stockVaults"])
     d = json.loads(OUT.read_text()); d["otherVenues"] = res
     OUT.write_text(json.dumps(d, indent=1))
     print(json.dumps({k: v for k, v in res.items() if k != "aaveV4Base"}, indent=1))

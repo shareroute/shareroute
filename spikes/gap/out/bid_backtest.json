@@ -1,81 +1,83 @@
 {
  "0.005": {
-  "silences": 30,
-  "fills": 25,
-  "fill_rate": 0.833,
-  "wins": 19,
-  "losses": 6,
-  "mean_saving_pct_per_fill": 0.826,
+  "silences": 47,
+  "fills": 41,
+  "fill_rate": 0.872,
+  "wins": 33,
+  "losses": 8,
+  "mean_saving_pct_per_fill": 0.802,
   "worst_fill_pct": -2.286,
-  "expected_saving_pct_per_silence": 0.688,
+  "expected_saving_pct_per_silence": 0.699,
   "negative_cases": [
    "NVDAc 2026-11-02T01:19 reopen -0.51% bid -0.5% -> -0.16%",
    "NVDAc 2026-11-06T21:39 reopen -2.62% bid -0.5% -> -2.29%",
    "GOOGLc 2026-10-26T00:00 reopen -0.51% bid -0.5% -> -0.16%",
    "GOOGLc 2026-10-26T17:38 reopen -0.50% bid -0.5% -> -0.15%",
    "GOOGLc 2026-11-09T21:29 reopen -0.70% bid -0.5% -> -0.36%",
-   "GOOGLc 2026-11-16T19:40 reopen -0.53% bid -0.5% -> -0.18%"
+   "GOOGLc 2026-11-16T19:40 reopen -0.53% bid -0.5% -> -0.18%",
+   "AMZNc 2026-10-22T20:01 reopen -0.52% bid -0.5% -> -0.17%",
+   "AMZNc 2026-10-27T18:45 reopen -0.55% bid -0.5% -> -0.20%"
   ]
  },
  "0.01": {
-  "silences": 30,
-  "fills": 18,
-  "fill_rate": 0.6,
-  "wins": 17,
+  "silences": 47,
+  "fills": 26,
+  "fill_rate": 0.553,
+  "wins": 25,
   "losses": 1,
-  "mean_saving_pct_per_fill": 1.592,
+  "mean_saving_pct_per_fill": 1.598,
   "worst_fill_pct": -1.791,
-  "expected_saving_pct_per_silence": 0.955,
+  "expected_saving_pct_per_silence": 0.884,
   "negative_cases": [
    "NVDAc 2026-11-06T21:39 reopen -2.62% bid -1.0% -> -1.79%"
   ]
  },
  "0.015": {
-  "silences": 30,
-  "fills": 15,
-  "fill_rate": 0.5,
-  "wins": 14,
+  "silences": 47,
+  "fills": 22,
+  "fill_rate": 0.468,
+  "wins": 21,
   "losses": 1,
-  "mean_saving_pct_per_fill": 2.187,
+  "mean_saving_pct_per_fill": 2.178,
   "worst_fill_pct": -1.292,
-  "expected_saving_pct_per_silence": 1.093,
+  "expected_saving_pct_per_silence": 1.02,
   "negative_cases": [
    "NVDAc 2026-11-06T21:39 reopen -2.62% bid -1.5% -> -1.29%"
   ]
  },
  "0.02": {
-  "silences": 30,
-  "fills": 14,
-  "fill_rate": 0.467,
-  "wins": 13,
+  "silences": 47,
+  "fills": 20,
+  "fill_rate": 0.426,
+  "wins": 19,
   "losses": 1,
-  "mean_saving_pct_per_fill": 2.737,
+  "mean_saving_pct_per_fill": 2.644,
   "worst_fill_pct": -0.788,
-  "expected_saving_pct_per_silence": 1.277,
+  "expected_saving_pct_per_silence": 1.125,
   "negative_cases": [
    "NVDAc 2026-11-06T21:39 reopen -2.62% bid -2.0% -> -0.79%"
   ]
  },
  "0.03": {
-  "silences": 30,
-  "fills": 8,
-  "fill_rate": 0.267,
-  "wins": 8,
+  "silences": 47,
+  "fills": 10,
+  "fill_rate": 0.213,
+  "wins": 10,
   "losses": 0,
-  "mean_saving_pct_per_fill": 3.511,
+  "mean_saving_pct_per_fill": 3.383,
   "worst_fill_pct": 0.237,
-  "expected_saving_pct_per_silence": 0.936,
+  "expected_saving_pct_per_silence": 0.72,
   "negative_cases": []
  },
  "0.04": {
-  "silences": 30,
-  "fills": 2,
-  "fill_rate": 0.067,
-  "wins": 2,
+  "silences": 47,
+  "fills": 3,
+  "fill_rate": 0.064,
+  "wins": 3,
   "losses": 0,
-  "mean_saving_pct_per_fill": 2.66,
+  "mean_saving_pct_per_fill": 3.034,
   "worst_fill_pct": 1.282,
-  "expected_saving_pct_per_silence": 0.177,
+  "expected_saving_pct_per_silence": 0.194,
   "negative_cases": []
  }
 }

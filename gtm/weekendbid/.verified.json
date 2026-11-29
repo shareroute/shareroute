@@ -1,0 +1,186 @@
+{
+ "4cb954154a6276c2": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://x.com/JohannKerbrat/status/2098532668669628663",
+  "file": "DEMAND.md",
+  "line": 6,
+  "at": "2026-11-28"
+ },
+ "bea3c9dd3ce24391": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://x.com/gate_ventures/status/2097559674682011916",
+  "file": "DEMAND.md",
+  "line": 13,
+  "at": "2026-11-28"
+ },
+ "e661a07676e17404": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://x.com/tomdrawneth/status/2126241251934851480",
+  "file": "DEMAND.md",
+  "line": 20,
+  "at": "2026-11-28"
+ },
+ "92de131137fea2ab": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://x.com/jussy_world/status/2115149068972499263",
+  "file": "DEMAND.md",
+  "line": 27,
+  "at": "2026-11-28"
+ },
+ "c05bcda7da2d5b16": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://x.com/CredoraNetwork/status/2125658379582624035",
+  "file": "DEMAND.md",
+  "line": 34,
+  "at": "2026-11-28"
+ },
+ "e9eca889deff5387": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://www.reddit.com/r/defi/comments/1x88fif/is_price_exposure_enough_for_rwa_assets_to_work/phuzcao/",
+  "file": "DEMAND.md",
+  "line": 41,
+  "at": "2026-11-28"
+ },
+ "a10c5cc4e93c7e62": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://www.reddit.com/r/defi/comments/1vl1l3t/opportunities_of_stock_tokens/p330trz/",
+  "file": "DEMAND.md",
+  "line": 48,
+  "at": "2026-11-28"
+ },
+ "3af71d9f84ebccf1": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://cryptobriefing.com/xstocks-weekend-dex-volume-surges/",
+  "file": "DEMAND.md",
+  "line": 55,
+  "at": "2026-11-28"
+ },
+ "ec2012146ba8a08f": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://www.chaotic.markets/blog/onchain/tokenized-stocks-weekend-price-monday-open",
+  "file": "DEMAND.md",
+  "line": 62,
+  "at": "2026-11-28"
+ },
+ "c9fde99d85a00296": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://blog.everstrike.io/tokenized-stock-arbitrage-trading-the-weekend-gap-before-mondays-open/",
+  "file": "DEMAND.md",
+  "line": 69,
+  "at": "2026-11-28"
+ },
+ "3bb128adf3ef5892": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://coinmetrics.substack.com/p/stock-market-that-never-sleeps-inside",
+  "file": "DEMAND.md",
+  "line": 76,
+  "at": "2026-11-28"
+ },
+ "a0a6d6569b3363b1": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://docs.chain.link/data-feeds/tokenized-equity-feeds/coinbase",
+  "file": "DEMAND.md",
+  "line": 83,
+  "at": "2026-11-28"
+ },
+ "2d4098eaaa662614": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://arxiv.org/abs/2610.21491",
+  "file": "DEMAND.md",
+  "line": 90,
+  "at": "2026-11-28"
+ },
+ "760c4d4e084ff693": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://docs.base.org/specifications/build-transaction/validity-transactions",
+  "file": "EDGE.md",
+  "line": 8,
+  "at": "2026-11-29"
+ },
+ "5ed83c3bf682ad89": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://docs.chain.link/data-feeds/tokenized-equity-feeds/coinbase",
+  "file": "EDGE.md",
+  "line": 15,
+  "at": "2026-11-29"
+ },
+ "bfea4b1dd8218857": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://docs.base.org/specifications/builder-codes/overview",
+  "file": "EDGE.md",
+  "line": 22,
+  "at": "2026-11-29"
+ },
+ "c8eb4f606a0da633": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://docs.base.org/specifications/b20/changelog",
+  "file": "EDGE.md",
+  "line": 29,
+  "at": "2026-11-29"
+ },
+ "eb35533fdb17d0e9": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://www.aero.xyz/articles/aero-launches-today/",
+  "file": "EDGE.md",
+  "line": 36,
+  "at": "2026-11-29"
+ },
+ "d5907edd42f621df": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://github.com/1inch/limit-order-protocol/releases",
+  "file": "EDGE.md",
+  "line": 43,
+  "at": "2026-11-29"
+ },
+ "3bd6c99753d146b0": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://arxiv.org/abs/2608.09188",
+  "file": "EDGE.md",
+  "line": 50,
+  "at": "2026-11-29"
+ },
+ "7cf3776001cd7115": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://arxiv.org/abs/2610.21491",
+  "file": "EDGE.md",
+  "line": 57,
+  "at": "2026-11-29"
+ },
+ "1d9afd1d65fc6ef1": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://api.dexscreener.com/tokens/v1/base/0xb20000000000000000000078ee7ce2fE4908108C",
+  "file": "USERS.md",
+  "line": 15,
+  "at": "2026-11-29"
+ },
+ "1a2c578a80c32b63": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://basescan.org/address/0x17905db0e4a3514467539956c084180616ae7b8d",
+  "file": "USERS.md",
+  "line": 20,
+  "at": "2026-11-29"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "block": 63326268,
+ "pool": "0xF668e21993f0ACd7ab00BB1cFbAeD0df28A3C8EC",
+ "validity_rpc_error_code": -32602,
+ "validity_rpc_served": true,
+ "sqrtPriceX96": 65185693045013179327886950961,
+ "sqrtPriceX96_slot": 6,
+ "mask": "0xffffffffffffffffffffffffffffffffffffffff"
+}

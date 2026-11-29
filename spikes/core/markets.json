@@ -776,7 +776,7 @@
   }
  ],
  "otherVenues": {
-  "block": 63320756,
+  "block": 63323039,
   "aaveV3Base": {
    "pool": "0xA238Dd80C259a72e81d7e4664a9801593F98d1c5",
    "reserves": 15,
@@ -794,101 +794,175 @@
    "stockVaults": [
     {
      "vault": "0x7624414c25038ecb268a098b9dccb2cde2901f76",
-     "asset": "0xb20000000000000000000078ee7ce2fe4908108c"
+     "asset": "0xb20000000000000000000078ee7ce2fe4908108c",
+     "totalAssetsRaw": 0,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 0.0
     },
     {
      "vault": "0x37abbc17ba8d2470365534fb43f2ace21aa749d6",
-     "asset": "0xb2000000000000000000008bc8786b856e61707c"
+     "asset": "0xb2000000000000000000008bc8786b856e61707c",
+     "totalAssetsRaw": 315390,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 1.9832267440137898
     },
     {
      "vault": "0x49c62c27b0049fba1124240ac69db94d198c61fe",
-     "asset": "0xb200000000000000000000c2e324d24d7eecd1fb"
+     "asset": "0xb200000000000000000000c2e324d24d7eecd1fb",
+     "totalAssetsRaw": 0,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 0.0
     },
     {
      "vault": "0xaa0f1191c9c2d0b5098088ca3c0630121b8ce9b9",
-     "asset": "0xb2000000000000000000002d0ba3164cc74f58b7"
+     "asset": "0xb2000000000000000000002d0ba3164cc74f58b7",
+     "totalAssetsRaw": 729446,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 2.0134829111852115
     },
     {
      "vault": "0x3b39f2a43fe11c67450f0ebf79992a1b14ef1afc",
-     "asset": "0xb20000000000000000000078ee7ce2fe4908108c"
+     "asset": "0xb20000000000000000000078ee7ce2fe4908108c",
+     "totalAssetsRaw": 537348706,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 803.935129560024
     },
     {
      "vault": "0x40c5788f416e231848cc109b96ff5f7f9a515c27",
-     "asset": "0xb2000000000000000000008bc8786b856e61707c"
+     "asset": "0xb2000000000000000000008bc8786b856e61707c",
+     "totalAssetsRaw": 42959592,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 270.13732764615514
     },
     {
      "vault": "0x988c4966baa8536875aa937b02196610ea13e2bf",
-     "asset": "0xb200000000000000000000c2e324d24d7eecd1fb"
+     "asset": "0xb200000000000000000000c2e324d24d7eecd1fb",
+     "totalAssetsRaw": 33168139,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 118.8509659928183
     },
     {
      "vault": "0x4f74918c5ede7a06a3128f09b540ff7881b76f60",
-     "asset": "0xb2000000000000000000002d0ba3164cc74f58b7"
+     "asset": "0xb2000000000000000000002d0ba3164cc74f58b7",
+     "totalAssetsRaw": 210081275,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 579.8853611816378
     },
     {
      "vault": "0x5de68f7128f3c9abe12e1fc3f272059da64c49f0",
-     "asset": "0xb200000000000000000000d9192b6b456483c2e8"
+     "asset": "0xb200000000000000000000d9192b6b456483c2e8",
+     "totalAssetsRaw": 271986,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 0.69207925644
     },
     {
      "vault": "0x2d194e4b3bf650ac667e217cf195d9d7650c5080",
-     "asset": "0xb200000000000000000000ab99cfa739e253872b"
+     "asset": "0xb200000000000000000000ab99cfa739e253872b",
+     "totalAssetsRaw": 131942,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 0.652980958
     },
     {
      "vault": "0xb8831df27dfaa28fc7359b0f46320e7452d1e1ac",
-     "asset": "0xb2000000000000000000004884b426556b92883d"
+     "asset": "0xb2000000000000000000004884b426556b92883d",
+     "totalAssetsRaw": 63426294,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": null
     },
     {
      "vault": "0xc8b330b7c368817d4c4f66a9a278b2e3e7c38b94",
-     "asset": "0xb200000000000000000000397293cb8cda9a10c5"
+     "asset": "0xb200000000000000000000397293cb8cda9a10c5",
+     "totalAssetsRaw": 134000,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": null
     },
     {
      "vault": "0x593a04a8132e1b8d03466e455a14af5076c4e392",
-     "asset": "0xb2000000000000000000007b9fcbd005511acbd5"
+     "asset": "0xb2000000000000000000007b9fcbd005511acbd5",
+     "totalAssetsRaw": 1450248095,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 1918.77974705165
     },
     {
      "vault": "0x76bc5ccaebdafb556027930bd2413a9635275539",
-     "asset": "0xb2000000000000000000001e800a7f5189430cd0"
+     "asset": "0xb2000000000000000000001e800a7f5189430cd0",
+     "totalAssetsRaw": 1410293,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 5.62392411661
     },
     {
      "vault": "0x9f51302fe510995863469ee3ee6395669ccebe6c",
-     "asset": "0xb200000000000000000000d9192b6b456483c2e8"
+     "asset": "0xb200000000000000000000d9192b6b456483c2e8",
+     "totalAssetsRaw": 0,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 0.0
     },
     {
      "vault": "0x18b854c4077248f3daa6f039db148813deab7163",
-     "asset": "0xb200000000000000000000ab99cfa739e253872b"
+     "asset": "0xb200000000000000000000ab99cfa739e253872b",
+     "totalAssetsRaw": 0,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 0.0
     },
     {
      "vault": "0x48449a36d44ff016b047816ed3b72d86865e9da5",
-     "asset": "0xb2000000000000000000004884b426556b92883d"
+     "asset": "0xb2000000000000000000004884b426556b92883d",
+     "totalAssetsRaw": 0,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": null
     },
     {
      "vault": "0xd8748eea9806249c89ec30112e2b871bad63e325",
-     "asset": "0xb200000000000000000000397293cb8cda9a10c5"
+     "asset": "0xb200000000000000000000397293cb8cda9a10c5",
+     "totalAssetsRaw": 0,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": null
     },
     {
      "vault": "0xe881b1b5b52c48ef87115da3f2d2c80b06bcf6a2",
-     "asset": "0xb2000000000000000000007b9fcbd005511acbd5"
+     "asset": "0xb2000000000000000000007b9fcbd005511acbd5",
+     "totalAssetsRaw": 0,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 0.0
     },
     {
      "vault": "0x52d6f343f42e0ffb48505876cf9a012179e7569d",
-     "asset": "0xb2000000000000000000001e800a7f5189430cd0"
+     "asset": "0xb2000000000000000000001e800a7f5189430cd0",
+     "totalAssetsRaw": 0,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 0.0
     },
     {
      "vault": "0xfe885b1cfd237e8ed2d839335143752ee15856ba",
-     "asset": "0xb20000000000000000000078ee7ce2fe4908108c"
+     "asset": "0xb20000000000000000000078ee7ce2fe4908108c",
+     "totalAssetsRaw": 0,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 0.0
     },
     {
      "vault": "0x89161da2d55002100cfe066e6165e5d6d5837b79",
-     "asset": "0xb20000000000000000000078ee7ce2fe4908108c"
+     "asset": "0xb20000000000000000000078ee7ce2fe4908108c",
+     "totalAssetsRaw": 0,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": 0.0
     },
     {
      "vault": "0xb9c1d2343d44efcda56f6c33bb99836bfde7bc4f",
-     "asset": "0xb20000000000000000000016e38fd364d271ba28"
+     "asset": "0xb20000000000000000000016e38fd364d271ba28",
+     "totalAssetsRaw": 0,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": null
     },
     {
      "vault": "0x6d603973b100ca8ace4321773d1b8f94af63b2d0",
-     "asset": "0xb20000000000000000000016e38fd364d271ba28"
+     "asset": "0xb20000000000000000000016e38fd364d271ba28",
+     "totalAssetsRaw": 0,
+     "totalBorrowsRaw": 0,
+     "totalAssetsUsdAtAaveV4Price": null
     }
-   ]
+   ],
+   "totalAssetsUsd": 3702.5542254185343,
+   "totalBorrowsRawSum": 0
   },
   "fluid": {
    "source": "GET https://api.fluid.instadapp.io/v2/8453/vaults (API only, no on-chain read)",
@@ -913,7 +987,7 @@
      "totalDebtRaw": 0,
      "price8": 35832871417,
      "priceFeed": "0x787f13dEa48Db0897CbCDD985de77809D837F988",
-     "feedAgeSeconds": 61857,
+     "feedAgeSeconds": 62314,
      "suppliedUsd": 859629.9935390416,
      "debtUsd": 0.0
     },
@@ -930,7 +1004,7 @@
      "totalDebtRaw": 0,
      "price8": 25445400000,
      "priceFeed": "0x06A8E4b3aBB3B7543d8396FB2B763d22820cB295",
-     "feedAgeSeconds": 59075,
+     "feedAgeSeconds": 59532,
      "suppliedUsd": 555087.3986395987,
      "debtUsd": 0.0
     },
@@ -947,7 +1021,7 @@
      "totalDebtRaw": 0,
      "price8": 27602905646,
      "priceFeed": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
-     "feedAgeSeconds": 51951,
+     "feedAgeSeconds": 52408,
      "suppliedUsd": 6226815.564952852,
      "debtUsd": 0.0
     },
@@ -964,7 +1038,7 @@
      "totalDebtRaw": 0,
      "price8": 62881725610,
      "priceFeed": "0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D",
-     "feedAgeSeconds": 55534,
+     "feedAgeSeconds": 55991,
      "suppliedUsd": 3881796.9922310626,
      "debtUsd": 0.0
     },
@@ -981,7 +1055,7 @@
      "totalDebtRaw": 0,
      "price8": 49490000000,
      "priceFeed": "0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c",
-     "feedAgeSeconds": 46866,
+     "feedAgeSeconds": 47323,
      "suppliedUsd": 367942.81438523,
      "debtUsd": 0.0
     },
@@ -998,7 +1072,7 @@
      "totalDebtRaw": 0,
      "price8": 14961143864,
      "priceFeed": "0x04689a41629776563E6822F76f2e57D148d28513",
-     "feedAgeSeconds": 50010,
+     "feedAgeSeconds": 50467,
      "suppliedUsd": 5068779.7959654955,
      "debtUsd": 0.0
     },
@@ -1015,7 +1089,7 @@
      "totalDebtRaw": 0,
      "price8": 39877700000,
      "priceFeed": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
-     "feedAgeSeconds": 49658,
+     "feedAgeSeconds": 50115,
      "suppliedUsd": 1123026.6336055615,
      "debtUsd": 0.0
     },
@@ -1027,14 +1101,14 @@
      "collateralFactor": 0.0,
      "maxLiquidationBonus": 0.0,
      "liquidationFee": 0.0,
-     "suppliedRaw": 11547851621645,
-     "hubAddedRaw": 11720961103482,
-     "totalDebtRaw": 8416758684989,
+     "suppliedRaw": 11527899832491,
+     "hubAddedRaw": 11701009366268,
+     "totalDebtRaw": 8416762590736,
      "price8": 99982964,
      "priceFeed": "0xC7d0f8dCC1F860ca752054c59Ea82Ba2A5AaB50c",
      "feedAgeSeconds": null,
-     "suppliedUsd": 11545884.329642737,
-     "debtUsd": 8415324.805979425
+     "suppliedUsd": 11525935.939475534,
+     "debtUsd": 8415328.711061042
     },
     {
      "reserveId": 8,
@@ -1049,13 +1123,13 @@
      "totalDebtRaw": 0,
      "price8": 13230700000,
      "priceFeed": "0x6A634B235903C4ad6376892180d6fF8612e3Fa68",
-     "feedAgeSeconds": 48666,
+     "feedAgeSeconds": 49123,
      "suppliedUsd": 1448018.1908919367,
      "debtUsd": 0.0
     }
    ],
    "stockCollateralUsd": 19531097.38421078,
-   "debtUsd": 8415324.805979425
+   "debtUsd": 8415328.711061042
   }
  }
 }
