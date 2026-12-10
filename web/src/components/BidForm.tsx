@@ -23,8 +23,8 @@ export function BidForm({ desk, symbol, onSymbol, discount, onDiscount, onPlaced
   const [tip, setTip] = useState("10");
   const [silence, setSilence] = useState("0");
 
-  // basisBps: -discount * 100 when discount > 0, or +50 bps in instant swap mode if discount == 0
-  const maxBasisBps = mode === "swap" ? Math.round((discount <= 0 ? 0.5 : -discount) * 100) : Math.round(-discount * 100);
+  // the 0.5 step is a +50 bps ceiling for an instant swap; every other step bids that far under NAV
+  const maxBasisBps = mode === "swap" && discount === 0.5 ? 50 : Math.round(-discount * 100);
   const limitTokenPrice = row.frozen * (1 + maxBasisBps / 10_000);
   const limitSharePrice = limitTokenPrice / row.multiplier;
 
@@ -52,7 +52,7 @@ export function BidForm({ desk, symbol, onSymbol, discount, onDiscount, onPlaced
     address: USDC, abi: erc20Abi, functionName: "allowance", args: address && SHAREROUTE_ADDRESS ? [address, SHAREROUTE_ADDRESS] : undefined,
     query: { enabled: !!address && !!SHAREROUTE_ADDRESS },
   });
-  const { data: balance } = useReadContract({
+  const { data: balance, refetch: refetchBalance } = useReadContract({
     address: USDC, abi: erc20Abi, functionName: "balanceOf", args: address ? [address] : undefined, query: { enabled: !!address },
   });
 
@@ -66,7 +66,12 @@ export function BidForm({ desk, symbol, onSymbol, discount, onDiscount, onPlaced
   const approveRx = useWaitForTransactionReceipt({ hash: approve.data });
   const execRx = useWaitForTransactionReceipt({ hash: exec.data });
   useEffect(() => { if (approveRx.isSuccess) refetchAllowance(); }, [approveRx.isSuccess, refetchAllowance]);
-  useEffect(() => { if (execRx.isSuccess) onPlaced(); }, [execRx.isSuccess, onPlaced]);
+  useEffect(() => {
+    if (!execRx.isSuccess) return;
+    refetchAllowance(); // the swap or order spent the exact approval
+    refetchBalance();
+    onPlaced();
+  }, [execRx.isSuccess, refetchAllowance, refetchBalance, onPlaced]);
 
   const usdc = units ? Number(formatUnits(units, 6)) : 0;
   const expiry = desk.market.reopenAt ?? (Date.now() + 7 * 86400_000);

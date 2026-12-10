@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import type { Desk as DeskData } from "@/lib/types";
 import { age, pct, short, until, usd } from "@/lib/format";
 import { outcome } from "@/lib/history";
@@ -16,6 +16,7 @@ export function Desk({ desk }: { desk: DeskData }) {
   const [discount, setDiscount] = useState(0.5);
   const [now, setNow] = useState(desk.readAt);
   const [placed, setPlaced] = useState(0);
+  const onPlaced = useCallback(() => setPlaced((n) => n + 1), []);
   useEffect(() => { const t = setInterval(() => setNow(Date.now()), 30_000); return () => clearInterval(t); }, []);
 
   const row = desk.rows.find((r) => r.symbol === symbol)!;
@@ -43,7 +44,7 @@ export function Desk({ desk }: { desk: DeskData }) {
 
       <div className="kpi-strip num" aria-label="Onchain market summary">
         <div className="kpi-cell">
-          <span className="k">Aerodrome CL Depth ({totalPools} pools)</span>
+          <span className="k">Deepest-pool depth ({totalPools} CL pools tracked)</span>
           <strong className="v">{usd(totalPoolLiq)}</strong>
           <small>Metaquoter {short(desk.metaquoterAddress)}</small>
         </div>
@@ -71,7 +72,7 @@ export function Desk({ desk }: { desk: DeskData }) {
           </div>
           <h1>Trade exact shares with a <em>Chainlink NAV</em> guard.</h1>
           <p className="lede">
-            Coinbase B20 stock tokens apply corporate-action multipliers ({desk.rows.find((r) => r.symbol === "SNDKc")?.multiplier ?? 8}x on SNDKc, 1.0005x on NVDAc) while liquidity fragments across 29 Aerodrome Slipstream pools. ShareRoute converts between B20 tokens and underlying shares, quotes executable pool depth via Aero Metaquoter, and enforces your basis cap onchain 24/7.
+            Coinbase B20 stock tokens apply corporate-action multipliers ({desk.rows.find((r) => r.symbol === "SNDKc")?.multiplier ?? 8}x on SNDKc, 1.0005x on NVDAc) while liquidity fragments across {totalPools} Aerodrome Slipstream pools. ShareRoute converts between B20 tokens and underlying shares, quotes executable pool depth via Aero Metaquoter, and enforces your basis cap onchain 24/7.
           </p>
 
           <section className="stage" aria-label={`${row.symbol} execution and basis stage`}>
@@ -170,7 +171,7 @@ export function Desk({ desk }: { desk: DeskData }) {
           <MyBids rows={desk.rows} refresh={placed} />
         </main>
 
-        <BidForm desk={desk} symbol={symbol} onSymbol={setSymbol} discount={discount} onDiscount={setDiscount} onPlaced={() => setPlaced((n) => n + 1)} />
+        <BidForm desk={desk} symbol={symbol} onSymbol={setSymbol} discount={discount} onDiscount={setDiscount} onPlaced={onPlaced} />
       </div>
 
       <footer className="foot">
