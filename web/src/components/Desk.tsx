@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import type { Desk as DeskData } from "@/lib/types";
 import { age, pct, short, until, usd } from "@/lib/format";
 import { outcome } from "@/lib/history";
-import { BID_ADDRESS } from "@/lib/abi";
+import { SHAREROUTE_ADDRESS } from "@/lib/abi";
 import { BidForm } from "./BidForm";
 import { Connect } from "./Connect";
 import { Instrument } from "./Instrument";
@@ -177,7 +177,7 @@ export function Desk({ desk }: { desk: DeskData }) {
         <span>Base mainnet block {desk.block.toLocaleString("en-US")}</span>
         <span>Aero Metaquoter {short(desk.metaquoterAddress)} · Metarouter {short(desk.metarouterAddress)}</span>
         <span>Aave V4 Spoke {short(desk.aaveSummary.spoke)} (block {desk.aaveSummary.block.toLocaleString("en-US")})</span>
-        {BID_ADDRESS && <a href={`https://basescan.org/address/${BID_ADDRESS}`} target="_blank" rel="noreferrer">ShareRoute {short(BID_ADDRESS)}</a>}
+        {SHAREROUTE_ADDRESS && <a href={`https://basescan.org/address/${SHAREROUTE_ADDRESS}`} target="_blank" rel="noreferrer">ShareRoute {short(SHAREROUTE_ADDRESS)}</a>}
       </footer>
     </div>
   );

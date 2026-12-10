@@ -1,9 +1,9 @@
 "use client";
 import { useEffect, useState } from "react";
 import { formatUnits, parseUnits } from "viem";
-import { useAccount, useChainId, useReadContract, useSwitchChain, useWaitForTransactionReceipt, useWriteContract } from "wagmi";
+import { useAccount, usePublicClient, useReadContract, useSwitchChain, useWaitForTransactionReceipt, useWriteContract } from "wagmi";
 import { base } from "wagmi/chains";
-import { BID_ADDRESS, USDC, erc20Abi, shareRouteAbi } from "@/lib/abi";
+import { HOOK_GAS_HEADROOM, SHAREROUTE_ADDRESS, USDC, erc20Abi, shareRouteAbi } from "@/lib/abi";
 import { DATA_SUFFIX } from "@/lib/wagmi";
 import { etStamp, pct, usd } from "@/lib/format";
 import type { Desk } from "@/lib/types";
@@ -15,8 +15,7 @@ export function BidForm({ desk, symbol, onSymbol, discount, onDiscount, onPlaced
   desk: Desk; symbol: string; onSymbol: (s: string) => void; discount: number; onDiscount: (d: number) => void; onPlaced: () => void;
 }) {
   const row = desk.rows.find((r) => r.symbol === symbol)!;
-  const { address, isConnected } = useAccount();
-  const chainId = useChainId();
+  const { address, isConnected, chainId } = useAccount();
   const { switchChain } = useSwitchChain();
   const [mode, setMode] = useState<"swap" | "order">("swap");
   const [unitMode, setUnitMode] = useState<"usdc" | "shares">("shares");
@@ -50,11 +49,16 @@ export function BidForm({ desk, symbol, onSymbol, discount, onDiscount, onPlaced
   }
 
   const { data: allowance, refetch: refetchAllowance } = useReadContract({
-    address: USDC, abi: erc20Abi, functionName: "allowance", args: address && BID_ADDRESS ? [address, BID_ADDRESS] : undefined,
-    query: { enabled: !!address && !!BID_ADDRESS },
+    address: USDC, abi: erc20Abi, functionName: "allowance", args: address && SHAREROUTE_ADDRESS ? [address, SHAREROUTE_ADDRESS] : undefined,
+    query: { enabled: !!address && !!SHAREROUTE_ADDRESS },
   });
   const { data: balance } = useReadContract({
     address: USDC, abi: erc20Abi, functionName: "balanceOf", args: address ? [address] : undefined, query: { enabled: !!address },
+  });
+
+  const { data: market } = useReadContract({
+    address: SHAREROUTE_ADDRESS, abi: shareRouteAbi, functionName: "markets", args: [row.token as `0x${string}`],
+    query: { enabled: !!SHAREROUTE_ADDRESS },
   });
 
   const approve = useWriteContract();
@@ -69,19 +73,23 @@ export function BidForm({ desk, symbol, onSymbol, discount, onDiscount, onPlaced
   const needsApproval = units !== null && (allowance ?? 0n) < units;
   const busy = approve.isPending || exec.isPending || approveRx.isLoading || execRx.isLoading;
 
-  function submit() {
-    if (!BID_ADDRESS || !units) return;
+  const client = usePublicClient();
+  async function submit() {
+    if (!SHAREROUTE_ADDRESS || !units || !address) return;
     if (mode === "swap") {
-      exec.writeContract({
-        address: BID_ADDRESS,
+      const swap = {
+        address: SHAREROUTE_ADDRESS,
         abi: shareRouteAbi,
         functionName: "swapUsdcForShares",
         args: [row.token as `0x${string}`, units, maxBasisBps, minSharesWad],
         dataSuffix: DATA_SUFFIX,
-      });
+      } as const;
+      // a failed estimate is a swap that would revert: let the write below surface the reason
+      const gas = await client?.estimateContractGas({ ...swap, account: address }).then((g) => g + HOOK_GAS_HEADROOM, () => undefined);
+      exec.writeContract({ ...swap, gas });
     } else {
       exec.writeContract({
-        address: BID_ADDRESS,
+        address: SHAREROUTE_ADDRESS,
         abi: shareRouteAbi,
         functionName: "createOrder",
         args: [
@@ -98,12 +106,13 @@ export function BidForm({ desk, symbol, onSymbol, discount, onDiscount, onPlaced
   }
 
   function approveUsdc() {
-    if (!BID_ADDRESS || !units) return;
-    approve.writeContract({ address: USDC, abi: erc20Abi, functionName: "approve", args: [BID_ADDRESS, units], dataSuffix: DATA_SUFFIX });
+    if (!SHAREROUTE_ADDRESS || !units) return;
+    approve.writeContract({ address: USDC, abi: erc20Abi, functionName: "approve", args: [SHAREROUTE_ADDRESS, units], dataSuffix: DATA_SUFFIX });
   }
 
   let action: React.ReactNode;
-  if (!BID_ADDRESS) action = <button className="btn block" disabled>Set NEXT_PUBLIC_SHAREROUTE_ADDRESS to execute</button>;
+  if (!SHAREROUTE_ADDRESS) action = <button className="btn block" disabled>Set NEXT_PUBLIC_SHAREROUTE_ADDRESS to execute</button>;
+  else if (market && !market[2]) action = <button className="btn block" disabled>No routed market for {symbol}</button>;
   else if (!isConnected) action = <div style={{ display: "grid" }}><Connect /></div>;
   else if (chainId !== base.id) action = <button className="btn block primary" onClick={() => switchChain({ chainId: base.id })}>Switch to Base</button>;
   else if (!units) action = <button className="btn block" disabled>Enter an amount</button>;

@@ -10,11 +10,12 @@ export const DATA_SUFFIX = code ? Attribution.toDataSuffix({ codes: [code] }) : 
 export const config = createConfig({
   chains: [base],
   connectors: [
-    coinbaseWallet({ appName: "Weekend Bid", preference: { options: "smartWalletOnly" } }),
+    coinbaseWallet({ appName: "ShareRoute", preference: { options: "smartWalletOnly" } }),
     injected(),
   ],
   transports: {
     [base.id]: fallback([
+      ...(process.env.NEXT_PUBLIC_RPC_URL ? [http(process.env.NEXT_PUBLIC_RPC_URL)] : []),
       http("https://base-rpc.publicnode.com"),
       http("https://base.drpc.org"),
       http("https://1rpc.io/base"),

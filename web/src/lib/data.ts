@@ -8,6 +8,7 @@ import quotesData from "../../data/quotes.json" with { type: "json" };
 import aaveData from "../../data/aave_v4.json" with { type: "json" };
 
 const RPCS = [
+  ...(process.env.NEXT_PUBLIC_RPC_URL ? [process.env.NEXT_PUBLIC_RPC_URL] : []),
   "https://base-rpc.publicnode.com",
   "https://base.drpc.org",
   "https://1rpc.io/base",

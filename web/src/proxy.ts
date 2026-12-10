@@ -1,8 +1,9 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { isBlocked } from "@/lib/geo";
 
 // Next 16 name for middleware. Vercel sets x-vercel-ip-country on every request.
-export function proxy(req: NextRequest) {
-  if (req.headers.get("x-vercel-ip-country") === "US") {
+export async function proxy(req: NextRequest) {
+  if (await isBlocked(req.headers)) {
     return NextResponse.rewrite(new URL("/blocked", req.url), { status: 451 });
   }
   return NextResponse.next();
