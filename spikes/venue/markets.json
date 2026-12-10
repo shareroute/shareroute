@@ -28,7 +28,7 @@
   "pool": "0x7a33000372f3f028f074182ccb9d16cbeefbf920",
   "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
   "token1": "0xb2000000000000000000001e800a7f5189430cd0",
-  "fee": 188,
+  "fee": 342,
   "tickSpacing": 10,
   "decimals": 8
  },
@@ -39,7 +39,7 @@
   "pool": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
   "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
   "token1": "0xb2000000000000000000002d0ba3164cc74f58b7",
-  "fee": 158,
+  "fee": 202,
   "tickSpacing": 10,
   "decimals": 8
  },
@@ -50,7 +50,7 @@
   "pool": "0x2836e062a3fe75943a7f4a552e2365b98e414e75",
   "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
   "token1": "0xb200000000000000000000397293cb8cda9a10c5",
-  "fee": 221,
+  "fee": 284,
   "tickSpacing": 10,
   "decimals": 8
  },
@@ -61,7 +61,7 @@
   "pool": "0x66dcd42e6314b287110922ae36cb2a8bdeecc153",
   "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
   "token1": "0xb2000000000000000000004884b426556b92883d",
-  "fee": 175,
+  "fee": 296,
   "tickSpacing": 10,
   "decimals": 8
  },
@@ -83,7 +83,7 @@
   "pool": "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
   "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
   "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
-  "fee": 278,
+  "fee": 218,
   "tickSpacing": 10,
   "decimals": 8
  },
@@ -116,7 +116,7 @@
   "pool": "0x2740c0faab738f6e346e545fde02aef9b1a01ee7",
   "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
   "token1": "0xb200000000000000000000ab99cfa739e253872b",
-  "fee": 158,
+  "fee": 209,
   "tickSpacing": 10,
   "decimals": 8
  },
@@ -138,7 +138,7 @@
   "pool": "0x532e0f46d1e528507fc9454d5847c231f23bddf6",
   "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
   "token1": "0xb200000000000000000000d9192b6b456483c2e8",
-  "fee": 158,
+  "fee": 270,
   "tickSpacing": 10,
   "decimals": 8
  }

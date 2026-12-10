@@ -13,6 +13,11 @@ interface ISwapCallback {
 contract TokenDouble is ERC20 {
     uint8 private immutable _dec;
     mapping(address => bool) public blocked;
+    uint256 public multiplier = 1e18; // B20 asset surface
+
+    function setMultiplier(uint256 m) external {
+        multiplier = m;
+    }
 
     constructor(string memory n, uint8 d) ERC20(n, n) {
         _dec = d;

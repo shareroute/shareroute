@@ -14,6 +14,11 @@ interface IFeed {
     function latestRoundData() external view returns (uint80, int256 answer, uint256, uint256 updatedAt, uint80);
 }
 
+/// B20 asset tokens expose their live corporate-action multiplier (1e18 = one share per token).
+interface IB20Asset {
+    function multiplier() external view returns (uint256);
+}
+
 interface ICLPool {
     function token0() external view returns (address);
     function token1() external view returns (address);
@@ -23,7 +28,7 @@ interface ICLPool {
 }
 
 /// ShareRoute: 24/7 Share-Exact & NAV-Guarded B20 Execution + Standing Basis Orders on Base Aerodrome Slipstream.
-/// Accounts for B20 corporate-action multipliers (shares = tokens * multiplierWad / 1e18) and enforces signed
+/// Reads each token's live B20 multiplier (shares = tokens * multiplier / 1e18) and enforces signed
 /// basis limits (maxBasisBps relative to Chainlink total-return NAV) on both instant swaps and standing orders.
 contract ShareRoute is Ownable2Step, ReentrancyGuard {
     using SafeERC20 for IERC20;
@@ -47,7 +52,6 @@ contract ShareRoute is Ownable2Step, ReentrancyGuard {
     struct Market {
         address feed;
         address pool;
-        uint96 multiplierWad; // 1e18 = 1.0 share per B20 token (e.g. SNDKc = 8e18)
         bool enabled;
     }
 
@@ -56,7 +60,7 @@ contract ShareRoute is Ownable2Step, ReentrancyGuard {
         uint256 navPerShare;
         uint256 limitPerToken;
         uint256 updatedAt;
-        uint96 multiplierWad;
+        uint256 multiplierWad;
         uint8 feedDecimals;
     }
 
@@ -69,7 +73,6 @@ contract ShareRoute is Ownable2Step, ReentrancyGuard {
         address stock;
         address feed;
         address pool;
-        uint96 multiplierWad;
         uint256 remaining;
     }
 
@@ -77,7 +80,7 @@ contract ShareRoute is Ownable2Step, ReentrancyGuard {
     mapping(uint256 id => Order) public orders;
     uint256 public lastId;
 
-    event MarketSet(address indexed stock, address feed, address pool, uint96 multiplierWad, bool enabled);
+    event MarketSet(address indexed stock, address feed, address pool, bool enabled);
     event SwapExecuted(
         address indexed buyer,
         address indexed stock,
@@ -99,8 +102,7 @@ contract ShareRoute is Ownable2Step, ReentrancyGuard {
         uint40 expiry,
         uint32 minSilence,
         address feed,
-        address pool,
-        uint96 multiplierWad
+        address pool
     );
     event OrderFilled(
         uint256 indexed id,
@@ -135,30 +137,27 @@ contract ShareRoute is Ownable2Step, ReentrancyGuard {
         USDC_DECIMALS = IERC20Metadata(usdc).decimals();
     }
 
-    function setMarket(address stock, address feed, address pool, uint96 multiplierWad, bool enabled) external onlyOwner {
+    function setMarket(address stock, address feed, address pool, bool enabled) external onlyOwner {
         if (enabled) {
-            if (feed == address(0) || pool == address(0) || multiplierWad == 0) revert BadMarket();
+            if (feed == address(0) || pool == address(0) || IB20Asset(stock).multiplier() == 0) revert BadMarket();
             address t0 = ICLPool(pool).token0();
             address t1 = ICLPool(pool).token1();
             bool ok = (t0 == address(USDC) && t1 == stock) || (t1 == address(USDC) && t0 == stock);
             if (!ok) revert BadMarket();
         }
-        markets[stock] = Market(feed, pool, multiplierWad, enabled);
-        emit MarketSet(stock, feed, pool, multiplierWad, enabled);
+        markets[stock] = Market(feed, pool, enabled);
+        emit MarketSet(stock, feed, pool, enabled);
     }
 
     function quoteMarket(address stock, int16 maxBasisBps) external view returns (Quote memory q) {
         Market memory m = markets[stock];
         if (!m.enabled) revert MarketDisabled();
         if (maxBasisBps < MIN_BASIS_BPS || maxBasisBps > MAX_BASIS_BPS) revert BadParams();
-        return _quote(m.feed, m.multiplierWad, maxBasisBps, 0);
+        return _quote(stock, m.feed, maxBasisBps, 0);
     }
 
     function tokensToSharesWad(address stock, uint256 tokenAmount) public view returns (uint256) {
-        Market memory m = markets[stock];
-        if (m.multiplierWad == 0) revert BadMarket();
-        uint8 dec = IERC20Metadata(stock).decimals();
-        return Math.mulDiv(tokenAmount, m.multiplierWad, 10 ** dec);
+        return Math.mulDiv(tokenAmount, IB20Asset(stock).multiplier(), 10 ** IERC20Metadata(stock).decimals());
     }
 
     /// Instant 24/7 NAV-guarded swap: pulls up to usdcIn, swaps on the registered Aerodrome CL pool with both
@@ -172,7 +171,7 @@ contract ShareRoute is Ownable2Step, ReentrancyGuard {
         if (!m.enabled) revert MarketDisabled();
         if (usdcIn == 0 || maxBasisBps < MIN_BASIS_BPS || maxBasisBps > MAX_BASIS_BPS) revert BadParams();
 
-        Quote memory q = _quote(m.feed, m.multiplierWad, maxBasisBps, 0);
+        Quote memory q = _quote(stock, m.feed, maxBasisBps, 0);
         USDC.safeTransferFrom(msg.sender, address(this), usdcIn);
 
         (spent, stockOut) = _swap(type(uint256).max, msg.sender, stock, m.pool, usdcIn, q);
@@ -180,7 +179,7 @@ contract ShareRoute is Ownable2Step, ReentrancyGuard {
             USDC.safeTransfer(msg.sender, usdcIn - spent);
         }
 
-        sharesOutWad = Math.mulDiv(stockOut, m.multiplierWad, 10 ** IERC20Metadata(stock).decimals());
+        sharesOutWad = Math.mulDiv(stockOut, q.multiplierWad, 10 ** IERC20Metadata(stock).decimals());
         if (sharesOutWad < minSharesOutWad) revert InsufficientSharesOut();
 
         _emitSwap(stock, m.pool, spent, stockOut, sharesOutWad, q, maxBasisBps);
@@ -215,13 +214,9 @@ contract ShareRoute is Ownable2Step, ReentrancyGuard {
         ) revert BadParams();
 
         id = ++lastId;
-        orders[id] = Order(
-            msg.sender, expiry, minSilence, maxBasisBps, tipBps, stock, m.feed, m.pool, m.multiplierWad, usdcAmount
-        );
+        orders[id] = Order(msg.sender, expiry, minSilence, maxBasisBps, tipBps, stock, m.feed, m.pool, usdcAmount);
         USDC.safeTransferFrom(msg.sender, address(this), usdcAmount);
-        emit OrderCreated(
-            id, msg.sender, stock, usdcAmount, maxBasisBps, tipBps, expiry, minSilence, m.feed, m.pool, m.multiplierWad
-        );
+        emit OrderCreated(id, msg.sender, stock, usdcAmount, maxBasisBps, tipBps, expiry, minSilence, m.feed, m.pool);
     }
 
     function fillOrder(uint256 id, uint256 usdcIn)
@@ -235,13 +230,13 @@ contract ShareRoute is Ownable2Step, ReentrancyGuard {
         uint256 maxCharge = usdcIn + Math.mulDiv(usdcIn, o.tipBps, BPS, Math.Rounding.Ceil);
         if (usdcIn == 0 || maxCharge > o.remaining) revert BadAmount();
 
-        Quote memory q = _quote(o.feed, o.multiplierWad, o.maxBasisBps, o.minSilence);
+        Quote memory q = _quote(o.stock, o.feed, o.maxBasisBps, o.minSilence);
         o.remaining -= maxCharge;
         (spent, stockOut) = _swap(id, o.owner, o.stock, o.pool, usdcIn, q);
 
         uint256 tip = (spent * o.tipBps) / BPS;
         o.remaining += maxCharge - spent - tip;
-        sharesOutWad = Math.mulDiv(stockOut, o.multiplierWad, 10 ** IERC20Metadata(o.stock).decimals());
+        sharesOutWad = Math.mulDiv(stockOut, q.multiplierWad, 10 ** IERC20Metadata(o.stock).decimals());
 
         emit OrderFilled(id, spent, stockOut, sharesOutWad, q.navPerToken, q.updatedAt);
         if (tip != 0) USDC.safeTransfer(msg.sender, tip);
@@ -275,7 +270,7 @@ contract ShareRoute is Ownable2Step, ReentrancyGuard {
         USDC.safeTransfer(o.owner, refund);
     }
 
-    function _quote(address feedAddr, uint96 multiplierWad, int16 maxBasisBps, uint32 minSilence)
+    function _quote(address stock, address feedAddr, int16 maxBasisBps, uint32 minSilence)
         private
         view
         returns (Quote memory q)
@@ -287,8 +282,8 @@ contract ShareRoute is Ownable2Step, ReentrancyGuard {
         if (age < minSilence) revert FeedTooFresh();
         if (age > MAX_FEED_AGE) revert FeedTooOld();
         q.navPerToken = uint256(a);
-        q.multiplierWad = multiplierWad;
-        q.navPerShare = Math.mulDiv(q.navPerToken, WAD, multiplierWad);
+        q.multiplierWad = IB20Asset(stock).multiplier();
+        q.navPerShare = Math.mulDiv(q.navPerToken, WAD, q.multiplierWad);
         uint256 factor = uint256(int256(BPS) + int256(maxBasisBps));
         q.limitPerToken = (q.navPerToken * factor) / BPS;
         q.updatedAt = u;

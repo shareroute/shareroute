@@ -51,8 +51,10 @@ contract ShareRouteTest is Test {
         _flat(sndkPool, 681_70000000); // $681.70 (+25 bps vs $680 NAV)
 
         vm.startPrank(admin);
-        sr.setMarket(address(nvdac), address(nvdaFeed), address(nvdaPool), NVDA_MULT, true);
-        sr.setMarket(address(sndkc), address(sndkFeed), address(sndkPool), SNDK_MULT, true);
+        nvdac.setMultiplier(NVDA_MULT);
+        sr.setMarket(address(nvdac), address(nvdaFeed), address(nvdaPool), true);
+        sndkc.setMultiplier(SNDK_MULT);
+        sr.setMarket(address(sndkc), address(sndkFeed), address(sndkPool), true);
         vm.stopPrank();
 
         usdc.mint(buyer, 1_000_000e6);
@@ -151,8 +153,24 @@ contract ShareRouteTest is Test {
         // Buyer cancels remaining balance
         vm.prank(buyer);
         sr.cancelOrder(id);
-        (,,,,,,,,, uint256 rem) = sr.orders(id);
+        (,,,,,,,, uint256 rem) = sr.orders(id);
         assertEq(rem, 0);
+    }
+
+    function test_fill_uses_live_multiplier_after_corporate_action() public {
+        vm.prank(buyer);
+        uint256 id = sr.createOrder(address(nvdac), 1_000e6, 0, 0, uint40(T0 + 7 days), 0);
+        nvdac.setMultiplier(2e18); // 2-for-1 split between order creation and fill
+        vm.prank(keeper);
+        (, uint256 stockOut, uint256 sharesOutWad) = sr.fillOrder(id, 1_000e6);
+        assertEq(sharesOutWad, stockOut * 2e10);
+    }
+
+    function test_setMarket_rejects_token_without_multiplier() public {
+        nvdac.setMultiplier(0);
+        vm.prank(admin);
+        vm.expectRevert(ShareRoute.BadMarket.selector);
+        sr.setMarket(address(nvdac), address(nvdaFeed), address(nvdaPool), true);
     }
 
     function test_fuzz_multiplier_share_conversion_and_basis_limit(
@@ -164,8 +182,7 @@ contract ShareRouteTest is Test {
         basisBps = int16(bound(basisBps, -500, 500));
         usdcIn = bound(usdcIn, 10e6, 50_000e6);
 
-        vm.prank(admin);
-        sr.setMarket(address(nvdac), address(nvdaFeed), address(nvdaPool), multWad, true);
+        nvdac.setMultiplier(multWad);
 
         ShareRoute.Quote memory q = sr.quoteMarket(address(nvdac), basisBps);
         // Set pool 20 bps below the limit so fee fits comfortably
@@ -221,7 +238,7 @@ contract ShareRouteHandler is Test {
     function fill(uint256 idx, uint256 usdcIn) external {
         if (openIds.length == 0) return;
         uint256 id = openIds[idx % openIds.length];
-        (,,, int16 maxBasisBps, uint16 tipBps,,,,, uint256 rem) = sr.orders(id);
+        (,,, int16 maxBasisBps, uint16 tipBps,,,, uint256 rem) = sr.orders(id);
         if (rem < 2e6) return;
         uint256 maxIn = (rem * 10_000) / (10_000 + tipBps);
         if (maxIn == 0) return;
@@ -244,7 +261,7 @@ contract ShareRouteHandler is Test {
     function cancel(uint256 idx) external {
         if (openIds.length == 0) return;
         uint256 id = openIds[idx % openIds.length];
-        (,,,,,,,,, uint256 rem) = sr.orders(id);
+        (,,,,,,,, uint256 rem) = sr.orders(id);
         if (rem == 0) return;
         vm.prank(buyer);
         sr.cancelOrder(id);
@@ -277,8 +294,9 @@ contract ShareRouteInvariantTest is StdInvariant, Test {
         c[0] = 1e16;
         pool.setBands(s, c);
 
+        stock.setMultiplier(1_000537939576369400);
         vm.prank(admin);
-        sr.setMarket(address(stock), address(feed), address(pool), 1_000537939576369400, true);
+        sr.setMarket(address(stock), address(feed), address(pool), true);
 
         handler = new ShareRouteHandler(sr, usdc, stock, feed, pool, buyer);
         targetContract(address(handler));
@@ -288,7 +306,7 @@ contract ShareRouteInvariantTest is StdInvariant, Test {
         uint256 sumRem;
         uint256 n = sr.lastId();
         for (uint256 i = 1; i <= n; i++) {
-            (,,,,,,,,, uint256 r) = sr.orders(i);
+            (,,,,,,,, uint256 r) = sr.orders(i);
             sumRem += r;
         }
         assertEq(usdc.balanceOf(address(sr)), sumRem);
