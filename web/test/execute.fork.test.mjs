@@ -33,7 +33,7 @@ test("execute helper approves, buys $5 of NVDAc and tags both transactions", { s
   const router = deployed.contractAddress;
   await send(await wallet.writeContract({ address: router, abi: setMarket, functionName: "setMarket", args: [market.stock, market.feed, market.pool, true] }));
   await send(await createWalletClient({ chain: base, transport, account: whale }).writeContract({
-    address: USDC, abi: parseAbi(["function transfer(address,uint256) returns (bool)"]), functionName: "transfer", args: [buyer, 5_000000n],
+    address: USDC, abi: parseAbi(["function transfer(address,uint256) returns (bool)"]), functionName: "transfer", args: [buyer, 10_000000n], // one buy, and enough left for the refused one
   }));
 
   const held = () => pub.readContract({ address: market.stock, abi: erc20Abi, functionName: "balanceOf", args: [buyer] });
