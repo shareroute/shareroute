@@ -8,3 +8,9 @@ node_modules/
 __pycache__/
 *.tsbuildinfo
 *.pyc
+
+# design tooling output and third-party reference captures
+web/.taste-skill/
+web/.uicraft-read.json
+web/design-research/**/*.png
+web/design-research/**/*.tokens.json

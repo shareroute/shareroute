@@ -14,7 +14,12 @@ const files = [
   [join(root, "spikes", "gap", "out", "fills_recomputed.json"), "fills_recomputed.json"],
   [join(root, "spikes", "venue", "venue.json"), "venue.json"],
   [join(root, "spikes", "venue", "quotes.json"), "quotes.json"],
+  [join(root, "spikes", "venue", "quotes_63743848.json"), "quotes_63743848.json"],
   [join(root, "spikes", "core", "aave_v4.json"), "aave_v4.json"],
+  // sources published on /developers and the landing page
+  [join(root, "contracts", "src", "ShareRoute.sol"), "ShareRoute.sol"],
+  [join(root, "contracts", "src", "IShareRoute.sol"), "IShareRoute.sol"],
+  [join(root, "contracts", "src", "examples", "ShareBuyer.sol"), "ShareBuyer.sol"],
 ];
 
 for (const [from, name] of files) {

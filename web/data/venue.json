@@ -1,6 +1,6 @@
 {
- "block": 63743848,
- "block_time": "2026-11-29 07:59Z",
+ "block": 68716518,
+ "block_time": "2026-12-10 20:14Z",
  "factories": {
   "aero": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
   "aerodrome-v1": "0x5e7BB104d84c7CB9B682AaC2F3d509f5F406809A",
@@ -12,9 +12,9 @@
    "symbol": "ANTc",
    "stock": "0xb20000000000000000000016e38FD364d271Ba28",
    "feed": "0xeEDc7412E991a3F2BD693eb2aC7fB0F27d4660dA",
-   "feedPrice": 91.43890733,
-   "feedUpdatedAt": 1795802454,
-   "feedAgeHours": 37.97,
+   "feedPrice": 116.48,
+   "feedUpdatedAt": 1796932108,
+   "feedAgeHours": 0.44,
    "multiplier": 1,
    "decimals": 8,
    "pools": [
@@ -27,12 +27,12 @@
      "fee": 500,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 22867860787389,
-     "tick": 794,
+     "liquidity": 12016423185396,
+     "tick": -1520,
      "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-     "usdcBalance": 857207.962738,
-     "tokenBalance": 5861.17502556,
-     "liquidityUsd": 1393147.4027450914
+     "usdcBalance": 296045.323318,
+     "tokenBalance": 3568.43789289,
+     "liquidityUsd": 711696.9690818272
     }
    ],
    "deepest": {
@@ -44,21 +44,21 @@
     "fee": 500,
     "tickSpacing": 10,
     "poolTickSpacing": 10,
-    "liquidity": 22867860787389,
-    "tick": 794,
+    "liquidity": 12016423185396,
+    "tick": -1520,
     "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-    "usdcBalance": 857207.962738,
-    "tokenBalance": 5861.17502556,
-    "liquidityUsd": 1393147.4027450914
+    "usdcBalance": 296045.323318,
+    "tokenBalance": 3568.43789289,
+    "liquidityUsd": 711696.9690818272
    }
   },
   {
    "symbol": "CRCLc",
    "stock": "0xB20000000000000000000019f6E7C675b73C2e4D",
    "feed": "0x0231cF2635D1E17bB5c2462cc7504Ba1fBd61f33",
-   "feedPrice": 49.55,
-   "feedUpdatedAt": 1795802532,
-   "feedAgeHours": 37.95,
+   "feedPrice": 46.095,
+   "feedUpdatedAt": 1796933190,
+   "feedAgeHours": 0.14,
    "multiplier": 1,
    "decimals": 8,
    "pools": [
@@ -71,12 +71,12 @@
      "fee": 525,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 1353226133389,
-     "tick": 7065,
+     "liquidity": 473346278668,
+     "tick": 7768,
      "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-     "usdcBalance": 113721.121568,
-     "tokenBalance": 2481.94587781,
-     "liquidityUsd": 236701.53981348552
+     "usdcBalance": 124368.622209,
+     "tokenBalance": 2975.84552059,
+     "liquidityUsd": 261540.22148059605
     }
    ],
    "deepest": {
@@ -88,21 +88,21 @@
     "fee": 525,
     "tickSpacing": 10,
     "poolTickSpacing": 10,
-    "liquidity": 1353226133389,
-    "tick": 7065,
+    "liquidity": 473346278668,
+    "tick": 7768,
     "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-    "usdcBalance": 113721.121568,
-    "tokenBalance": 2481.94587781,
-    "liquidityUsd": 236701.53981348552
+    "usdcBalance": 124368.622209,
+    "tokenBalance": 2975.84552059,
+    "liquidityUsd": 261540.22148059605
    }
   },
   {
    "symbol": "TSLAc",
    "stock": "0xb2000000000000000000001e800a7f5189430cD0",
    "feed": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
-   "feedPrice": 398.777,
-   "feedUpdatedAt": 1795804868,
-   "feedAgeHours": 37.3,
+   "feedPrice": 347.393225,
+   "feedUpdatedAt": 1796927486,
+   "feedAgeHours": 1.72,
    "multiplier": 1,
    "decimals": 8,
    "pools": [
@@ -112,15 +112,15 @@
      "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
      "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
      "token1": "0xb2000000000000000000001e800a7f5189430cd0",
-     "fee": 188,
+     "fee": 342,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 23579835453441,
-     "tick": -13868,
+     "liquidity": 5301410229171,
+     "tick": -12424,
      "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-     "usdcBalance": 282183.38766,
-     "tokenBalance": 385.81273187,
-     "liquidityUsd": 436036.631436923
+     "usdcBalance": 123248.188859,
+     "tokenBalance": 573.04532361,
+     "liquidityUsd": 322320.25189904653
     },
     {
      "venue": "aerodrome-gaugesv3",
@@ -131,12 +131,12 @@
      "fee": 500,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 43354743578,
-     "tick": -13873,
+     "liquidity": 16850827494,
+     "tick": -12426,
      "implementation": "0xc770898522d2a9c8da7a10d63989b6b58305b665",
-     "usdcBalance": 20196.611138,
-     "tokenBalance": 24.75726655,
-     "liquidityUsd": 30069.23962100935
+     "usdcBalance": 8812.253051,
+     "tokenBalance": 54.25064843,
+     "liquidityUsd": 27658.560767438885
     }
    ],
    "deepest": {
@@ -145,42 +145,58 @@
     "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
     "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
     "token1": "0xb2000000000000000000001e800a7f5189430cd0",
-    "fee": 188,
+    "fee": 342,
     "tickSpacing": 10,
     "poolTickSpacing": 10,
-    "liquidity": 23579835453441,
-    "tick": -13868,
+    "liquidity": 5301410229171,
+    "tick": -12424,
     "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-    "usdcBalance": 282183.38766,
-    "tokenBalance": 385.81273187,
-    "liquidityUsd": 436036.631436923
+    "usdcBalance": 123248.188859,
+    "tokenBalance": 573.04532361,
+    "liquidityUsd": 322320.25189904653
    }
   },
   {
    "symbol": "GOOGLc",
    "stock": "0xb2000000000000000000002D0BA3164cc74f58B7",
    "feed": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
-   "feedPrice": 276.02905646,
-   "feedUpdatedAt": 1795802575,
-   "feedAgeHours": 37.94,
+   "feedPrice": 270.89046934,
+   "feedUpdatedAt": 1796932855,
+   "feedAgeHours": 0.23,
    "multiplier": 1.0003771186767842,
    "decimals": 8,
    "pools": [
+    {
+     "venue": "aero",
+     "pool": "0x5851ae4651d56a50c3c57d3dfc39602e48eab7e9",
+     "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
+     "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+     "token1": "0xb2000000000000000000002d0ba3164cc74f58b7",
+     "fee": 100,
+     "tickSpacing": 1,
+     "poolTickSpacing": 1,
+     "liquidity": 0,
+     "tick": -10971,
+     "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
+     "usdcBalance": 6e-06,
+     "tokenBalance": 8e-08,
+     "liquidityUsd": 2.76712375472e-05
+    },
     {
      "venue": "aero",
      "pool": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
      "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
      "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
      "token1": "0xb2000000000000000000002d0ba3164cc74f58b7",
-     "fee": 158,
+     "fee": 202,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 94930502324292,
-     "tick": -10176,
+     "liquidity": 14268820728738,
+     "tick": -9994,
      "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-     "usdcBalance": 459521.676824,
-     "tokenBalance": 3918.52337076,
-     "liquidityUsd": 1541147.9855713416
+     "usdcBalance": 308886.037509,
+     "tokenBalance": 5306.62768785,
+     "liquidityUsd": 1746400.9024833255
     },
     {
      "venue": "aerodrome-gaugesv3",
@@ -191,12 +207,12 @@
      "fee": 500,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 26959972318,
-     "tick": -10175,
+     "liquidity": 12948499387,
+     "tick": -9997,
      "implementation": "0xc770898522d2a9c8da7a10d63989b6b58305b665",
-     "usdcBalance": 11664.108634,
-     "tokenBalance": 690.10662216,
-     "liquidityUsd": 202153.58840562255
+     "usdcBalance": 10349.180344,
+     "tokenBalance": 252.93046222,
+     "liquidityUsd": 78865.63196515894
     }
    ],
    "deepest": {
@@ -205,24 +221,24 @@
     "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
     "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
     "token1": "0xb2000000000000000000002d0ba3164cc74f58b7",
-    "fee": 158,
+    "fee": 202,
     "tickSpacing": 10,
     "poolTickSpacing": 10,
-    "liquidity": 94930502324292,
-    "tick": -10176,
+    "liquidity": 14268820728738,
+    "tick": -9994,
     "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-    "usdcBalance": 459521.676824,
-    "tokenBalance": 3918.52337076,
-    "liquidityUsd": 1541147.9855713416
+    "usdcBalance": 308886.037509,
+    "tokenBalance": 5306.62768785,
+    "liquidityUsd": 1746400.9024833255
    }
   },
   {
    "symbol": "SNDKc",
    "stock": "0xb200000000000000000000397293Cb8cda9a10c5",
    "feed": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
-   "feedPrice": 680.4,
-   "feedUpdatedAt": 1795808501,
-   "feedAgeHours": 36.29,
+   "feedPrice": 698.25999992,
+   "feedUpdatedAt": 1796931992,
+   "feedAgeHours": 0.47,
    "multiplier": 8,
    "decimals": 8,
    "pools": [
@@ -232,15 +248,15 @@
      "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
      "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
      "token1": "0xb200000000000000000000397293cb8cda9a10c5",
-     "fee": 221,
+     "fee": 284,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 10214210552028,
-     "tick": -19359,
+     "liquidity": 4089809276372,
+     "tick": -19429,
      "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-     "usdcBalance": 591938.419491,
-     "tokenBalance": 1078.9134297,
-     "liquidityUsd": 1326031.1170588802
+     "usdcBalance": 357942.30866,
+     "tokenBalance": 988.65690339,
+     "liquidityUsd": 1048281.8779420089
     },
     {
      "venue": "aerodrome-v1",
@@ -256,7 +272,7 @@
      "implementation": "0xec8e5342b19977b4ef8892e02d8daecfa1315831",
      "usdcBalance": 1e-06,
      "tokenBalance": 1e-08,
-     "liquidityUsd": 7.804e-06
+     "liquidityUsd": 7.982599999200002e-06
     },
     {
      "venue": "aerodrome-gaugesv3",
@@ -267,12 +283,12 @@
      "fee": 500,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 19568000115,
-     "tick": -19357,
+     "liquidity": 142286363,
+     "tick": -19437,
      "implementation": "0xc770898522d2a9c8da7a10d63989b6b58305b665",
-     "usdcBalance": 15699.443043,
-     "tokenBalance": 31.79152908,
-     "liquidityUsd": 37330.399429032
+     "usdcBalance": 11683.480299,
+     "tokenBalance": 12.40548537,
+     "liquidityUsd": 20345.73451246376
     }
    ],
    "deepest": {
@@ -281,24 +297,24 @@
     "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
     "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
     "token1": "0xb200000000000000000000397293cb8cda9a10c5",
-    "fee": 221,
+    "fee": 284,
     "tickSpacing": 10,
     "poolTickSpacing": 10,
-    "liquidity": 10214210552028,
-    "tick": -19359,
+    "liquidity": 4089809276372,
+    "tick": -19429,
     "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-    "usdcBalance": 591938.419491,
-    "tokenBalance": 1078.9134297,
-    "liquidityUsd": 1326031.1170588802
+    "usdcBalance": 357942.30866,
+    "tokenBalance": 988.65690339,
+    "liquidityUsd": 1048281.8779420089
    }
   },
   {
    "symbol": "MSTRc",
    "stock": "0xb2000000000000000000004884b426556b92883d",
    "feed": "0xB3cE282CD188b35DA0E38D8Bc7d58e33173D202a",
-   "feedPrice": 81.54,
-   "feedUpdatedAt": 1795809722,
-   "feedAgeHours": 35.95,
+   "feedPrice": 64.66599999,
+   "feedUpdatedAt": 1796933171,
+   "feedAgeHours": 0.14,
    "multiplier": 1,
    "decimals": 8,
    "pools": [
@@ -308,15 +324,15 @@
      "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
      "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
      "token1": "0xb2000000000000000000004884b426556b92883d",
-     "fee": 175,
+     "fee": 296,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 20287263287484,
-     "tick": 2174,
+     "liquidity": 4095709330971,
+     "tick": 4368,
      "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-     "usdcBalance": 136168.309874,
-     "tokenBalance": 4036.97417438,
-     "liquidityUsd": 465343.18405294523
+     "usdcBalance": 79867.079719,
+     "tokenBalance": 3932.44674218,
+     "liquidityUsd": 334162.6807094874
     },
     {
      "venue": "aerodrome-gaugesv3",
@@ -327,12 +343,12 @@
      "fee": 500,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 138273571347,
-     "tick": 2174,
+     "liquidity": 29143468360,
+     "tick": 4369,
      "implementation": "0xc770898522d2a9c8da7a10d63989b6b58305b665",
-     "usdcBalance": 20637.933377,
-     "tokenBalance": 1153.54178185,
-     "liquidityUsd": 114697.730269049
+     "usdcBalance": 19273.443294,
+     "tokenBalance": 1115.72617064,
+     "liquidityUsd": 91422.99183344898
     },
     {
      "venue": "aerodrome-gaugesv3",
@@ -348,7 +364,7 @@
      "implementation": "0xc770898522d2a9c8da7a10d63989b6b58305b665",
      "usdcBalance": 0.0,
      "tokenBalance": 1e-08,
-     "liquidityUsd": 8.154000000000001e-07
+     "liquidityUsd": 6.466599999000001e-07
     }
    ],
    "deepest": {
@@ -357,24 +373,24 @@
     "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
     "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
     "token1": "0xb2000000000000000000004884b426556b92883d",
-    "fee": 175,
+    "fee": 296,
     "tickSpacing": 10,
     "poolTickSpacing": 10,
-    "liquidity": 20287263287484,
-    "tick": 2174,
+    "liquidity": 4095709330971,
+    "tick": 4368,
     "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-    "usdcBalance": 136168.309874,
-    "tokenBalance": 4036.97417438,
-    "liquidityUsd": 465343.18405294523
+    "usdcBalance": 79867.079719,
+    "tokenBalance": 3932.44674218,
+    "liquidityUsd": 334162.6807094874
    }
   },
   {
    "symbol": "INTCc",
    "stock": "0xB2000000000000000000004AFF16039bA04bdFBc",
    "feed": "0xAB657C39bac0D5886250D70849e2E3E008F2EECB",
-   "feedPrice": 56.97005,
-   "feedUpdatedAt": 1795803536,
-   "feedAgeHours": 37.67,
+   "feedPrice": 54.36249999,
+   "feedUpdatedAt": 1796931259,
+   "feedAgeHours": 0.67,
    "multiplier": 1,
    "decimals": 8,
    "pools": [
@@ -387,12 +403,12 @@
      "fee": 525,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 5441527006505,
-     "tick": 5599,
+     "liquidity": 4119758466346,
+     "tick": 6126,
      "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-     "usdcBalance": 116594.019889,
-     "tokenBalance": 1987.35912491,
-     "liquidityUsd": 229813.96860307895
+     "usdcBalance": 106833.442445,
+     "tokenBalance": 2125.21111225,
+     "liquidityUsd": 222365.2315134385
     }
    ],
    "deepest": {
@@ -404,21 +420,21 @@
     "fee": 525,
     "tickSpacing": 10,
     "poolTickSpacing": 10,
-    "liquidity": 5441527006505,
-    "tick": 5599,
+    "liquidity": 4119758466346,
+    "tick": 6126,
     "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-    "usdcBalance": 116594.019889,
-    "tokenBalance": 1987.35912491,
-    "liquidityUsd": 229813.96860307895
+    "usdcBalance": 106833.442445,
+    "tokenBalance": 2125.21111225,
+    "liquidityUsd": 222365.2315134385
    }
   },
   {
    "symbol": "NVDAc",
    "stock": "0xb20000000000000000000078ee7ce2fE4908108C",
    "feed": "0x04689a41629776563E6822F76f2e57D148d28513",
-   "feedPrice": 149.61143864,
-   "feedUpdatedAt": 1795804516,
-   "feedAgeHours": 37.4,
+   "feedPrice": 126.33332315,
+   "feedUpdatedAt": 1796929369,
+   "feedAgeHours": 1.2,
    "multiplier": 1.0005379395763694,
    "decimals": 8,
    "pools": [
@@ -432,11 +448,11 @@
      "tickSpacing": 1,
      "poolTickSpacing": 1,
      "liquidity": 0,
-     "tick": -4196,
+     "tick": -4449,
      "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-     "usdcBalance": 0.00027,
-     "tokenBalance": 2.32e-06,
-     "liquidityUsd": 0.0006170985376447999
+     "usdcBalance": 0.000273,
+     "tokenBalance": 2.35e-06,
+     "liquidityUsd": 0.0005698833094025
     },
     {
      "venue": "aero",
@@ -444,15 +460,15 @@
      "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
      "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
      "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
-     "fee": 278,
+     "fee": 218,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 69133278451773,
-     "tick": -4045,
+     "liquidity": 64672031132216,
+     "tick": -2332,
      "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-     "usdcBalance": 578404.290875,
-     "tokenBalance": 9087.11705858,
-     "liquidityUsd": 1937940.9470992386
+     "usdcBalance": 148156.856862,
+     "tokenBalance": 31207.59811482,
+     "liquidityUsd": 4090716.434236886
     },
     {
      "venue": "aero",
@@ -468,7 +484,23 @@
      "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
      "usdcBalance": 1.3e-05,
      "tokenBalance": 2.1e-07,
-     "liquidityUsd": 4.441840211439999e-05
+     "liquidityUsd": 3.95299978615e-05
+    },
+    {
+     "venue": "aerodrome-v1",
+     "pool": "0xe90123cd45e3ef8ef3cc621cc9be2100c8a89f8c",
+     "factory": "0x5e7BB104d84c7CB9B682AaC2F3d509f5F406809A",
+     "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+     "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+     "fee": 500,
+     "tickSpacing": 10,
+     "poolTickSpacing": 10,
+     "liquidity": 0,
+     "tick": -3830,
+     "implementation": "0xec8e5342b19977b4ef8892e02d8daecfa1315831",
+     "usdcBalance": 2.4e-05,
+     "tokenBalance": 3.7e-07,
+     "liquidityUsd": 7.074332956550001e-05
     },
     {
      "venue": "aerodrome-gaugesv3",
@@ -484,7 +516,7 @@
      "implementation": "0xc770898522d2a9c8da7a10d63989b6b58305b665",
      "usdcBalance": 3e-06,
      "tokenBalance": 2e-08,
-     "liquidityUsd": 5.9922287727999995e-06
+     "liquidityUsd": 5.526666463e-06
     },
     {
      "venue": "aerodrome-gaugesv3",
@@ -495,12 +527,12 @@
      "fee": 500,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 9241485503,
-     "tick": -4043,
+     "liquidity": 768024281,
+     "tick": -2316,
      "implementation": "0xc770898522d2a9c8da7a10d63989b6b58305b665",
-     "usdcBalance": 18684.030686,
-     "tokenBalance": 1780.82597826,
-     "liquidityUsd": 285115.967260964
+     "usdcBalance": 17935.746656,
+     "tokenBalance": 1755.96033374,
+     "liquidityUsd": 239772.05093695727
     },
     {
      "venue": "aerodrome-gaugesv3",
@@ -516,7 +548,7 @@
      "implementation": "0xc770898522d2a9c8da7a10d63989b6b58305b665",
      "usdcBalance": 0.000543,
      "tokenBalance": 5.17e-06,
-     "liquidityUsd": 0.0013164911377687998
+     "liquidityUsd": 0.0011961432806854998
     }
    ],
    "deepest": {
@@ -525,24 +557,24 @@
     "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
     "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
     "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
-    "fee": 278,
+    "fee": 218,
     "tickSpacing": 10,
     "poolTickSpacing": 10,
-    "liquidity": 69133278451773,
-    "tick": -4045,
+    "liquidity": 64672031132216,
+    "tick": -2332,
     "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-    "usdcBalance": 578404.290875,
-    "tokenBalance": 9087.11705858,
-    "liquidityUsd": 1937940.9470992386
+    "usdcBalance": 148156.856862,
+    "tokenBalance": 31207.59811482,
+    "liquidityUsd": 4090716.434236886
    }
   },
   {
    "symbol": "SPCXc",
    "stock": "0xb2000000000000000000007b9fcbd005511aCBd5",
    "feed": "0x6A634B235903C4ad6376892180d6fF8612e3Fa68",
-   "feedPrice": 132.307,
-   "feedUpdatedAt": 1795805860,
-   "feedAgeHours": 37.02,
+   "feedPrice": 138.04035,
+   "feedUpdatedAt": 1796927131,
+   "feedAgeHours": 1.82,
    "multiplier": 1,
    "decimals": 8,
    "pools": [
@@ -555,12 +587,12 @@
      "fee": 158,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 145282866735374,
-     "tick": -2885,
+     "liquidity": 10478231386623,
+     "tick": -3218,
      "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-     "usdcBalance": 509947.326,
-     "tokenBalance": 5270.82916379,
-     "liquidityUsd": 1207314.9201735635
+     "usdcBalance": 490039.050755,
+     "tokenBalance": 4079.69331155,
+     "liquidityUsd": 1053201.343374021
     },
     {
      "venue": "aerodrome-gaugesv3",
@@ -571,12 +603,12 @@
      "fee": 500,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 26246367989,
-     "tick": -2896,
+     "liquidity": 22594316831,
+     "tick": -3215,
      "implementation": "0xc770898522d2a9c8da7a10d63989b6b58305b665",
-     "usdcBalance": 10753.757758,
-     "tokenBalance": 823.31389753,
-     "liquidityUsd": 119683.9495985017
+     "usdcBalance": 13736.114672,
+     "tokenBalance": 820.9162372,
+     "liquidityUsd": 127055.679375771
     }
    ],
    "deepest": {
@@ -588,21 +620,21 @@
     "fee": 158,
     "tickSpacing": 10,
     "poolTickSpacing": 10,
-    "liquidity": 145282866735374,
-    "tick": -2885,
+    "liquidity": 10478231386623,
+    "tick": -3218,
     "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-    "usdcBalance": 509947.326,
-    "tokenBalance": 5270.82916379,
-    "liquidityUsd": 1207314.9201735635
+    "usdcBalance": 490039.050755,
+    "tokenBalance": 4079.69331155,
+    "liquidityUsd": 1053201.343374021
    }
   },
   {
    "symbol": "METAc",
    "stock": "0xb2000000000000000000008bC8786B856E61707C",
    "feed": "0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D",
-   "feedPrice": 628.8172561,
-   "feedUpdatedAt": 1795798992,
-   "feedAgeHours": 38.93,
+   "feedPrice": 646.61333863,
+   "feedUpdatedAt": 1796928682,
+   "feedAgeHours": 1.39,
    "multiplier": 1.0003137922895982,
    "decimals": 8,
    "pools": [
@@ -615,12 +647,12 @@
      "fee": 185,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 44567977536101,
-     "tick": -18355,
+     "liquidity": 7996236398619,
+     "tick": -18644,
      "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-     "usdcBalance": 231794.764673,
-     "tokenBalance": 827.18036683,
-     "liquidityUsd": 751940.0532428321
+     "usdcBalance": 443212.298299,
+     "tokenBalance": 1011.54354894,
+     "liquidityUsd": 1097289.8496487322
     },
     {
      "venue": "aerodrome-gaugesv3",
@@ -631,12 +663,12 @@
      "fee": 500,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 37568376497,
-     "tick": -18359,
+     "liquidity": 77842419402,
+     "tick": -18647,
      "implementation": "0xc770898522d2a9c8da7a10d63989b6b58305b665",
-     "usdcBalance": 16883.775074,
-     "tokenBalance": 130.81221595,
-     "liquidityUsd": 99140.75377203965
+     "usdcBalance": 16400.045036,
+     "tokenBalance": 115.14656838,
+     "liquidityUsd": 90855.3520479794
     }
    ],
    "deepest": {
@@ -648,22 +680,22 @@
     "fee": 185,
     "tickSpacing": 10,
     "poolTickSpacing": 10,
-    "liquidity": 44567977536101,
-    "tick": -18355,
+    "liquidity": 7996236398619,
+    "tick": -18644,
     "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-    "usdcBalance": 231794.764673,
-    "tokenBalance": 827.18036683,
-    "liquidityUsd": 751940.0532428321
+    "usdcBalance": 443212.298299,
+    "tokenBalance": 1011.54354894,
+    "liquidityUsd": 1097289.8496487322
    }
   },
   {
    "symbol": "MSFTc",
    "stock": "0xB200000000000000000000Ab99cFa739E253872B",
    "feed": "0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c",
-   "feedPrice": 494.9,
-   "feedUpdatedAt": 1795807660,
-   "feedAgeHours": 36.52,
-   "multiplier": 1,
+   "feedPrice": 444.12523403,
+   "feedUpdatedAt": 1796928006,
+   "feedAgeHours": 1.58,
+   "multiplier": 1.001392837859284,
    "decimals": 8,
    "pools": [
     {
@@ -672,15 +704,15 @@
      "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
      "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
      "token1": "0xb200000000000000000000ab99cfa739e253872b",
-     "fee": 158,
+     "fee": 209,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 57368479053395,
-     "tick": -15996,
+     "liquidity": 3276175078358,
+     "tick": -14866,
      "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-     "usdcBalance": 188345.136524,
-     "tokenBalance": 552.62359745,
-     "liquidityUsd": 461838.554902005
+     "usdcBalance": 13551.479624,
+     "tokenBalance": 342.96036028,
+     "liquidityUsd": 165868.82989636812
     },
     {
      "venue": "aerodrome-gaugesv3",
@@ -691,12 +723,12 @@
      "fee": 500,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 30245938547,
-     "tick": -15998,
+     "liquidity": 2601527384,
+     "tick": -14865,
      "implementation": "0xc770898522d2a9c8da7a10d63989b6b58305b665",
-     "usdcBalance": 7121.892091,
-     "tokenBalance": 16.48517027,
-     "liquidityUsd": 15280.402857623001
+     "usdcBalance": 6341.604804,
+     "tokenBalance": 16.84289111,
+     "liquidityUsd": 13821.957759970555
     }
    ],
    "deepest": {
@@ -705,24 +737,24 @@
     "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
     "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
     "token1": "0xb200000000000000000000ab99cfa739e253872b",
-    "fee": 158,
+    "fee": 209,
     "tickSpacing": 10,
     "poolTickSpacing": 10,
-    "liquidity": 57368479053395,
-    "tick": -15996,
+    "liquidity": 3276175078358,
+    "tick": -14866,
     "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-    "usdcBalance": 188345.136524,
-    "tokenBalance": 552.62359745,
-    "liquidityUsd": 461838.554902005
+    "usdcBalance": 13551.479624,
+    "tokenBalance": 342.96036028,
+    "liquidityUsd": 165868.82989636812
    }
   },
   {
    "symbol": "AAPLc",
    "stock": "0xb200000000000000000000C2e324d24d7eEcd1fb",
    "feed": "0x787f13dEa48Db0897CbCDD985de77809D837F988",
-   "feedPrice": 358.32871417,
-   "feedUpdatedAt": 1795792669,
-   "feedAgeHours": 40.69,
+   "feedPrice": 343.32295921,
+   "feedUpdatedAt": 1796925773,
+   "feedAgeHours": 2.2,
    "multiplier": 1.0005003893019802,
    "decimals": 8,
    "pools": [
@@ -735,12 +767,12 @@
      "fee": 158,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 142456398967262,
-     "tick": -12785,
+     "liquidity": 15799466585034,
+     "tick": -12315,
      "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-     "usdcBalance": 351478.308396,
-     "tokenBalance": 596.58120619,
-     "liquidityUsd": 565250.4849080504
+     "usdcBalance": 75589.245444,
+     "tokenBalance": 639.40377924,
+     "liquidityUsd": 295111.2430627344
     },
     {
      "venue": "aerodrome-gaugesv3",
@@ -751,12 +783,12 @@
      "fee": 500,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 41270380929,
-     "tick": -12789,
+     "liquidity": 94827110632,
+     "tick": -12314,
      "implementation": "0xc770898522d2a9c8da7a10d63989b6b58305b665",
-     "usdcBalance": 46148.285824,
-     "tokenBalance": 27.20983911,
-     "liquidityUsd": 55898.35248505887
+     "usdcBalance": 44324.739782,
+     "tokenBalance": 31.64646713,
+     "liquidityUsd": 55189.698525613596
     },
     {
      "venue": "aerodrome-gaugesv3",
@@ -772,7 +804,7 @@
      "implementation": "0xc770898522d2a9c8da7a10d63989b6b58305b665",
      "usdcBalance": 6.555561,
      "tokenBalance": 0.00017817,
-     "liquidityUsd": 6.619404427003669
+     "liquidityUsd": 6.616730851642446
     }
    ],
    "deepest": {
@@ -784,21 +816,21 @@
     "fee": 158,
     "tickSpacing": 10,
     "poolTickSpacing": 10,
-    "liquidity": 142456398967262,
-    "tick": -12785,
+    "liquidity": 15799466585034,
+    "tick": -12315,
     "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-    "usdcBalance": 351478.308396,
-    "tokenBalance": 596.58120619,
-    "liquidityUsd": 565250.4849080504
+    "usdcBalance": 75589.245444,
+    "tokenBalance": 639.40377924,
+    "liquidityUsd": 295111.2430627344
    }
   },
   {
    "symbol": null,
    "stock": "0xb200000000000000000000c85a31389D71F3ecfb",
    "feed": "0x408e44f504A7371a345F03a73dDC96A4b48e8aa7",
-   "feedPrice": 107.66499999,
-   "feedUpdatedAt": 1795802648,
-   "feedAgeHours": 37.92,
+   "feedPrice": 100.655,
+   "feedUpdatedAt": 1796933180,
+   "feedAgeHours": 0.14,
    "multiplier": null,
    "decimals": 8,
    "pools": [],
@@ -813,9 +845,9 @@
    "symbol": "AMZNc",
    "stock": "0xb200000000000000000000d9192b6B456483C2E8",
    "feed": "0x06A8E4b3aBB3B7543d8396FB2B763d22820cB295",
-   "feedPrice": 254.454,
-   "feedUpdatedAt": 1795795451,
-   "feedAgeHours": 39.91,
+   "feedPrice": 249.512525,
+   "feedUpdatedAt": 1796932530,
+   "feedAgeHours": 0.32,
    "multiplier": 1,
    "decimals": 8,
    "pools": [
@@ -825,15 +857,15 @@
      "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
      "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
      "token1": "0xb200000000000000000000d9192b6b456483c2e8",
-     "fee": 158,
+     "fee": 270,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 97589707162302,
-     "tick": -9371,
+     "liquidity": 22710687748487,
+     "tick": -9156,
      "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-     "usdcBalance": 689424.99116,
-     "tokenBalance": 3468.90377684,
-     "liquidityUsd": 1572101.4327920452
+     "usdcBalance": 424377.215703,
+     "tokenBalance": 4469.99349018,
+     "liquidityUsd": 1539696.5781713745
     },
     {
      "venue": "aerodrome-gaugesv3",
@@ -845,11 +877,11 @@
      "tickSpacing": 1,
      "poolTickSpacing": 1,
      "liquidity": 8644965117,
-     "tick": -9258,
+     "tick": -9257,
      "implementation": "0xc770898522d2a9c8da7a10d63989b6b58305b665",
-     "usdcBalance": 1.377172,
-     "tokenBalance": 2.917e-05,
-     "liquidityUsd": 1.38459442318
+     "usdcBalance": 0.005259,
+     "tokenBalance": 0.00546981,
+     "liquidityUsd": 1.37004510437025
     },
     {
      "venue": "aerodrome-gaugesv3",
@@ -860,12 +892,12 @@
      "fee": 500,
      "tickSpacing": 10,
      "poolTickSpacing": 10,
-     "liquidity": 470810768306,
-     "tick": -9377,
+     "liquidity": 6677127436,
+     "tick": -9153,
      "implementation": "0xc770898522d2a9c8da7a10d63989b6b58305b665",
-     "usdcBalance": 26546.360949,
-     "tokenBalance": 73.83535472,
-     "liquidityUsd": 45334.06229892289
+     "usdcBalance": 13586.670991,
+     "tokenBalance": 53.18034569,
+     "liquidityUsd": 26855.833324484767
     }
    ],
    "deepest": {
@@ -874,15 +906,15 @@
     "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
     "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
     "token1": "0xb200000000000000000000d9192b6b456483c2e8",
-    "fee": 158,
+    "fee": 270,
     "tickSpacing": 10,
     "poolTickSpacing": 10,
-    "liquidity": 97589707162302,
-    "tick": -9371,
+    "liquidity": 22710687748487,
+    "tick": -9156,
     "implementation": "0x1642634c8cb1c9f1b84c9a1a08534f8c3f4e89f8",
-    "usdcBalance": 689424.99116,
-    "tokenBalance": 3468.90377684,
-    "liquidityUsd": 1572101.4327920452
+    "usdcBalance": 424377.215703,
+    "tokenBalance": 4469.99349018,
+    "liquidityUsd": 1539696.5781713745
    }
   }
  ],

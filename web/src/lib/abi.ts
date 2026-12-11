@@ -16,6 +16,15 @@ export const shareRouteAbi = parseAbi([
   "error NoFill()",
   "error FeedTooOld()",
   "error BadParams()",
+  "error NotOpen()",
+  "error PastExpiry()",
+  "error NotExpired()",
+  "error NotOrderOwner()",
+  "error BadAmount()",
+  "error BadFeed()",
+  "error FeedTooFresh()",
+  "error BadCallback()",
+  "error OverAsk()",
   "event SwapExecuted(address indexed buyer, address indexed stock, address indexed pool, uint256 usdcSpent, uint256 stockOut, uint256 sharesOutWad, uint256 navAnswer, uint256 navUpdatedAt, int16 maxBasisBps)",
   "event OrderCreated(uint256 indexed id, address indexed owner, address indexed stock, uint256 usdcAmount, int16 maxBasisBps, uint16 tipBps, uint40 expiry, uint32 minSilence, address feed, address pool)",
   "event OrderFilled(uint256 indexed id, uint256 usdcSpent, uint256 stockOut, uint256 sharesOutWad, uint256 navAnswer, uint256 navUpdatedAt)",
@@ -35,3 +44,4 @@ export const HOOK_GAS_HEADROOM = 400_000n;
 
 export const USDC = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913" as const;
 export const SHAREROUTE_ADDRESS = (process.env.NEXT_PUBLIC_SHAREROUTE_ADDRESS || undefined) as `0x${string}` | undefined;
+export const DEPLOY_BLOCK = BigInt(process.env.NEXT_PUBLIC_SHAREROUTE_DEPLOY_BLOCK || 0);
