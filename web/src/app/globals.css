@@ -430,6 +430,8 @@ dialog.wallets::backdrop { background: rgb(4 5 8 / 0.72); }
   .markets thead tr { display: flex; gap: 16px; padding: 6px 16px; border: 0; width: max-content; }
   .markets thead th { padding: 0; border: 0; }
 
+  .fills tbody tr { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .fills td:nth-child(4), .fills td:nth-child(7), .fills td:last-child { display: none; }
   .markets tbody tr { grid-template-columns: minmax(0, 1fr) auto 76px; align-items: center; }
   .markets td, .markets td:first-child { grid-column: auto; }
   .markets td:nth-child(n+2) { display: none; }

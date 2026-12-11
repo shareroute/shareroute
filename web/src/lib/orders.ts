@@ -16,8 +16,11 @@ export type Order = {
 };
 export type OrderStatus = "open" | "expired" | "closed";
 
+/** A filled order can keep a few raw units of rounding; under one cent it is done. */
+const DUST = 10_000n;
+
 export const orderStatus = (o: Order, nowS = Date.now() / 1000): OrderStatus =>
-  o.remaining === 0n ? "closed" : o.expiry <= nowS ? "expired" : "open";
+  o.remaining < DUST ? "closed" : o.expiry <= nowS ? "expired" : "open";
 
 /** Newest first. ponytail: reads every id; index by owner from events once lastId reaches the thousands. */
 export async function readOrders(client: Reader, router: Address): Promise<Order[]> {

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { CopyButton } from "@/components/CopyButton";
 import { SHAREROUTE_ADDRESS, USDC, shareRouteAbi } from "@/lib/abi";
-import { contractSource, libSource } from "@/lib/source";
+import { contractSource, keeperSource, libSource } from "@/lib/source";
 
 export const metadata: Metadata = {
   title: "Developers",
@@ -19,12 +19,12 @@ const { hash, sharesOutWad } = await swapUsdcForShares({
   maxBasisBps: 50,     // never more than 0.50% over Chainlink NAV
 });`;
 
-const KEEPER = `git clone https://github.com/shareroute/shareroute && cd shareroute/web && npm install
+const KEEPER = `npm install viem ox
 
-# see which orders are fillable, send nothing
+# keeper/fill.mjs beside src/lib/{abi,orders,rpc}.ts, then see what is fillable without sending
 NEXT_PUBLIC_SHAREROUTE_ADDRESS=0x... node keeper/fill.mjs --once --dry-run
 
-# fill them and collect the tip
+# fill and collect the tip
 NEXT_PUBLIC_SHAREROUTE_ADDRESS=0x... KEEPER_PRIVATE_KEY=0x... node keeper/fill.mjs`;
 
 function Code({ title, code }: { title: string; code: string }) {
@@ -56,7 +56,7 @@ export default function Developers() {
           <header className="panel-head"><h2>Interface and call</h2><span className="num">Base, chain id 8453</span></header>
           <ul className="sigs num">{lines.map((l) => <li key={l}>{l}</li>)}</ul>
           <CopyButton text={json} label="Copy ABI as JSON" />
-          <p>This call runs end to end against Base mainnet state in <code>web/test/execute.fork.test.mjs</code>: real B20 token, Chainlink feed, Aerodrome pool and USDC.</p>
+          <p>This call is tested end to end against Base mainnet state: real B20 token, Chainlink feed, Aerodrome pool and USDC.</p>
           <Code title="your-app.ts" code={USAGE} />
           <dl className="lines num addresses">
             {SHAREROUTE_ADDRESS && <div><dt>ShareRoute</dt><dd><a href={`https://basescan.org/address/${SHAREROUTE_ADDRESS}`} target="_blank" rel="noreferrer">{SHAREROUTE_ADDRESS}</a></dd></div>}
@@ -81,6 +81,9 @@ export default function Developers() {
           <header className="panel-head"><h2>Keeper</h2><span>Fill standing orders, earn the tip</span></header>
           <p>The keeper reads every open order, simulates the fill against the live pool and Chainlink NAV, and sends the ones the contract will accept. The order owner pays the tip, up to 50 bps of what was bought.</p>
           <Code title="shell" code={KEEPER} />
+          <Code title="keeper/fill.mjs" code={keeperSource()} />
+          <Code title="src/lib/orders.ts" code={libSource("orders.ts")} />
+          <Code title="src/lib/rpc.ts" code={libSource("rpc.ts")} />
         </section>
       </div>
     </div>

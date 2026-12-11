@@ -1,7 +1,8 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
 import { formatUnits } from "viem";
-import { useAccount, usePublicClient, useWaitForTransactionReceipt, useWriteContract } from "wagmi";
+import { usePublicClient, useWaitForTransactionReceipt, useWriteContract } from "wagmi";
+import { useWallet } from "@/lib/useWallet";
 import { base } from "wagmi/chains";
 import { SHAREROUTE_ADDRESS, shareRouteAbi } from "@/lib/abi";
 import { DATA_SUFFIX } from "@/lib/wagmi";
@@ -11,7 +12,7 @@ import type { Row } from "@/lib/types";
 import { Connect } from "../Connect";
 
 export function MyOrders({ rows }: { rows: Row[] }) {
-  const { address } = useAccount();
+  const { address } = useWallet();
   const client = usePublicClient();
   const [orders, setOrders] = useState<Order[] | null>(null);
   const [err, setErr] = useState<string | null>(null);

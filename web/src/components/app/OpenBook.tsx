@@ -2,7 +2,8 @@
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { formatUnits } from "viem";
-import { useAccount, usePublicClient, useSwitchChain, useWaitForTransactionReceipt, useWriteContract } from "wagmi";
+import { usePublicClient, useSwitchChain, useWaitForTransactionReceipt, useWriteContract } from "wagmi";
+import { useWallet } from "@/lib/useWallet";
 import { base } from "wagmi/chains";
 import { HOOK_GAS_HEADROOM, SHAREROUTE_ADDRESS, shareRouteAbi } from "@/lib/abi";
 import { DATA_SUFFIX } from "@/lib/wagmi";
@@ -13,7 +14,7 @@ import type { Row } from "@/lib/types";
 type Line = { order: Order; fill: Fill };
 
 export function OpenBook({ rows }: { rows: Row[] }) {
-  const { address, chainId } = useAccount();
+  const { address, chainId } = useWallet();
   const { switchChain } = useSwitchChain();
   const client = usePublicClient();
   const [lines, setLines] = useState<Line[] | null>(null);

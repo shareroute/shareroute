@@ -1,10 +1,11 @@
 "use client";
-import { useAccount, useDisconnect } from "wagmi";
+import { useDisconnect } from "wagmi";
+import { useWallet } from "@/lib/useWallet";
 import { short } from "@/lib/format";
 import { WalletPicker } from "./WalletPicker";
 
 export function Connect() {
-  const { address, isConnected } = useAccount();
+  const { address, isConnected } = useWallet();
   const { disconnect } = useDisconnect();
   if (isConnected && address) {
     return <button className="btn sm ghost num" onClick={() => disconnect()} title="Disconnect">{short(address)}</button>;

@@ -13,7 +13,6 @@ import { compactUsd, dayLabel, int, pct } from "@/lib/format";
 
 export const revalidate = 15;
 
-const REPO = "https://github.com/shareroute/shareroute";
 const HERO = ["SNDKc", "NVDAc", "AAPLc", "GOOGLc", "TSLAc"];
 
 export default async function Landing() {
@@ -31,7 +30,7 @@ export default async function Landing() {
     { q: "Why count in shares?", a: `A B20 stock token carries a corporate-action multiplier. Today ${nonUnit.length} of ${desk.rows.length} markets are not one share per token, and ${biggest.symbol} is ${biggest.multiplier}. ShareRoute reads the multiplier in the same transaction as your swap.` },
     { q: "What is the NAV?", a: "The Chainlink total-return feed Coinbase publishes for each token. It is the reference your ceiling is measured from, around the clock, including when the stock market is closed." },
     { q: "What if the pool is above my ceiling?", a: "The swap reverts and no USDC leaves your wallet. Leave a standing order instead and it executes once the pool reaches your price." },
-    { q: "Who fills a standing order?", a: "Any wallet. A filler simulates the fill, sends it when the contract will accept it and earns the tip you chose, up to 50 bps of what was bought. The keeper script is in the repository." },
+    { q: "Who fills a standing order?", a: "Any wallet. A filler simulates the fill, sends it when the contract will accept it and earns the tip you chose, up to 50 bps of what was bought. The keeper script is on the Developers page." },
     { q: "Who holds my money?", a: "Swaps go from your wallet to the pool and the stock lands in your wallet in the same transaction. A standing order's USDC sits in the contract under your address until it fills or you cancel." },
     { q: "Who is it for?", a: `Holders of Coinbase stock tokens on Base outside the United States, including the ${int(desk.aaveSummary.borrowers)} wallets borrowing against ${compactUsd(desk.aaveSummary.totalCollateralUsd)} of them on Aave V4.` },
     { q: "Can my app call it?", a: "Yes. A framework-free TypeScript helper and a Solidity interface with a working example are on the Developers page." },
@@ -78,7 +77,7 @@ export default async function Landing() {
             </article>
             <article>
               <b>{fills.real1kFills2Pct} of {fills.totalSilences}</b>
-              <p>off-hours stretches filled a $1,000 bid resting 2% under NAV. Execution has to work every hour. <span className="src">{" "}Aerodrome <code>Swap</code> events replayed by <a href={`${REPO}/blob/main/spikes/gap/recompute_fills.py`} target="_blank" rel="noreferrer">recompute_fills.py</a></span></p>
+              <p>off-hours stretches filled a $1,000 bid resting 2% under NAV. Execution has to work every hour. <span className="src">{" "}Every Aerodrome <code>Swap</code> event in those stretches, replayed one by one, read {dayLabel(desk.historyReadAt.slice(0, 10))}</span></p>
             </article>
           </div>
         </section>
@@ -118,7 +117,6 @@ export default async function Landing() {
           <Link href="/markets">Markets</Link>
           <Link href="/orders">Orders</Link>
           <Link href="/developers">Developers</Link>
-          <a href={REPO} target="_blank" rel="noreferrer">Source</a>
         </nav>
         <span>2026. Not offered to US persons.</span>
       </footer>

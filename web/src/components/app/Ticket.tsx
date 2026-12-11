@@ -2,7 +2,8 @@
 import Link from "next/link";
 import { useEffect, useState, type ReactNode } from "react";
 import { formatUnits, parseEventLogs, parseUnits, type Address } from "viem";
-import { useAccount, usePublicClient, useReadContract, useSwitchChain, useWaitForTransactionReceipt, useWriteContract } from "wagmi";
+import { usePublicClient, useReadContract, useSwitchChain, useWaitForTransactionReceipt, useWriteContract } from "wagmi";
+import { useWallet } from "@/lib/useWallet";
 import { base } from "wagmi/chains";
 import { HOOK_GAS_HEADROOM, SHAREROUTE_ADDRESS, USDC, erc20Abi, shareRouteAbi } from "@/lib/abi";
 import { DATA_SUFFIX } from "@/lib/wagmi";
@@ -38,7 +39,7 @@ export function Ticket({ row, block, market, init, onTerms }: {
   const [silence, setSilence] = useState("0");
   const [life, setLife] = useState<"resume" | "week" | "month">("week");
 
-  const { address, isConnected, chainId } = useAccount();
+  const { address, isConnected, chainId } = useWallet();
   const { switchChain } = useSwitchChain();
   const client = usePublicClient();
   const approve = useWriteContract();

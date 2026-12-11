@@ -9,3 +9,6 @@ export function poolPrice(sqrtPriceX96: bigint, usdcIsToken0: boolean, stockDeci
 
 /** Percent that `price` sits above (positive) or under (negative) the Chainlink NAV. */
 export const basisPct = (price: number, nav: number) => (price / nav - 1) * 100;
+
+/** Lowest maxBasisBps that fills now, given the executable basis (percent) of the size. */
+export const fillLineBps = (executableBasisPct: number) => Math.ceil(executableBasisPct * 100);

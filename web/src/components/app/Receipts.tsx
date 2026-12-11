@@ -1,7 +1,8 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
 import { formatUnits, type Address, type PublicClient } from "viem";
-import { useAccount, usePublicClient } from "wagmi";
+import { usePublicClient } from "wagmi";
+import { useWallet } from "@/lib/useWallet";
 import { DEPLOY_BLOCK, SHAREROUTE_ADDRESS, shareRouteAbi } from "@/lib/abi";
 import { readOrders, type Reader } from "@/lib/orders";
 import { short, usd } from "@/lib/format";
@@ -35,7 +36,7 @@ async function readReceipts(client: Reader & Pick<PublicClient, "getBlockNumber"
 }
 
 export function Receipts({ rows }: { rows: Row[] }) {
-  const { address } = useAccount();
+  const { address } = useWallet();
   const client = usePublicClient();
   const [list, setList] = useState<Receipt[] | null>(null);
   const [err, setErr] = useState<string | null>(null);
