@@ -1,5 +1,9 @@
 // US users are not eligible for Coinbase tokenized stocks: block by edge geo header, country.is as fallback.
 const US = new Set(["US", "PR", "GU", "VI", "AS", "MP", "UM"]);
+// Pages a US visitor may read: prices, markets and docs. Nothing on them sends a trade; /trade and /orders stay closed.
+const READ_ONLY = /^\/($|markets(\/[A-Za-z0-9.]+)?$|developers$|icon\.svg$|opengraph-image[^/]*$)/;
+export const readOnly = (pathname: string) => READ_ONLY.test(pathname);
+
 const LOCAL = /^(::1|127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.|::ffff:(127\.|10\.|192\.168\.))/;
 
 export async function isBlocked(headers: Headers, fetcher: typeof fetch = fetch): Promise<boolean> {

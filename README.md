@@ -4,7 +4,7 @@
 
 Coinbase tokenized stocks (B20) on Base trade around the clock, and a token is not always one share. Every token carries a corporate-action multiplier: 10 SNDKc is 80 shares. ShareRoute turns "buy this many shares, never more than this far over Chainlink NAV" into one transaction, and keeps a standing order working when you are away.
 
-Eligible non-US users only. The app blocks United States visitors at the edge.
+Eligible non-US users only. Trading and order pages are closed to United States visitors at the edge.
 
 ## What only ShareRoute does
 

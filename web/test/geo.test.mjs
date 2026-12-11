@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { isBlocked } from "../src/lib/geo.ts";
+import { isBlocked, readOnly } from "../src/lib/geo.ts";
 
 const h = (o) => new Headers(o);
 const says = (country, ok = true) => async () => ({ ok, json: async () => ({ country }) });
@@ -28,4 +28,9 @@ test("a public address with no answer stays out", async () => {
 test("a local run is served", async () => {
   assert.equal(await isBlocked(h({}), down), false);
   assert.equal(await isBlocked(h({ "x-forwarded-for": "::1" }), down), false);
+});
+
+test("a US visitor reads the landing, markets and docs, and never a trading page", () => {
+  for (const path of ["/", "/markets", "/markets/NVDAc", "/developers", "/icon.svg", "/opengraph-image"]) assert.equal(readOnly(path), true, path);
+  for (const path of ["/trade", "/trade/NVDAc", "/orders", "/markets/NVDAc/trade", "/developers/x", "/blocked", "/api/anything", "//trade"]) assert.equal(readOnly(path), false, path);
 });
