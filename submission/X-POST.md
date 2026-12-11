@@ -5,9 +5,9 @@ Replace TX with the Basescan link of the mainnet buy before posting.
 ---
 
 **1/**
-$5 of NVIDIA on Base, bought with a price ceiling the chain enforces.
+10 SNDKc is 80 shares.
 
-ShareRoute: cap what you pay against Chainlink NAV, receive exact underlying shares of Coinbase tokenized stocks.
+ShareRoute buys Coinbase stocks on Base in shares, not tokens, and never above your limit from Chainlink NAV.
 
 Demo below @buildonbase
 
@@ -16,9 +16,7 @@ https://shareroute-eight.vercel.app
 ---
 
 **2/**
-A stock token is not always one share. SNDKc carries 8 shares per token.
-
-ShareRoute reads each token's multiplier onchain, in the same transaction, and sets your minimum in shares.
+Every stock token carries a multiplier. ShareRoute reads it from the token in the same transaction and sets your minimum in shares.
 
 ---
 
@@ -30,11 +28,20 @@ Real mainnet buy: TX
 ---
 
 **4/**
-13 stocks, Aerodrome Slipstream pools, $13.66M of liquidity at block 68716518. A $1,000 buy quotes within -0.41% to +0.30% of NAV on every one.
+Leave a bid under NAV and walk away. A keeper or any wallet fills it, day or night, for a tip you set.
+
+The open book shows which orders are fillable right now:
+https://shareroute-eight.vercel.app/orders
 
 ---
 
 **5/**
-Building on Base? The buy is one TypeScript function: swapUsdcForShares. Every transaction carries an ERC-8021 builder code.
+Swaps run where the liquidity is: Aerodrome Slipstream, 13 stocks, 33 pools at block 68716518.
+
+---
+
+**6/**
+Building on Base? One TypeScript function or one Solidity call, with a working example:
+https://shareroute-eight.vercel.app/developers
 
 Non-US users only.

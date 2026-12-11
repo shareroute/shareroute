@@ -20,4 +20,4 @@ today: swap raw B20 token quantities on Aerodrome without corporate-action share
 ### Aave V4 Base Equities Spoke borrowers
 size: 610 active stock-collateral borrowers across 1,463 users https://basescan.org/address/0x17905db0e4a3514467539956c084180616ae7b8d
 reach: https://aave.com/blog/coinbase-tokenized-stocks
-today: monitor and rebalance stock collateral manually during weekday sessions where 48 of 49 historical liquidations occurred
+today: monitor and rebalance stock collateral manually; all 49 liquidations to block 63320176 fell on weekdays, 22 of them in the regular US session

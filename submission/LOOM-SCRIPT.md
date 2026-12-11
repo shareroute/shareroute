@@ -1,14 +1,15 @@
 # Loom script, 90 seconds, one real mainnet transaction
 
-Setup: app open on APP with a Base wallet holding 10 USDC and a little ETH, Basescan tab ready. Record from a non-US connection.
+Setup: ShareRoute deployed with ./scripts/mainnet-deploy.sh. Base wallet holding 10 USDC and a little ETH, connected on a non-US connection. Basescan tab ready.
 
 | Time | Screen | Say |
 |------|--------|-----|
-| 0:00 | Headline and NVDAc stage | "Stocks trade all night on Base. The question is what you are really paying, and how many shares you get." |
-| 0:12 | Click SNDKc, point at 8.00x | "This token is eight shares, not one. ShareRoute reads that multiplier from the token itself, so you always trade in shares." |
-| 0:25 | Back to NVDAc, USDC mode, type 5, +0.5% cap | "Five dollars of NVIDIA. My cap: no more than half a percent above Chainlink NAV." |
-| 0:40 | Click Approve, confirm | "Exact approval, five dollars." |
-| 0:48 | Click Swap, confirm, wait for confirmed | "One transaction. The pool gets a price limit, then the contract checks what I actually paid, fees included." |
-| 1:03 | Basescan: SwapExecuted log and input data ending in 8021 | "Here it is on mainnet: USDC spent, shares received, the NAV used, and the builder code." |
-| 1:17 | Standing Basis Order tab, -1% | "Or rest the order one percent under NAV and let anyone fill it when a pool gets there." |
-| 1:26 | Headline | "ShareRoute. Exact shares, capped against NAV, on Base." |
+| 0:00 | `/` hero, point at "10 SNDKc is 80 shares" | "A stock token on Base is not always one share. Ten SNDK tokens are eighty shares." |
+| 0:10 | Hero instrument, type 10 shares of SNDKc | "Ask for ten shares and it buys one and a quarter tokens. The quote is the live pool, against Chainlink NAV." |
+| 0:20 | `/markets`, sort by basis | "Thirteen stocks, every figure from the same block: NAV, pool price, basis, depth." |
+| 0:30 | `/trade/NVDAc`, USDC 5, +50 bps | "Five dollars of NVIDIA. My ceiling: half a percent over NAV." |
+| 0:40 | Approve, Buy, wait for "Received" | "One transaction. The pool gets a price limit, then the contract checks what I actually paid." |
+| 0:55 | Basescan: SwapExecuted log and input data ending in 8021 | "On mainnet: USDC spent, shares received, the NAV used, and the builder code." |
+| 1:05 | Standing order tab, -100 bps, Place standing order | "Or bid one percent under NAV and walk away." |
+| 1:13 | `/orders`: fill line table, open book | "The keeper fills it the moment the pool gets there, day or night, and earns the tip." |
+| 1:22 | `/developers`, Solidity interface | "Any app on Base can call it. Buy shares, not tokens." |

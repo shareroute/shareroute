@@ -1,6 +1,6 @@
-# weekendbid: tools that put us ahead
+# shareroute: tools that put us ahead
 
-swept: 2026-11-28
+swept: 2026-12-11
 
 What shipped recently (SDKs, protocol features, precompiles, papers, APIs, models) that teams on the
 default stack are not using. Each entry ends adopted, spiked, rejected with a reason, or candidate.
@@ -24,21 +24,21 @@ https://docs.base.org/specifications/builder-codes/overview
 released: 2025-12-04
 edge: appending the code as a calldata suffix attributes every fill to us on the Base dashboard, which is the onchain traction the Stocks Maxxing judging counts. The doc says minting codes onchain is paused and attribution does not depend on the registry.
 competitors: none found for stock-token orders; query "Base Builder Codes ERC-8021 attribution docs" returned docs and wallet guides only.
-status: candidate
+status: adopted web/keeper/fill.mjs
 
 ### B20 changelog, Cobalt and Denim hardforks
 https://docs.base.org/specifications/b20/changelog
 released: 2026-11-05
 edge: B20 storage layout is stable per hardfork, which lets a storage predicate watch a stock token's pause bitmask (offset 11) and supply cap, so a bid can refuse to fill into a paused token. Cobalt added scheduled multiplier updates, which move the token price against the feed on a corporate action.
 competitors: none found; the changelog is the only source.
-status: candidate
+status: adopted web/src/lib/readLive.ts
 
 ### Aero Slipstream V3 (dynamic fees, internal MEV capture)
 https://www.aero.xyz/articles/aero-launches-today/
 released: 2026-10-21
 edge: the venue the bid fills against changed at launch; fill price and fee for a resting bid depend on the dynamic fee and the pool's internal MEV auction, which the backtest ignores. Candidate to measure fill fee on the deepest NVDAc pool (fee 459, tickSpacing 10).
 competitors: Aerodrome pool users only; no limit-order product from Aero found (query "Aerodrome Slipstream new release 2026 limit order").
-status: candidate
+status: adopted web/src/lib/readLive.ts
 
 ### 1inch Limit Order Protocol v4.3.4 with ChainlinkCalculator
 https://github.com/1inch/limit-order-protocol/releases
@@ -72,3 +72,6 @@ status: rejected the measurement targets a crypto-treasury LETF stack, not Base 
 - github-api "cowprotocol/composable-cow releases" -> 0 releases
 - base-rpc "base_sendRawTransactionValidity malformed params on mainnet.base.org" -> 1 reply, error -32602, method served
 - rs-chatgpt "Base Stocks Maxxing B20 corporate action multiplier Aerodrome Metaquoter" -> 27 sources, surfaced 402.com.tr/stocks and dromos.kitchen
+- websearch "Base tokenized stocks announcement December 2026" -> 9 sources: 27 and 50 more stock tokens made liquid late November, no new execution primitive
+- websearch "Aerodrome Aero December 2026 release limit orders tokenized stocks Base" -> 9 sources, no Aero limit-order product
+- base-docs llms.txt and B20 changelog, read 2026-12-11 -> Denim live on mainnet since 2026-11-05, no newer B20 entry

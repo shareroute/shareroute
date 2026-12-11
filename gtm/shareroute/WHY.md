@@ -16,4 +16,4 @@ ShareRoute operates 24/7 (`minSilence = 0` supported alongside off-hours thresho
 Direct EIP-1153 transient-storage (`tstore`/`tload`) callback verification on Aerodrome Slipstream pools, full swap-level replay verification across 47 silences, and live Aave V4 Equities Spoke (`0x17905db0e4a3514467539956c084180616ae7b8d`) integration.
 
 ## The bar for "it works"
-35 passing Foundry unit, fuzz, and stateful invariant tests (`4,096` calls per run), a verified must-fail mutation test on `PriceAboveLimit`, 11 passing web data/math tests, and live Base RPC + Aero Metaquoter reads at block `63,743,848`.
+42 passing Foundry tests (unit, fuzz, stateful invariants and Base mainnet fork), 23 web tests including the keeper and swap helper on a Base fork, a verified must-fail mutation on `PriceAboveLimit`, and live Base reads pinned to one block per page.
