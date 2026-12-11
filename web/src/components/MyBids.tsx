@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { formatUnits } from "viem";
 import { useAccount, usePublicClient, useWaitForTransactionReceipt, useWriteContract } from "wagmi";
+import { base } from "wagmi/chains";
 import { SHAREROUTE_ADDRESS, shareRouteAbi } from "@/lib/abi";
 import { DATA_SUFFIX } from "@/lib/wagmi";
 import { etStamp, short, usd } from "@/lib/format";
@@ -57,7 +58,7 @@ export function MyBids({ rows, refresh }: { rows: Row[]; refresh: number }) {
       <span className="right">
         {b.status !== "closed" && (
           <button className="btn sm ghost" disabled={cancel.isPending || rx.isLoading}
-            onClick={() => cancel.writeContract({ address: SHAREROUTE_ADDRESS!, abi: shareRouteAbi, functionName: "cancelOrder", args: [b.id], dataSuffix: DATA_SUFFIX })}>Cancel</button>
+            onClick={() => cancel.writeContract({ address: SHAREROUTE_ADDRESS!, abi: shareRouteAbi, functionName: "cancelOrder", args: [b.id], dataSuffix: DATA_SUFFIX, chainId: base.id })}>Cancel</button>
         )}
       </span>
     </div>

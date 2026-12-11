@@ -91,7 +91,7 @@ export function BidForm({ desk, symbol, onSymbol, discount, onDiscount, onPlaced
       } as const;
       // a failed estimate is a swap that would revert: let the write below surface the reason
       const gas = await client?.estimateContractGas({ ...swap, account: address }).then((g) => g + HOOK_GAS_HEADROOM, () => undefined);
-      exec.writeContract({ ...swap, gas });
+      exec.writeContract({ ...swap, gas, chainId: base.id });
     } else {
       exec.writeContract({
         address: SHAREROUTE_ADDRESS,
@@ -106,13 +106,14 @@ export function BidForm({ desk, symbol, onSymbol, discount, onDiscount, onPlaced
           Math.round((Number(silence) || 0) * 3600),
         ],
         dataSuffix: DATA_SUFFIX,
+        chainId: base.id,
       });
     }
   }
 
   function approveUsdc() {
     if (!SHAREROUTE_ADDRESS || !units) return;
-    approve.writeContract({ address: USDC, abi: erc20Abi, functionName: "approve", args: [SHAREROUTE_ADDRESS, units], dataSuffix: DATA_SUFFIX });
+    approve.writeContract({ address: USDC, abi: erc20Abi, functionName: "approve", args: [SHAREROUTE_ADDRESS, units], dataSuffix: DATA_SUFFIX, chainId: base.id });
   }
 
   let action: React.ReactNode;
