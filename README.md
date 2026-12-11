@@ -1,5 +1,7 @@
 # ShareRoute: buy exact stock shares on Base at a price you cap against Chainlink NAV
 
+**Live app:** https://shareroute-eight.vercel.app
+
 Coinbase tokenized stocks (B20) trade around the clock on Base. A token is not always one share: each carries a live corporate-action multiplier (SNDKc is 8.0, NVDAc 1.000538), and its liquidity is spread over several Aerodrome Slipstream pools. ShareRoute turns "spend this much USDC on this stock, never above this distance from Chainlink NAV" into one transaction, and reports what you received in underlying shares.
 
 Eligible non-US users only. The app blocks United States visitors at the edge.

@@ -116,7 +116,7 @@ export function BidForm({ desk, symbol, onSymbol, discount, onDiscount, onPlaced
   }
 
   let action: React.ReactNode;
-  if (!SHAREROUTE_ADDRESS) action = <button className="btn block" disabled>Set NEXT_PUBLIC_SHAREROUTE_ADDRESS to execute</button>;
+  if (!SHAREROUTE_ADDRESS) action = <button className="btn block" disabled>Execution opens with the mainnet launch</button>;
   else if (market && !market[2]) action = <button className="btn block" disabled>No routed market for {symbol}</button>;
   else if (!isConnected) action = <div style={{ display: "grid" }}><Connect /></div>;
   else if (chainId !== base.id) action = <button className="btn block primary" onClick={() => switchChain({ chainId: base.id })}>Switch to Base</button>;
@@ -211,7 +211,7 @@ export function BidForm({ desk, symbol, onSymbol, discount, onDiscount, onPlaced
 
       {action}
       <p className="note">
-        ERC-8021 Builder Code: <span className="num">{DATA_SUFFIX ? `Active (${DATA_SUFFIX.slice(0, 14)}...)` : "Ready (set NEXT_PUBLIC_BUILDER_CODE)"}</span>
+        ERC-8021 Builder Code: <span className="num">{DATA_SUFFIX ? `Active (${DATA_SUFFIX.slice(0, 14)}...)` : "Ready"}</span>
       </p>
       {err && <p className="note bad">{(err as { shortMessage?: string }).shortMessage ?? err.message}</p>}
       {tx && <p className="note">Tx <a href={`https://basescan.org/tx/${tx}`} target="_blank" rel="noreferrer" className="num">{tx.slice(0, 10)}...</a> {execRx.isSuccess ? "confirmed" : approveRx.isSuccess && !exec.data ? "approved" : "pending"}</p>}

@@ -1,6 +1,6 @@
 # X thread (post from the owner's account, attach the Loom to post 1)
 
-Replace TX with the Basescan link of the mainnet buy and APP with the live URL before posting.
+Replace TX with the Basescan link of the mainnet buy before posting.
 
 ---
 
@@ -11,7 +11,7 @@ ShareRoute: cap what you pay against Chainlink NAV, receive exact underlying sha
 
 Demo below @buildonbase
 
-APP
+https://shareroute-eight.vercel.app
 
 ---
 
