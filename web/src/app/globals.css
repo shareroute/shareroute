@@ -282,6 +282,7 @@ dialog.wallets::backdrop { background: rgb(4 5 8 / 0.72); }
 
 /* landing */
 .site { --gutter: clamp(16px, 4vw, 56px); font-size: 16px; }
+.site p { text-wrap: pretty; }
 .site-head, .site-foot { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding: 16px var(--gutter); max-width: 1440px; margin: 0 auto; }
 .site-head nav, .site-foot nav { display: flex; align-items: center; gap: 24px; font-size: 15px; }
 .site-head nav a:not(.btn), .site-foot nav a { text-decoration: none; }
