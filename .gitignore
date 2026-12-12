@@ -15,3 +15,7 @@ web/.uicraft-read.json
 web/design-research/**/*.png
 web/design-research/**/*.tokens.json
 web/AGENTS.md
+
+# launch film renders and raw captures
+launch/out/
+launch/cap/

@@ -1,0 +1,113 @@
+product:
+  name: "ShareRoute"
+  tagline: "Buy shares, not tokens."
+  one_liner: "Type how many shares you want. ShareRoute reads the token multiplier onchain and never pays above your limit from Chainlink NAV."
+  url: "shareroute-eight.vercel.app"
+  handle: "@buildonbase"
+
+brand:
+  bg: "#0a0c11"
+  fg: "#ece9e1"
+  muted: "#99a1b3"
+  accent: "#f0b04a"
+  font_family: "Schibsted Grotesk"
+  mood: "dark"
+
+platform:
+  primary: "x"
+  aspect: "16:9"
+  duration_cap_seconds: 90
+  max_scene_seconds: 6.5
+
+proof_points:
+  - claim: "SNDKc carries an 8.00x multiplier: one token is 8 shares"
+    receipt: "Live Markets row, SNDKc multiplier 8.00x, 6 of 13 markets not 1.00x, read at Base block 69,592,713"
+    kind: "stat"
+  - claim: "share-exact swap on Base Sepolia"
+    receipt: "swapUsdcForShares, tx 0x30b243dc2e75cc6f625c0d3bea2e87b47adee24492fcda069ef8bd72436c1e4b, block 70905929"
+    kind: "tx"
+  - claim: "keeper fill of a standing order on Base Sepolia"
+    receipt: "fillOrder, tx 0xec72bd1b1b09d0b6567f6bc1dddacdfadcd7590ce26198ca7fc5db855809a1be, block 70906014, keeper paid exactly the 25 bps tip"
+    kind: "tx"
+
+scenes_hint:
+  - id: hook
+    beat: hook
+    visual: device-browser
+    route_label: "shareroute-eight.vercel.app/markets"
+    text: "10 SNDKc is not 10 shares.|It is 80."
+    asset: "capture:/markets-sndk"
+    duration_seconds: 4.2
+    highlight: { top: 60, left: 1, width: 98, height: 7 }
+
+  - id: trap
+    beat: hook
+    visual: device-browser
+    route_label: "shareroute-eight.vercel.app/markets"
+    text: "6 of 13 markets|are not one share per token."
+    asset: "capture:/markets-mult"
+    duration_seconds: 5
+    highlight: { top: 30, left: 1, width: 98, height: 36 }
+
+  - id: shares
+    beat: demo
+    visual: device-browser
+    route_label: "shareroute-eight.vercel.app/trade"
+    text: "Type shares.|Get exact shares."
+    asset: "capture:/trade-shares"
+    duration_seconds: 6
+    highlight: { top: 59, left: 71, width: 28, height: 6 }
+
+  - id: ceiling
+    beat: demo
+    visual: device-browser
+    route_label: "shareroute-eight.vercel.app/trade"
+    text: "Set a ceiling against Chainlink NAV.|Above it, the swap reverts."
+    asset: "capture:/trade-ceiling"
+    duration_seconds: 6
+    highlight: { top: 69, left: 71, width: 28, height: 6 }
+
+  - id: standing
+    beat: demo
+    visual: device-browser
+    route_label: "shareroute-eight.vercel.app/trade"
+    text: "Leave a standing order.|A keeper fills it, day or night."
+    asset: "capture:/trade-order"
+    duration_seconds: 5.5
+
+  - id: proof-swap
+    beat: proof
+    visual: device-browser
+    route_label: "base-sepolia.blockscout.com"
+    text: "Share-exact swap|on Base Sepolia"
+    asset: "capture:/tx-swap"
+    duration_seconds: 4.5
+    highlight: { top: 19, left: 10, width: 40, height: 9 }
+
+  - id: proof-fill
+    beat: proof
+    visual: device-browser
+    route_label: "base-sepolia.blockscout.com"
+    text: "Keeper fill|on Base Sepolia"
+    asset: "capture:/tx-fill"
+    duration_seconds: 4.5
+    highlight: { top: 19, left: 10, width: 55, height: 9 }
+
+  - id: dev
+    beat: demo
+    visual: device-browser
+    route_label: "shareroute-eight.vercel.app/developers"
+    text: "One call for any app."
+    asset: "capture:/developers"
+    duration_seconds: 4
+
+  - id: cta
+    beat: cta
+    visual: card
+    text: "Buy shares, not tokens.|ShareRoute  shareroute-eight.vercel.app"
+    asset: "generated:typographic"
+    duration_seconds: 3.5
+
+music:
+  track: "assets/music/sotto-v2-drive.mp3"
+  volume: 0.18

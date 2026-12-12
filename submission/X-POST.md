@@ -1,47 +1,43 @@
-# X thread (post from the owner's account, attach the Loom to post 1)
+# X thread (post from the owner's account)
 
-Replace TX with the Basescan link of the mainnet buy before posting.
-
----
-
-**1/**
-10 SNDKc is 80 shares.
-
-ShareRoute buys Coinbase stocks on Base in shares, not tokens, and never above your limit from Chainlink NAV.
-
-Demo below @buildonbase
-
-https://shareroute-eight.vercel.app
+Tweet 1 carries launch/out/film.mp4 (16:9). launch/out/film-9x16.mp4 is the vertical cut. Tweets 2 to 4 each carry one clip from launch/out/. Every tweet is at most 270 characters.
 
 ---
 
-**2/**
-Every stock token carries a multiplier. ShareRoute reads it from the token in the same transaction and sets your minimum in shares.
+**1/** attach: launch/out/film.mp4
+10 SNDKc is not 10 shares. It is 80.
+
+ShareRoute turns "how many shares" into the exact token amount, and never pays above your limit from Chainlink NAV. Swap, ceiling, standing order and keeper fill, live on Base Sepolia.
+
+@buildonbase @base
 
 ---
 
-**3/**
-Two price checks per swap: a pool price limit before, and the realized price with fees after. Pay more than your cap and the whole transaction reverts.
+**2/** attach: launch/out/t2.mp4
+Every stock token carries a multiplier. SNDKc is 8.00x: one token is 8 shares. 6 of 13 stock tokens on Base are not one share per token.
 
-Real mainnet buy: TX
+ShareRoute reads the multiplier live and shows you shares, not tokens.
 
 ---
 
-**4/**
-Leave a bid under NAV and walk away. A keeper or any wallet fills it, day or night, for a tip you set.
+**3/** attach: launch/out/t3.mp4
+Set a ceiling against Chainlink NAV. When the pool sits above it, the transaction reverts instead of filling.
 
-The open book shows which orders are fillable right now:
-https://shareroute-eight.vercel.app/orders
+Two checks per swap: a pool price limit before, the realized price with fees after.
+
+---
+
+**4/** attach: launch/out/t4.mp4
+Leave a standing order under NAV and walk away. A keeper fills it, day or night, and earns the tip you set.
+
+On Base Sepolia the keeper's fillOrder paid exactly the 25 bps tip.
 
 ---
 
 **5/**
-Swaps run where the liquidity is: Aerodrome Slipstream, 13 stocks, 33 pools at block 68716518.
+Building on Base? One call, swapUsdcForShares, puts share-exact buys inside any app.
 
----
+Try it: https://shareroute-eight.vercel.app
+Integrate: https://shareroute-eight.vercel.app/developers
 
-**6/**
-Building on Base? One TypeScript function or one Solidity call, with a working example:
-https://shareroute-eight.vercel.app/developers
-
-Non-US users only.
+Not offered to US persons.
