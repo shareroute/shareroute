@@ -5,12 +5,12 @@
 //   NEXT_PUBLIC_SHAREROUTE_ADDRESS=0x... KEEPER_PRIVATE_KEY=0x... node keeper/fill.mjs
 //
 // Flags: --once, --dry-run, --interval=<seconds, default 15>, --min-tip=<USDC, default 0>
-// Env: RPC_URL (defaults to public Base endpoints), NEXT_PUBLIC_BUILDER_CODE (ERC-8021 attribution on every fill)
+// Env: RPC_URL (defaults to public Base endpoints), CHAIN_ID=84532 for Base Sepolia (default 8453), NEXT_PUBLIC_BUILDER_CODE (ERC-8021 attribution on every fill)
 import { parseArgs } from "node:util";
 import { pathToFileURL } from "node:url";
 import { createPublicClient, createWalletClient, fallback, formatUnits, http, isAddress, parseEventLogs, parseUnits } from "viem";
 import { privateKeyToAccount } from "viem/accounts";
-import { base } from "viem/chains";
+import { base, baseSepolia } from "viem/chains";
 import { Attribution } from "ox/erc8021";
 import { HOOK_GAS_HEADROOM, shareRouteAbi } from "../src/lib/abi.ts";
 import { findFill, orderStatus, readOrders, revertReason } from "../src/lib/orders.ts";
@@ -67,10 +67,11 @@ async function main() {
   const key = process.env.KEEPER_PRIVATE_KEY;
   if (!key && !values["dry-run"]) throw new Error("set KEEPER_PRIVATE_KEY, or pass --dry-run to look without sending");
 
-  const urls = process.env.RPC_URL ? [process.env.RPC_URL] : RPCS;
+  const chain = process.env.CHAIN_ID === "84532" ? baseSepolia : base;
+  const urls = process.env.RPC_URL ? [process.env.RPC_URL] : chain === base ? RPCS : [chain.rpcUrls.default.http[0]];
   const transport = fallback(urls.map((u) => http(u, { timeout: 60_000 })));
-  const publicClient = createPublicClient({ chain: base, transport });
-  const walletClient = key ? createWalletClient({ chain: base, transport, account: privateKeyToAccount(key) }) : undefined;
+  const publicClient = createPublicClient({ chain, transport });
+  const walletClient = key ? createWalletClient({ chain, transport, account: privateKeyToAccount(key) }) : undefined;
   if (walletClient) console.log(`keeper ${walletClient.account.address}`);
 
   const pass = () => runOnce({
