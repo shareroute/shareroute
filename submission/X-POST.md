@@ -14,7 +14,7 @@ ShareRoute turns "how many shares" into the exact token amount, and never pays a
 ---
 
 **2/** attach: launch/out/t2.mp4
-Every stock token carries a multiplier. SNDKc is 8.00x: one token is 8 shares. 6 of 13 stock tokens on Base are not one share per token.
+Every stock token carries a multiplier. SNDKc is 8.00x: one token is 8 shares. 6 of the 13 markets ShareRoute tracks are not one share per token.
 
 ShareRoute reads the multiplier live and shows you shares, not tokens.
 
