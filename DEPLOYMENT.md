@@ -4,7 +4,14 @@ This file is the canonical list of deployed contract addresses for ShareRoute. E
 
 ## Base mainnet (chain id 8453)
 
-Addresses are recorded here at deploy.
+The product contract is source verified on Sourcify (exact match). It is deployed with 13 Coinbase tokenized stock markets registered, USDC as the quote asset and a 50 bps keeper tip cap.
+
+| Contract | Address | Explorer |
+|---|---|---|
+| ShareRoute (product contract) | `0xD226A76D04E120FF1cd81E0cB36CF71DAC567372` | [view](https://basescan.org/address/0xD226A76D04E120FF1cd81E0cB36CF71DAC567372) |
+| Deploy transaction | `0xe590ebc18245ccc4cf13d5688b9204419302046e815ca1255a63c9f309840645` | [view](https://basescan.org/tx/0xe590ebc18245ccc4cf13d5688b9204419302046e815ca1255a63c9f309840645) |
+| Deploy block | 69736373 | [view](https://basescan.org/block/69736373) |
+| Verification | exact match | [Sourcify](https://repo.sourcify.dev/8453/0xD226A76D04E120FF1cd81E0cB36CF71DAC567372) |
 
 ## Base Sepolia (chain id 84532)
 
