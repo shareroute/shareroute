@@ -1,0 +1,51 @@
+product:
+  name: "ShareRoute"
+  tagline: "Buy shares, not tokens."
+  one_liner: "Type how many shares you want. ShareRoute reads the token multiplier onchain and never pays above your limit from Chainlink NAV."
+  url: "shareroute-eight.vercel.app"
+  handle: "@shareroutestock"
+
+brand:
+  bg: "#0a0c11"
+  fg: "#ece9e1"
+  muted: "#99a1b3"
+  accent: "#f0b04a"
+  font_family: "Schibsted Grotesk"
+  mood: "dark"
+
+platform:
+  primary: "x"
+  aspect: "16:9"
+  duration_cap_seconds: 24
+  max_scene_seconds: 6.5
+
+proof_points:
+  - claim: "33 Aerodrome pools tracked; NVDAc routed pool"
+    receipt: "/markets header tile 33; /markets/NVDAc Aerodrome pools panel, Routed pool $4,090,716"
+    kind: "stat"
+
+scenes_hint:
+  - id: ep05-a
+    beat: hook
+    visual: device-browser
+    route_label: "shareroute-eight.vercel.app/markets"
+    text: "33 Aerodrome pools tracked.|Across 13 markets."
+    asset: "capture:/ep05-a"
+    duration_seconds: 5.5
+    highlight: { top: 7.6, left: 20.5, width: 19.5, height: 14 }
+
+  - id: ep05-b
+    beat: demo
+    visual: device-browser
+    route_label: "shareroute-eight.vercel.app/markets/NVDAc"
+    text: "NVDAc: 7 pools, 2 with USDC.|One is marked Routed: $4.09M."
+    asset: "capture:/ep05-b"
+    duration_seconds: 6.5
+    highlight: { top: 37, left: 1.5, width: 97, height: 19 }
+
+  - id: cta
+    beat: cta
+    visual: footage
+    text: ""
+    asset: "capture:/endcard"
+    duration_seconds: 3.5

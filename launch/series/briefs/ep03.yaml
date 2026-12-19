@@ -1,0 +1,51 @@
+product:
+  name: "ShareRoute"
+  tagline: "Buy shares, not tokens."
+  one_liner: "Type how many shares you want. ShareRoute reads the token multiplier onchain and never pays above your limit from Chainlink NAV."
+  url: "shareroute-eight.vercel.app"
+  handle: "@shareroutestock"
+
+brand:
+  bg: "#0a0c11"
+  fg: "#ece9e1"
+  muted: "#99a1b3"
+  accent: "#f0b04a"
+  font_family: "Schibsted Grotesk"
+  mood: "dark"
+
+platform:
+  primary: "x"
+  aspect: "16:9"
+  duration_cap_seconds: 24
+  max_scene_seconds: 6.5
+
+proof_points:
+  - claim: "Fill audit: a bid 2% under held NAV replayed swap by swap"
+    receipt: "/markets/NVDAc Fill audit panel: 7 stretches, $1K filled 3 of 7; footer 6 of 47 (12.8%)"
+    kind: "stat"
+
+scenes_hint:
+  - id: ep03-a
+    beat: hook
+    visual: device-browser
+    route_label: "shareroute-eight.vercel.app/markets/NVDAc"
+    text: "A $1K bid, 2% under NAV.|NVDAc replay: filled 3 of 7."
+    asset: "capture:/ep03-a"
+    duration_seconds: 5.5
+    highlight: { top: 44, left: 26.2, width: 23.8, height: 14 }
+
+  - id: ep03-b
+    beat: demo
+    visual: device-browser
+    route_label: "shareroute-eight.vercel.app/markets/NVDAc"
+    text: "Every replayed market:|$1K bid filled 6 of 47 (12.8%)."
+    asset: "capture:/ep03-b"
+    duration_seconds: 6.5
+    highlight: { top: 55.5, left: 0.3, width: 72, height: 6 }
+
+  - id: cta
+    beat: cta
+    visual: footage
+    text: ""
+    asset: "capture:/endcard"
+    duration_seconds: 3.5

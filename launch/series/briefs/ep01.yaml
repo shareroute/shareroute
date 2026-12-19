@@ -1,0 +1,51 @@
+product:
+  name: "ShareRoute"
+  tagline: "Buy shares, not tokens."
+  one_liner: "Type how many shares you want. ShareRoute reads the token multiplier onchain and never pays above your limit from Chainlink NAV."
+  url: "shareroute-eight.vercel.app"
+  handle: "@shareroutestock"
+
+brand:
+  bg: "#0a0c11"
+  fg: "#ece9e1"
+  muted: "#99a1b3"
+  accent: "#f0b04a"
+  font_family: "Schibsted Grotesk"
+  mood: "dark"
+
+platform:
+  primary: "x"
+  aspect: "16:9"
+  duration_cap_seconds: 24
+  max_scene_seconds: 6.5
+
+proof_points:
+  - claim: "Executable depth ladder: $1K, $10K, $100K price impact vs Chainlink NAV"
+    receipt: "/markets/SNDKc and /markets/NVDAc Executable depth panel, Base block 72,316,949 and 72,317,025"
+    kind: "stat"
+
+scenes_hint:
+  - id: ep01-a
+    beat: hook
+    visual: device-browser
+    route_label: "shareroute-eight.vercel.app/markets/SNDKc"
+    text: "Buy $1K of SNDKc: +29 bps over NAV.|Buy $100K: +72 bps."
+    asset: "capture:/ep01-a"
+    duration_seconds: 5.5
+    highlight: { top: 50.5, left: 1.5, width: 97, height: 29 }
+
+  - id: ep01-b
+    beat: demo
+    visual: device-browser
+    route_label: "shareroute-eight.vercel.app/markets/NVDAc"
+    text: "NVDAc barely moves.|-64 bps at $1K, -62 at $100K."
+    asset: "capture:/ep01-b"
+    duration_seconds: 6.5
+    highlight: { top: 50.5, left: 1.5, width: 97, height: 29 }
+
+  - id: cta
+    beat: cta
+    visual: footage
+    text: ""
+    asset: "capture:/endcard"
+    duration_seconds: 3.5

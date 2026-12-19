@@ -19,3 +19,7 @@ web/AGENTS.md
 # launch film renders and raw captures
 launch/out/
 launch/cap/
+
+# X series renders and raw captures
+launch/series/*.mp4
+launch/series/cap/

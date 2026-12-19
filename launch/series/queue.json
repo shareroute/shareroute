@@ -1,0 +1,74 @@
+{
+  "account": "shareroutestock",
+  "items": [
+    {
+      "id": "ep01",
+      "video": "/Users/kamal/Desktop/stock/launch/series/ep01.mp4",
+      "text": "How far from Chainlink NAV does your buy land? On SNDKc a $1K order quotes +29 bps and $100K quotes +72. NVDAc holds at -64 and -62. Check your size: https://shareroute-eight.vercel.app",
+      "topic": "executable depth at three sizes",
+      "sources": [
+        "SNDKc +29 (Buy $1K), +72 (Buy $100K): /markets/SNDKc Executable depth, Base block 72,323,135, read 2026-12-19 10:13 IST",
+        "NVDAc -64 (Buy $1K), -62 (Buy $100K): /markets/NVDAc Executable depth, Base block 72,323,315, read 2026-12-19 10:13 IST"
+      ]
+    },
+    {
+      "id": "ep02",
+      "video": "/Users/kamal/Desktop/stock/launch/series/ep02.mp4",
+      "text": "Stock markets close. The NVDAc pool keeps trading. While the Chainlink price holds for 51 hours from Nov 6, the pool goes as low as 6.23% under it. The market page charts 7 such stretches.",
+      "topic": "NVDAc basis history off hours",
+      "sources": [
+        "7 stretches, 51 hours (51.35), -6.23% (dex_low_pct -6.231, close 2026-11-06T21:39:16Z): web/data/discount.json tokens.NVDAc.silences, read_at 2026-11-28T08:29Z, checked 2026-12-19",
+        "Chart on screen: /markets/NVDAc Basis history, read 2026-12-19 10:08 IST"
+      ]
+    },
+    {
+      "id": "ep03",
+      "video": "/Users/kamal/Desktop/stock/launch/series/ep03.mp4",
+      "text": "Would your lowball bid fill? A replay, swap by swap, of 2% under held NAV on NVDAc: a $1K bid fills in 3 of 7 off-hours stretches. Across all replayed markets, 6 of 47. https://shareroute-eight.vercel.app/markets/NVDAc",
+      "topic": "replaying a bid under NAV",
+      "sources": [
+        "3 of 7 ($1K), 6 of 47 (12.8%): /markets/NVDAc Fill audit panel, read 2026-12-19 10:08 IST"
+      ]
+    },
+    {
+      "id": "ep04",
+      "video": "/Users/kamal/Desktop/stock/launch/series/ep04.mp4",
+      "text": "One token is not a fixed number of shares. After an 8-for-1 split applied Nov 20, SNDKc reads 8.00 shares. NVDAc reads 1.000538, with its cash dividends listed. ShareRoute shows both on each market page.",
+      "topic": "splits and dividends per token",
+      "sources": [
+        "SNDKc 8.00x, 8-for-1 Stock Split applied Nov 20: /markets/SNDKc Multiplier and corporate actions, read 2026-12-19 09:50 IST",
+        "NVDAc 1.000538x, Cash Dividend announced Nov 19 and applied Oct 1: /markets/NVDAc same panel, read 2026-12-19 09:50 IST"
+      ]
+    },
+    {
+      "id": "ep05",
+      "video": "/Users/kamal/Desktop/stock/launch/series/ep05.mp4",
+      "text": "ShareRoute tracks 33 Aerodrome pools across 13 stock markets on @base. NVDAc alone has 7, and its page marks the routed one: $4,090,716 of liquidity. https://shareroute-eight.vercel.app/markets",
+      "topic": "Aerodrome pools behind each market",
+      "sources": [
+        "33 pools, 13 markets, NVDAc 7 pools: /markets header tiles and NVDAc row, Base block 72,324,384, read 2026-12-19 10:11 IST",
+        "Routed pool $4,090,716, 2 pools with USDC liquidity: /markets/NVDAc Aerodrome pools, venue scan block 68,716,518, read 2026-12-19 10:10 IST"
+      ]
+    },
+    {
+      "id": "ep06",
+      "video": "/Users/kamal/Desktop/stock/launch/series/ep06.mp4",
+      "text": "Already $19.53M of stock tokens sits as collateral on Aave V4, across 610 borrowers. NVDAc carries a 70% collateral factor and shows 21 liquidations. ShareRoute lays it out market by market.",
+      "topic": "stock tokens as Aave collateral",
+      "sources": [
+        "$19.53M, 610 borrowers: /markets header tiles, Base block 72,324,521, read 2026-12-19 10:11 IST",
+        "70% collateral factor, 21 liquidations: /markets/NVDAc Aave V4 collateral, Spoke read at block 63,320,176, read 2026-12-19 10:10 IST"
+      ]
+    },
+    {
+      "id": "ep07",
+      "video": "/Users/kamal/Desktop/stock/launch/series/ep07.mp4",
+      "text": "Builders: one swapUsdcForShares call spends USDC, counts real shares and reverts above your Chainlink NAV limit. An example integrator runs it on Base Sepolia with test tokens. https://shareroute-eight.vercel.app/developers @buildonbase",
+      "topic": "one call for app builders",
+      "sources": [
+        "swapUsdcForShares interface: /developers Interface and call, read 2026-12-19 10:12 IST",
+        "Block 70905958, status success: eth_getTransactionReceipt 0xe6a9f5e1d8da559b392639ffa0b3fdb3e6a642977d1be1529982b8175eda0178 on sepolia.base.org, 2026-12-19; .progress/SEPOLIA.md"
+      ]
+    }
+  ]
+}

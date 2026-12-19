@@ -1,0 +1,51 @@
+product:
+  name: "ShareRoute"
+  tagline: "Buy shares, not tokens."
+  one_liner: "Type how many shares you want. ShareRoute reads the token multiplier onchain and never pays above your limit from Chainlink NAV."
+  url: "shareroute-eight.vercel.app"
+  handle: "@shareroutestock"
+
+brand:
+  bg: "#0a0c11"
+  fg: "#ece9e1"
+  muted: "#99a1b3"
+  accent: "#f0b04a"
+  font_family: "Schibsted Grotesk"
+  mood: "dark"
+
+platform:
+  primary: "x"
+  aspect: "16:9"
+  duration_cap_seconds: 24
+  max_scene_seconds: 6.5
+
+proof_points:
+  - claim: "Developers page call and ShareBuyer.buy receipt on Base Sepolia"
+    receipt: "/developers Interface and call; tx 0xe6a9f5e1d8da559b392639ffa0b3fdb3e6a642977d1be1529982b8175eda0178, block 70905958"
+    kind: "tx"
+
+scenes_hint:
+  - id: ep07-a
+    beat: hook
+    visual: device-browser
+    route_label: "shareroute-eight.vercel.app/developers"
+    text: "One call from your app:|swapUsdcForShares."
+    asset: "capture:/ep07-a"
+    duration_seconds: 5.5
+    highlight: { top: 37.6, left: 25, width: 72, height: 34 }
+
+  - id: ep07-b
+    beat: proof
+    visual: device-browser
+    route_label: "sepolia.basescan.org/tx/0xe6a9f5e1..."
+    text: "ShareBuyer called it on Base Sepolia.|Success, block 70905958. Test tokens."
+    asset: "capture:/ep07-b"
+    duration_seconds: 6.5
+    highlight: { top: 50, left: 4, width: 50, height: 13 }
+
+  - id: cta
+    beat: cta
+    visual: footage
+    text: ""
+    asset: "capture:/endcard"
+    duration_seconds: 3.5

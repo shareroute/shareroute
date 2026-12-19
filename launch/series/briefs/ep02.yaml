@@ -1,0 +1,51 @@
+product:
+  name: "ShareRoute"
+  tagline: "Buy shares, not tokens."
+  one_liner: "Type how many shares you want. ShareRoute reads the token multiplier onchain and never pays above your limit from Chainlink NAV."
+  url: "shareroute-eight.vercel.app"
+  handle: "@shareroutestock"
+
+brand:
+  bg: "#0a0c11"
+  fg: "#ece9e1"
+  muted: "#99a1b3"
+  accent: "#f0b04a"
+  font_family: "Schibsted Grotesk"
+  mood: "dark"
+
+platform:
+  primary: "x"
+  aspect: "16:9"
+  duration_cap_seconds: 24
+  max_scene_seconds: 6.5
+
+proof_points:
+  - claim: "NVDAc basis history over 7 off-hours stretches"
+    receipt: "/markets/NVDAc Basis history panel, Nov 6 row: held 51h, pool low -6.23%"
+    kind: "stat"
+
+scenes_hint:
+  - id: ep02-a
+    beat: hook
+    visual: device-browser
+    route_label: "shareroute-eight.vercel.app/markets/NVDAc"
+    text: "7 times the feed held NAV.|The pool kept trading."
+    asset: "capture:/ep02-a"
+    duration_seconds: 5.5
+    highlight: { top: 21.6, left: 2, width: 96, height: 52 }
+
+  - id: ep02-b
+    beat: demo
+    visual: device-browser
+    route_label: "shareroute-eight.vercel.app/markets/NVDAc"
+    text: "Nov 6: pool low 6.23% under held NAV.|Held for 51 hours."
+    asset: "capture:/ep02-b"
+    duration_seconds: 6.5
+    highlight: { top: 42, left: 44, width: 7, height: 22 }
+
+  - id: cta
+    beat: cta
+    visual: footage
+    text: ""
+    asset: "capture:/endcard"
+    duration_seconds: 3.5
